@@ -91,20 +91,20 @@
   },
   {
     "source": "钛媒体",
-    "title": "客户不买单，具身智能的“第一”还值几个钱？",
-    "summary": "一份对机器人落地能力的测评成绩，能说明什么？",
-    "url": "https://www.tmtpost.com/8220898.html",
-    "published": "Sat, 28 Nov 2026 10:33:00 +0800",
+    "title": "有人进门就点名宁德时代，有人甩出5亿欧元清单，309家海外采购团挤爆深圳",
+    "summary": "光储充出海买家多极化，但各地采购逻辑分化，中国企业须匹配差异化能力而非仅追求订单量。",
+    "url": "https://www.tmtpost.com/8221377.html",
+    "published": "Sat, 28 Nov 2026 20:40:28 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-11-28"
   },
   {
     "source": "钛媒体",
-    "title": "中国客车出海，遇到了比关税更复杂的壁垒",
-    "summary": "随着中国客车在海外市场的份额持续扩大，一些国家开始重新审视公交车采购政策。",
-    "url": "https://www.tmtpost.com/8220984.html",
-    "published": "Sat, 28 Nov 2026 10:22:49 +0800",
+    "title": "何小鹏的物理AI野心，已经超出了汽车行业",
+    "summary": "从汽车到人形机器人，小鹏押注物理AI，商业化成为下一道门槛。",
+    "url": "https://www.tmtpost.com/8221505.html",
+    "published": "Sat, 28 Nov 2026 20:04:04 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-11-28"
@@ -691,30 +691,10 @@
   },
   {
     "source": "The Verge",
-    "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-    "summary": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest […]",
-    "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-    "published": "2026-11-27T22:30:00-05:00",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-28"
-  },
-  {
-    "source": "The Verge",
-    "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-    "summary": "Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch is coming to a close. After all, the holiday savings can help offset the unfortunate price hikes from earlier this year, when Apple raised […]",
-    "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-    "published": "2026-11-27T18:53:19-05:00",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-28"
-  },
-  {
-    "source": "The Verge",
-    "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
-    "summary": "Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox owners, the developer says it \"can't commit to any additional platforms for the foreseeable future.\" In a statement posted on X, Playtronic said that […]",
-    "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-    "published": "2026-11-27T18:30:32-05:00",
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "published": "2026-11-28T13:54:58-05:00",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-11-28"
@@ -729,7 +709,7 @@
     "type": "community",
     "fetchedAt": "2026-11-28",
     "meta": {
-      "replies": 26,
+      "replies": 33,
       "node": "MacBook Pro"
     }
   },
@@ -743,7 +723,7 @@
     "type": "community",
     "fetchedAt": "2026-11-28",
     "meta": {
-      "replies": 25,
+      "replies": 30,
       "node": "分享创造"
     }
   },
@@ -757,10 +737,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-28",
     "meta": {
-      "stars": 13969,
-      "forks": 2434,
+      "stars": 14159,
+      "forks": 2514,
       "language": "Rust",
-      "createdDaysAgo": 4
+      "createdDaysAgo": 5
     }
   },
   {
@@ -773,8 +753,8 @@
     "type": "signal",
     "fetchedAt": "2026-11-28",
     "meta": {
-      "stars": 5016,
-      "forks": 1765,
+      "stars": 6833,
+      "forks": 2231,
       "language": "Rust",
       "createdDaysAgo": 2
     }
@@ -789,10 +769,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-28",
     "meta": {
-      "stars": 3372,
-      "forks": 1016,
+      "stars": 3381,
+      "forks": 1011,
       "language": "Rust",
-      "createdDaysAgo": 3
+      "createdDaysAgo": 4
     }
   },
   {
@@ -805,8 +785,8 @@
     "type": "signal",
     "fetchedAt": "2026-11-28",
     "meta": {
-      "stars": 3084,
-      "forks": 669,
+      "stars": 3255,
+      "forks": 700,
       "language": "Python",
       "createdDaysAgo": 4
     }
@@ -821,8 +801,8 @@
     "type": "signal",
     "fetchedAt": "2026-11-28",
     "meta": {
-      "stars": 2629,
-      "forks": 407,
+      "stars": 2948,
+      "forks": 451,
       "language": "TypeScript",
       "createdDaysAgo": 3
     }
@@ -837,8 +817,8 @@
     "type": "signal",
     "fetchedAt": "2026-11-28",
     "meta": {
-      "stars": 2473,
-      "forks": 378,
+      "stars": 2924,
+      "forks": 450,
       "language": "Assembly",
       "createdDaysAgo": 3
     }
@@ -853,10 +833,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-28",
     "meta": {
-      "stars": 2077,
-      "forks": 431,
+      "stars": 2595,
+      "forks": 554,
       "language": "Swift",
-      "createdDaysAgo": 2
+      "createdDaysAgo": 3
     }
   },
   {
@@ -869,10 +849,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-28",
     "meta": {
-      "stars": 2002,
-      "forks": 109,
+      "stars": 2018,
+      "forks": 111,
       "language": "Swift",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 6
     }
   }
 ]
