@@ -411,20 +411,30 @@
   },
   {
     "source": "TechCrunch",
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "published": "Thu, 26 Nov 2026 16:00:00 +0000",
+    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+    "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+    "published": "Sun, 29 Nov 2026 21:54:57 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-11-29"
   },
   {
     "source": "TechCrunch",
-    "title": "FCC approves SpaceX plan to put AI data centers in space",
-    "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-    "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-    "published": "Wed, 25 Nov 2026 20:56:44 +0000",
+    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+    "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+    "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+    "published": "Thu, 26 Nov 2026 16:00:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-11-29"
@@ -711,27 +721,13 @@
   },
   {
     "source": "The Verge",
-    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
-    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-    "published": "2026-11-28T13:54:58-05:00",
+    "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+    "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There […]",
+    "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+    "published": "2026-11-29T12:17:00-05:00",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-11-29"
-  },
-  {
-    "source": "微博",
-    "title": "#张朝阳庆幸搜狐没做大模型#",
-    "summary": "新",
-    "url": "https://s.weibo.com/weibo?q=%23张朝阳庆幸搜狐没做大模型%23",
-    "published": "2026-11-29",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-29",
-    "meta": {
-      "hotValue": 330539,
-      "rank": 19
-    }
   },
   {
     "source": "B站",
@@ -756,10 +752,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 14250,
-      "forks": 2557,
+      "stars": 14381,
+      "forks": 2631,
       "language": "Rust",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 6
     }
   },
   {
@@ -772,42 +768,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 7875,
-      "forks": 2525,
+      "stars": 9303,
+      "forks": 2888,
       "language": "Rust",
       "createdDaysAgo": 3
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "ProjectLeonida/mandy",
-    "summary": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-    "url": "https://github.com/ProjectLeonida/mandy",
-    "published": "2026-11-23T23:54:39Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-29",
-    "meta": {
-      "stars": 3409,
-      "forks": 725,
-      "language": "Python",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "fxceless/victory-fork",
-    "summary": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-    "url": "https://github.com/fxceless/victory-fork",
-    "published": "2026-11-24T18:02:37Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-29",
-    "meta": {
-      "stars": 3393,
-      "forks": 1016,
-      "language": "Rust",
-      "createdDaysAgo": 4
     }
   },
   {
@@ -820,10 +784,26 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 3347,
-      "forks": 516,
-      "language": "Assembly",
+      "stars": 3680,
+      "forks": 566,
+      "language": "Python",
       "createdDaysAgo": 4
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "ProjectLeonida/mandy",
+    "summary": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+    "url": "https://github.com/ProjectLeonida/mandy",
+    "published": "2026-11-23T23:54:39Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-29",
+    "meta": {
+      "stars": 3532,
+      "forks": 752,
+      "language": "Python",
+      "createdDaysAgo": 5
     }
   },
   {
@@ -836,10 +816,26 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 3203,
-      "forks": 481,
+      "stars": 3521,
+      "forks": 540,
       "language": "TypeScript",
       "createdDaysAgo": 4
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "fxceless/victory-fork",
+    "summary": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+    "url": "https://github.com/fxceless/victory-fork",
+    "published": "2026-11-24T18:02:37Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-29",
+    "meta": {
+      "stars": 3401,
+      "forks": 1014,
+      "language": "Rust",
+      "createdDaysAgo": 5
     }
   },
   {
@@ -852,10 +848,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 2950,
-      "forks": 623,
+      "stars": 3262,
+      "forks": 692,
       "language": "Swift",
-      "createdDaysAgo": 3
+      "createdDaysAgo": 4
     }
   },
   {
@@ -868,138 +864,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 2069,
-      "forks": 278,
+      "stars": 2301,
+      "forks": 294,
       "language": "JavaScript",
       "createdDaysAgo": 6
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "Leaf82770/windows-mica-backdrop-customizer",
-    "summary": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
-    "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-    "published": "2026-11-27T15:24:42Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-29",
-    "meta": {
-      "stars": 1800,
-      "forks": 0,
-      "language": "C#",
-      "createdDaysAgo": 1
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "quartzdev666/windows-pdf-editor",
-    "summary": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
-    "url": "https://github.com/quartzdev666/windows-pdf-editor",
-    "published": "2026-11-27T15:09:07Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-29",
-    "meta": {
-      "stars": 1773,
-      "forks": 0,
-      "language": "Python",
-      "createdDaysAgo": 1
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "Codelab781/windows-clipboard-sync-manager",
-    "summary": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
-    "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
-    "published": "2026-11-27T15:29:52Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-29",
-    "meta": {
-      "stars": 1725,
-      "forks": 0,
-      "language": "C#",
-      "createdDaysAgo": 1
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "hollow-445/windows-keyboard-manager",
-    "summary": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
-    "url": "https://github.com/hollow-445/windows-keyboard-manager",
-    "published": "2026-11-27T15:16:16Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-29",
-    "meta": {
-      "stars": 1665,
-      "forks": 0,
-      "language": "Haskell",
-      "createdDaysAgo": 1
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "ZigZagBoi1/ScarlettPort",
-    "summary": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
-    "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-    "published": "2026-11-24T09:36:26Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-29",
-    "meta": {
-      "stars": 1648,
-      "forks": 230,
-      "language": "Rust",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "Quill400/windows-image-viewer",
-    "summary": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
-    "url": "https://github.com/Quill400/windows-image-viewer",
-    "published": "2026-11-27T15:36:56Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-29",
-    "meta": {
-      "stars": 1620,
-      "forks": 0,
-      "language": "C++",
-      "createdDaysAgo": 1
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "riveran0226/windows-explorer-blur-mica",
-    "summary": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
-    "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
-    "published": "2026-11-27T15:22:34Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-29",
-    "meta": {
-      "stars": 1559,
-      "forks": 0,
-      "language": "C++",
-      "createdDaysAgo": 1
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "mist-8659/windows-mouse-keyboard-sharing-kvm",
-    "summary": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
-    "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
-    "published": "2026-11-27T15:27:54Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-29",
-    "meta": {
-      "stars": 1551,
-      "forks": 0,
-      "language": "C++",
-      "createdDaysAgo": 1
     }
   },
   {
@@ -1012,9 +880,137 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 1530,
-      "forks": 167,
+      "stars": 1919,
+      "forks": 216,
       "language": "Python",
+      "createdDaysAgo": 3
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "Leaf82770/windows-mica-backdrop-customizer",
+    "summary": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+    "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+    "published": "2026-11-27T15:24:42Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-29",
+    "meta": {
+      "stars": 1833,
+      "forks": 0,
+      "language": "C#",
+      "createdDaysAgo": 2
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "quartzdev666/windows-pdf-editor",
+    "summary": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+    "url": "https://github.com/quartzdev666/windows-pdf-editor",
+    "published": "2026-11-27T15:09:07Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-29",
+    "meta": {
+      "stars": 1801,
+      "forks": 0,
+      "language": "Python",
+      "createdDaysAgo": 2
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "Codelab781/windows-clipboard-sync-manager",
+    "summary": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+    "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+    "published": "2026-11-27T15:29:52Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-29",
+    "meta": {
+      "stars": 1762,
+      "forks": 0,
+      "language": "C#",
+      "createdDaysAgo": 2
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "ZigZagBoi1/ScarlettPort",
+    "summary": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+    "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+    "published": "2026-11-24T09:36:26Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-29",
+    "meta": {
+      "stars": 1721,
+      "forks": 240,
+      "language": "Rust",
+      "createdDaysAgo": 5
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "hollow-445/windows-keyboard-manager",
+    "summary": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+    "url": "https://github.com/hollow-445/windows-keyboard-manager",
+    "published": "2026-11-27T15:16:16Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-29",
+    "meta": {
+      "stars": 1698,
+      "forks": 0,
+      "language": "Haskell",
+      "createdDaysAgo": 2
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "Quill400/windows-image-viewer",
+    "summary": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+    "url": "https://github.com/Quill400/windows-image-viewer",
+    "published": "2026-11-27T15:36:56Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-29",
+    "meta": {
+      "stars": 1651,
+      "forks": 0,
+      "language": "C++",
+      "createdDaysAgo": 2
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "riveran0226/windows-explorer-blur-mica",
+    "summary": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+    "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+    "published": "2026-11-27T15:22:34Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-29",
+    "meta": {
+      "stars": 1603,
+      "forks": 1,
+      "language": "C++",
+      "createdDaysAgo": 2
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+    "summary": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+    "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+    "published": "2026-11-27T15:27:54Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-29",
+    "meta": {
+      "stars": 1589,
+      "forks": 1,
+      "language": "C++",
       "createdDaysAgo": 2
     }
   },
@@ -1028,10 +1024,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 1426,
-      "forks": 0,
+      "stars": 1469,
+      "forks": 1,
       "language": "C#",
-      "createdDaysAgo": 1
+      "createdDaysAgo": 2
     }
   },
   {
@@ -1044,26 +1040,26 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 1411,
+      "stars": 1457,
       "forks": 0,
       "language": "C#",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 6
     }
   },
   {
     "source": "GitHub新星",
-    "title": "umbradev315/ffmpeg-video-audio-converter",
-    "summary": "Free open-source FFmpeg GUI for Windows to convert video and audio, batch process media, and analyze quality.",
-    "url": "https://github.com/umbradev315/ffmpeg-video-audio-converter",
-    "published": "2026-11-23T21:37:25Z",
+    "title": "zortos293/XSEmu",
+    "summary": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+    "url": "https://github.com/zortos293/XSEmu",
+    "published": "2026-11-23T12:57:17Z",
     "lang": "en",
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 1328,
-      "forks": 1,
-      "language": "Kotlin",
-      "createdDaysAgo": 5
+      "stars": 1376,
+      "forks": 109,
+      "language": "Rust",
+      "createdDaysAgo": 6
     }
   }
 ]
