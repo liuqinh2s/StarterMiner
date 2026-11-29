@@ -91,6 +91,26 @@
   },
   {
     "source": "钛媒体",
+    "title": "具身智能的终局玩家，可能不是机器人公司",
+    "summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
+    "url": "https://www.tmtpost.com/8221832.html",
+    "published": "Sun, 29 Nov 2026 16:08:39 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "source": "钛媒体",
+    "title": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”",
+    "summary": "直至2026年4月底启动IPO辅导前半年，逸祥科技才首次引入外部融资，投资方为黑蚁资本与铭耀资本。",
+    "url": "https://www.tmtpost.com/8219944.html",
+    "published": "Sun, 29 Nov 2026 13:15:30 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-11-29"
+  },
+  {
+    "source": "钛媒体",
     "title": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
     "summary": "穷则变，变则通，通则久。对于国产芯片而言，外部把能租、能转、能绕的几条路一条条收走，剩下的选择就只剩自己把东西造出来。",
     "url": "https://www.tmtpost.com/8221633.html",
@@ -105,26 +125,6 @@
     "summary": "线上失速、小样救场，馥郁满铺的慢生意。",
     "url": "https://www.tmtpost.com/8221648.html",
     "published": "Sun, 29 Nov 2026 12:09:25 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-29"
-  },
-  {
-    "source": "钛媒体",
-    "title": "马云芯事",
-    "summary": "芯片这件事，马云显然一直惦记着。",
-    "url": "https://www.tmtpost.com/8221691.html",
-    "published": "Sun, 29 Nov 2026 11:42:30 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-29"
-  },
-  {
-    "source": "钛媒体",
-    "title": "营收增长与PS变化：A股一级行业五年估值位移的经济含义",
-    "summary": "本文要回答三个问题：PS 的五年变化由谁推动；估值上行有多少来自重估，多少是被收入收缩推上去的；涨幅与位置是否同步——一个行业的 PS 上行，是否也抬高了它在自己五年区间里的位置。",
-    "url": "https://www.tmtpost.com/8221742.html",
-    "published": "Sun, 29 Nov 2026 10:21:56 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-11-29"
@@ -720,6 +720,20 @@
     "fetchedAt": "2026-11-29"
   },
   {
+    "source": "微博",
+    "title": "#张朝阳庆幸搜狐没做大模型#",
+    "summary": "新",
+    "url": "https://s.weibo.com/weibo?q=%23张朝阳庆幸搜狐没做大模型%23",
+    "published": "2026-11-29",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-11-29",
+    "meta": {
+      "hotValue": 330539,
+      "rank": 19
+    }
+  },
+  {
     "source": "B站",
     "title": "AI大模型算法对抗大赛",
     "summary": "",
@@ -742,8 +756,8 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 14190,
-      "forks": 2541,
+      "stars": 14250,
+      "forks": 2557,
       "language": "Rust",
       "createdDaysAgo": 5
     }
@@ -758,26 +772,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 7271,
-      "forks": 2370,
+      "stars": 7875,
+      "forks": 2525,
       "language": "Rust",
       "createdDaysAgo": 3
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "fxceless/victory-fork",
-    "summary": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-    "url": "https://github.com/fxceless/victory-fork",
-    "published": "2026-11-24T18:02:37Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-29",
-    "meta": {
-      "stars": 3386,
-      "forks": 1011,
-      "language": "Rust",
-      "createdDaysAgo": 4
     }
   },
   {
@@ -790,10 +788,26 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 3314,
-      "forks": 712,
+      "stars": 3409,
+      "forks": 725,
       "language": "Python",
       "createdDaysAgo": 5
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "fxceless/victory-fork",
+    "summary": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+    "url": "https://github.com/fxceless/victory-fork",
+    "published": "2026-11-24T18:02:37Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-29",
+    "meta": {
+      "stars": 3393,
+      "forks": 1016,
+      "language": "Rust",
+      "createdDaysAgo": 4
     }
   },
   {
@@ -806,10 +820,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 3092,
-      "forks": 483,
+      "stars": 3347,
+      "forks": 516,
       "language": "Assembly",
-      "createdDaysAgo": 3
+      "createdDaysAgo": 4
     }
   },
   {
@@ -822,24 +836,24 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 3043,
-      "forks": 465,
+      "stars": 3203,
+      "forks": 481,
       "language": "TypeScript",
-      "createdDaysAgo": 3
+      "createdDaysAgo": 4
     }
   },
   {
     "source": "GitHub新星",
     "title": "Reukix/Reloc",
-    "summary": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+    "summary": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
     "url": "https://github.com/Reukix/Reloc",
     "published": "2026-11-25T17:29:48Z",
     "lang": "en",
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 2774,
-      "forks": 595,
+      "stars": 2950,
+      "forks": 623,
       "language": "Swift",
       "createdDaysAgo": 3
     }
@@ -854,10 +868,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 1860,
-      "forks": 256,
+      "stars": 2069,
+      "forks": 278,
       "language": "JavaScript",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 6
     }
   },
   {
@@ -886,7 +900,7 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 1772,
+      "stars": 1773,
       "forks": 0,
       "language": "Python",
       "createdDaysAgo": 1
@@ -926,6 +940,22 @@
   },
   {
     "source": "GitHub新星",
+    "title": "ZigZagBoi1/ScarlettPort",
+    "summary": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+    "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+    "published": "2026-11-24T09:36:26Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-29",
+    "meta": {
+      "stars": 1648,
+      "forks": 230,
+      "language": "Rust",
+      "createdDaysAgo": 5
+    }
+  },
+  {
+    "source": "GitHub新星",
     "title": "Quill400/windows-image-viewer",
     "summary": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
     "url": "https://github.com/Quill400/windows-image-viewer",
@@ -938,22 +968,6 @@
       "forks": 0,
       "language": "C++",
       "createdDaysAgo": 1
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "ZigZagBoi1/ScarlettPort",
-    "summary": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
-    "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-    "published": "2026-11-24T09:36:26Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-29",
-    "meta": {
-      "stars": 1600,
-      "forks": 225,
-      "language": "Rust",
-      "createdDaysAgo": 4
     }
   },
   {
@@ -998,8 +1012,8 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 1430,
-      "forks": 158,
+      "stars": 1530,
+      "forks": 167,
       "language": "Python",
       "createdDaysAgo": 2
     }
@@ -1014,7 +1028,7 @@
     "type": "signal",
     "fetchedAt": "2026-11-29",
     "meta": {
-      "stars": 1425,
+      "stars": 1426,
       "forks": 0,
       "language": "C#",
       "createdDaysAgo": 1
