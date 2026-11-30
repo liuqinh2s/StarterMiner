@@ -71,10 +71,60 @@
   },
   {
     "source": "钛媒体",
-    "title": "估值泡沫退去，才是小马智行和文远知行较量的开始",
-    "summary": "从广州到迪拜，小马和文远的Q3讲了什么故事？",
-    "url": "https://www.tmtpost.com/8222863.html",
-    "published": "Mon, 30 Nov 2026 17:12:57 +0800",
+    "title": "三星首款人形机器人曝光：灵巧手复用折叠屏铰链工艺",
+    "summary": "三星亮首款自研人形机器人原型，拟2027CES公开。",
+    "url": "https://www.tmtpost.com/8222781.html",
+    "published": "Mon, 30 Nov 2026 20:06:55 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "source": "钛媒体",
+    "title": "明阳智能终止德华芯片收购，十个月跨界航天并购终折戟",
+    "summary": "监管问询悬顶、主业巨亏承压，关联题材炒作终回归基本面。",
+    "url": "https://www.tmtpost.com/8223106.html",
+    "published": "Mon, 30 Nov 2026 19:38:02 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "source": "极客公园",
+    "title": "腾讯想对豆包，再来一次「偷袭珍珠港」",
+    "summary": "头图来源： AI 生成 4.19 亿 vs 3733 万，国内 AI 入口这一仗打到现在，正面战场的胜负已经没什么悬念。 据 QuestMobile 今年 9 月的数据，仅独立豆包 App 的月活就已达 4.19 亿，是第二名千问的 2.65 倍，第四名腾讯元宝的月活仅 3733 万，与豆包已不在同一量级。 在大众用户中，「有问题先问豆包」的行为惯性已经形成。靠同款产品正面追赶的窗口，基本关闭了。 但腾讯显然没打算认输。它只是换了一套打法，把突破口放在了元宝搜索上。 图片来源：元宝搜索 过去一个月，这条线的动作密度远超外界预期：先是 10 月下旬通过腾讯云对外开放 API，把搜索能力输出给全行业开发者；紧接着 11 月 11 日元宝搜索网页版上线，直接面向普通用户开放。而在微信生态内部，AI 搜索的渗透更早：读公众号长文时 @元宝就能生成结构化摘要，刷视频号可以一键唤起 AI 提炼核心信息，负一屏的 AI 搜索入口也在持续迭代，承接主动查询需求。 这些碎片化调用每天数以亿计，自然嵌入内容消费的全流程，多数用户甚至不会意识到，自己触发的是一套完整的搜索引擎能力。 这有点让人想起十年前的移",
+    "url": "http://www.geekpark.net/news/374702",
+    "published": "Mon, 30 Nov 2026 22:14:42 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "source": "极客公园",
+    "title": "GLM-5.4 实测：Loop 给大模型带来了什么",
+    "summary": "头图来源：智谱 近日，智谱发布了新一代旗舰大模型 GLM-5.4。这一次，模型迭代的逻辑和过去有所不同。 前两年，每一代新模型发布，讲的大多是一个关于模型能力的故事：更大的参数、更高的跑分，以及新的能力边界。而 GLM-5.4 的核心变化却是在底层架构——智谱首次在 750B 级旗舰基座上落地 Loop Transformer 架构，试图通过重复利用网络层提升计算深度，在不堆参数的情况下提升模型表现。 这也符合当下主流大模型的发展趋势：随着 AI 从聊天工具走向能够执行复杂任务的 Agent，算力消耗和使用成本快速增长，如何更经济、更高效地实现能力提升，正在成为行业的重要课题。 今年以来，凭借 GLM 系列模型在 Coding、Agent 工具调用等场景中的表现，智谱在全球开发者群体中获得了不少关注。而这些场景，恰恰对模型的能力、效率和成本都提出了更高的要求。 那么，换了一种底层架构的 GLM-5.4，用起来到底有什么不一样？模型上线后，我们第一时间进行了实测。 实测 GLM 5.4：长任务拆解见深度，短交互适配待打磨 在实测过程中，我尝试用智谱 GLM 5.4 复刻一个毛毡小游戏，跑",
+    "url": "http://www.geekpark.net/news/374703",
+    "published": "Mon, 30 Nov 2026 22:10:44 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "source": "极客公园",
+    "title": "体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新",
+    "summary": "头图来源：AI 生成 11 月 24 日上午，豆包旗下个人智能体「小豆」正式开启公测，公测阶段采用邀请制，用户凭邀请码开通，并获得相应的免费额度。 最近热度有所回落的 Personal AI 领域，终于迎来了一个备受关注的大厂玩家。 两个月前，Meta Muse 在北美上线，据 Sensor Tower 数据，其上线 40 天美国下载量即突破 1000 万，成为有史以来达成这一速度最快的 12 款应用之一，Personal Agent 的热度就此被瞬间点燃。 此后两个月，海外各大模型公司与创业团队密集跟进，包括 xAI 的 Grok Bot、OpenAI 的 Dots、Anthropic 的 Claude Duet、创业公司 Instinct 等产品。 但赛道的热度始终跑在验证之前。Muse 上线两个月积累千万级用户，30 日留存仅为 17.1%，尝鲜用户能否沉淀为长期使用习惯，行业至今没有给出答案。 国内市场则在一段时间里已经沉寂不少，创业公司里，除了 Today AI，尚未有什么产品被大众所了解；大厂里，腾讯元宝推出的小元在周五开放内测申请链接不久后迅速关闭，备受期待的微信小微也仍",
+    "url": "http://www.geekpark.net/news/374701",
+    "published": "Mon, 30 Nov 2026 22:05:53 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "source": "极客公园",
+    "title": "全世界的密码学专家，被 AI 吓「应激」了",
+    "summary": "作者｜桦林舞王 编辑｜靖宇 过去三十年，全球密码学家和金融机构一直悬着一把剑，叫量子计算。但造出大型容错量子计算机的物理门槛实在太高，整个行业形成了一种默契，觉得真正的危机还很遥远，升级防御可以按部就班。 密码学专家成了「应急组织」｜头图来源：CIRG 官网 直到 2026 年 11 月 29 日，21 位全球最顶级的密码学家，突然联手建起了一个黑底白字的极简网站，成立了一个专门应对「加密被攻破」的独立应急组织。 没有硬件突破，没有量子霸权，把密码学界逼进战时状态的，正是过去两个月里在纯数学领域狂飙突进的 AI。 一条推文引发的 560 万次恐慌 北京时间 2026 年 11 月 29 日下午 16 点 29 分，Anthropic 安全工程师 Steve Weis 在 X 上发了一条极其简短的动态。正文只有两行字，「Cryptography Incident Review Group」，以及一个网址「cirg.org」。没有任何解释，连标点符号都懒得打。 在 AI 破解密码传闻已经暗流涌动了一整周的敏感节点，一个顶尖 AI 实验室的安全工程师甩出这样一个名字，瞬间点燃了科技圈和币圈的",
+    "url": "http://www.geekpark.net/news/374698",
+    "published": "Mon, 30 Nov 2026 20:52:45 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-11-30"
@@ -320,46 +370,6 @@
     "fetchedAt": "2026-11-30"
   },
   {
-    "source": "极客公园",
-    "title": "关于混元 4 模型、算力、刷榜与 RSI，姚顺雨回应一切",
-    "summary": "头图来源：ChatGPT 生成 11 月 21 日凌晨，腾讯首席 AI 科学家、混元大模型负责人姚顺雨和混元团队的研究员现身 Reddit LocalLLaMA 社区，开启了混元团队史上第一场面向全球开发者的公开 AMA。 图片来源：x 两小时内，姚顺雨和混元团队解答了 300 余条开发者提问，从底层架构取舍到长期路线规划，从量化落地经验到开源生态适配，几乎覆盖了当前开源大模型领域所有核心争议与关切。 过去不到一个月，混元刚刚完成一轮高密度产品发布——11 月 4 日推出的 Hy4 首次跻身全球最强开源模型之列，拿下 Agent Arena 开源模型榜首、Artificial Analysis 中国模型第二的成绩；一周后，定位「极致性价比」的 Hy4 flash 快速跟进，单任务成本仅为 Hy4 的二十分之一，上线首日 Token 调用量便突破 50 万亿。 如果把时间倒回九个月前—— 今年 2 月，混元才刚刚完成预训练与强化学习基础设施的全面重建。从重建底座到连发两款标杆级模型，九个月、平均每两个月一个大版本的迭代速度，背后是「preview 先行、正式版跟进」的闭环研发逻辑：把真实",
-    "url": "http://www.geekpark.net/news/374301",
-    "published": "Sun, 22 Nov 2026 09:56:28 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "极客公园",
-    "title": "黄仁勋遭董事会罢免主要原因曝光；《GTA6》首发收入 37.9 亿美元，超《复联 4》总票房；马斯克收到上海工厂员工特制边角料手办",
-    "summary": "《GTA6》首发收入达 37.9 亿美元，超越《复仇者联盟 4》总票房 Take-Two Interactive 表示，《侠盗猎车手 6》（GTA6）的预购加上首发当日销售额达到 37.9 亿美元，这不仅创下电子游戏史上最高首发收入纪录，也大概率是娱乐史上所有创意作品中规模最大的首发。这场现象级首发展现了游戏 IP 在商业、文化以及好莱坞层面的巨大价值。 GTA6 的首发收入已经超过影史票房冠军《复仇者联盟 4：终局之战》的全球总票房 29 亿美元。 本次首发热度极高，甚至在周四改变了全球互联网流量走向。 互联网交换中心运营商 DE-CIX 称，该游戏上线催生全球数据流量新纪录。GTA6 上线时段的数据吞吐量，较今年年初常规周均值高出 25%。 Streams Charts 的数据显示，它同时创下直播观看纪录，全平台峰值在线观众 791 万人，流量主要来自 Twitch 和 YouTube。（来源：环球市场播报） 马斯克称 FSD V15 下个月将全面推送 特斯拉 CEO 伊隆·马斯克在 X 平台上发帖称，FSD V15 版本下个月将全面推送。他写道：「SFT（有监督微调）与其说是「微",
-    "url": "http://www.geekpark.net/news/374300",
-    "published": "Sun, 22 Nov 2026 09:05:22 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "极客公园",
-    "title": "林俊旸新公司估值升至 50 亿美元；丁磊：短剧爆发冲击游戏产业；华为新品牌星芒发布首款阔直板手机",
-    "summary": "传林俊旸 AI 初创公司完成新融资，估值翻倍至 50 亿美元 据彭博社报道，阿里巴巴集团前 AI 负责人林俊旸创办的语用科技 ( Pragmatik Labs)，已完成新一轮融资，估值达 50 亿美元，短短几个月内估值翻了一倍多。 林俊旸曾是阿里的明星研究员，在离职后于今年夏季创立语用科技。据知情人士称，语用科技在最近结束的一轮融资中筹集了数千万美元资金。今年 8 月，该公司在首次融资中筹集了数亿美元，当时估值为 20 亿美元。 知情人士称，语用科技的新投资者包括华业天成资本、鼎晖投资以及汽车制造商吉利汽车。 语用科技总部位于上海，致力于开发面向数字世界和物理世界的 AI 智能体。该公司首轮融资的投资方包括高榕创投、红杉中国、腾讯以及上海未来产业基金。（来源：凤凰网科技） 网传张楠、谢欣将离职，本人辟谣：信息不准确 11 月 20 日午间，有媒体报道称，原抖音 CEO 张楠、原飞书 CEO 谢欣将从字节跳动离职。字节相关负责人回应称该信息不准确。 谢欣本人则在朋友圈辟谣：「媒体今天发的所谓『独家』的假新闻，浪费我大把时间去回复大家。」 值得注意的是，谢欣还将自己的微信名称改成带有「假新",
-    "url": "http://www.geekpark.net/news/374299",
-    "published": "Sat, 21 Nov 2026 08:17:10 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "极客公园",
-    "title": "估值 410 亿美元，贝佐斯打造「物理世界的 OpenAI」",
-    "summary": "作者｜宇航猿 编辑｜靖宇 AI 吞掉了软件，现在，它要吞掉工业了。 卸任亚马逊 CEO 五年后，杰夫·贝佐斯没忍住，又给自己找了个班上。 当地时间 2026 年 11 月 17 日，加州门洛帕克的 Semafor「硅谷与世界」峰会现场，贝佐斯和物理学家维克·巴贾杰（Vik Bajaj）罕见同台。 他现在的最新头衔，是 AI 初创公司 Prometheus 的联合创始人兼联席 CEO 。这是自 2021 年交出亚马逊帅印后，这位商业巨头首次重回一线担任 CEO。 早在 2024 年底种子期就掏钱投资的贝佐斯，在台上毫不掩饰自己的兴奋，直言项目进展太快，自己根本「没法坐在场边干看着」。 能让贝佐斯重返战场的，是个大赌局。 点开 Prometheus 的官网首页，目前只有极简的品牌标识与暖色光晕背景，几乎看不到任何公开的产品细节。但在水面之下， 这家仅有约 250 名员工的神秘公司，估值已经飙升至 410 亿美元，累计筹集了约 145 亿美元资金 。 极度低调的 Prometheus 官网首页目前仅展示品牌标识，尚未向公众开放工具集｜图片来源：Prometheus 官网 在长达 32 分钟的",
-    "url": "http://www.geekpark.net/news/374282",
-    "published": "Fri, 20 Nov 2026 16:24:30 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
     "source": "爱范儿",
     "title": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
     "summary": "· iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 · 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 · 神舟二十三号成功着陆，中国空间站首名外籍航天员返回 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -371,40 +381,50 @@
   },
   {
     "source": "TechCrunch",
+    "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
+    "summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
+    "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+    "published": "Mon, 30 Nov 2026 15:30:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+    "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+    "published": "Mon, 30 Nov 2026 14:23:06 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+    "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "published": "Mon, 30 Nov 2026 14:11:43 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "published": "Mon, 30 Nov 2026 13:47:50 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "source": "TechCrunch",
     "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
     "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
     "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
     "published": "Mon, 30 Nov 2026 00:00:00 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "published": "Sun, 29 Nov 2026 21:54:57 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-    "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-    "published": "Sun, 29 Nov 2026 15:36:00 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "published": "Thu, 26 Nov 2026 16:00:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-11-30"
@@ -690,218 +710,14 @@
     "fetchedAt": "2026-11-30"
   },
   {
-    "source": "Hacker News",
-    "title": "Isar Aerospace moves forward with Canadian launch site – SpaceNews",
-    "summary": "Article URL: https://spacenews.com/isar-aerospace-moves-forward-with-canadian-launch-site/ Comments URL: https://news.ycombinator.com/item?id=50698237 Points: 2 # Comments: 0",
-    "url": "https://spacenews.com/isar-aerospace-moves-forward-with-canadian-launch-site/",
-    "published": "Mon, 30 Nov 2026 10:46:54 +0000",
+    "source": "The Verge",
+    "title": "These gaming laptop Cyber Monday deals offer much better prices for the latest Nvidia GPUs",
+    "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There […]",
+    "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+    "published": "2026-11-30T15:38:00-05:00",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "My friends new startup sells toilets and toilet paper",
-    "summary": "Article URL: https://virrolife.com/products/renew-compost-toilet-manual?variant=42813587030091 Comments URL: https://news.ycombinator.com/item?id=50693232 Points: 3 # Comments: 0",
-    "url": "https://virrolife.com/products/renew-compost-toilet-manual?variant=42813587030091",
-    "published": "Sun, 29 Nov 2026 22:52:03 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Amazon to buy Israeli startup Decart for a reported $7.5B",
-    "summary": "Article URL: https://www.timesofisrael.com/amazon-to-buy-israeli-startup-decart-for-a-reported-7-5-billion-tapping-ai-talent/ Comments URL: https://news.ycombinator.com/item?id=50689354 Points: 5 # Comments: 0",
-    "url": "https://www.timesofisrael.com/amazon-to-buy-israeli-startup-decart-for-a-reported-7-5-billion-tapping-ai-talent/",
-    "published": "Sun, 29 Nov 2026 16:21:43 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "I made OpnSky it powers Startup Tech",
-    "summary": "Article URL: https://opnsky.com Comments URL: https://news.ycombinator.com/item?id=50684222 Points: 2 # Comments: 1",
-    "url": "https://opnsky.com",
-    "published": "Sun, 29 Nov 2026 01:54:18 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "How $1T in US Defense funding is reshaping hardware innovation in SF",
-    "summary": "Article URL: https://robotsandstartups.substack.com/p/how-1-trillion-in-us-defense-funding Comments URL: https://news.ycombinator.com/item?id=50683941 Points: 1 # Comments: 0",
-    "url": "https://robotsandstartups.substack.com/p/how-1-trillion-in-us-defense-funding",
-    "published": "Sun, 29 Nov 2026 01:09:57 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "At YC Startup School, No One Cares About Anything",
-    "summary": "Article URL: https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares Comments URL: https://news.ycombinator.com/item?id=50681524 Points: 122 # Comments: 24",
-    "url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares",
-    "published": "Sat, 28 Nov 2026 20:09:15 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Hank Green self-funding ClockwiseTV, curated educational video platform for kids",
-    "summary": "Article URL: https://techcrunch.com/2026/11/17/hank-green-is-self-funding-clockwisetv-a-curated-educational-video-platform-for-kids/ Comments URL: https://news.ycombinator.com/item?id=50681074 Points: 6 # Comments: 0",
-    "url": "https://techcrunch.com/2026/11/17/hank-green-is-self-funding-clockwisetv-a-curated-educational-video-platform-for-kids/",
-    "published": "Sat, 28 Nov 2026 19:18:40 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "SpaceX to launch a million satellites but their environmental impact isn't known",
-    "summary": "Article URL: https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767 Comments URL: https://news.ycombinator.com/item?id=50680253 Points: 8 # Comments: 0",
-    "url": "https://theconversation.com/spacex-plans-to-launch-a-million-new-satellites-but-their-environmental-impact-has-barely-been-assessed-297767",
-    "published": "Sat, 28 Nov 2026 18:02:11 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Ask HN: YC startup not paying for a take-home. What to do?",
-    "summary": "First of all, using a throwaway as I am not comfortable going fully public yet, but this post has enough information that the involved parties will know who I am and how to reach out. Earlier in the year I was approached by a prominent YC startup of a recent batch for an interview process, which included a fairly lengthy take home, took me 14 hours of work. After submitting the project and going through a debrief interview, communication with the company became increasingly difficult. Eventually",
-    "url": "https://news.ycombinator.com/item?id=50673800",
-    "published": "Sat, 28 Nov 2026 02:23:08 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "GTA 6 crashes into top end of music chart after its record launch",
-    "summary": "Article URL: https://www.bbc.com/news/articles/ckp80d8vz1ego Comments URL: https://news.ycombinator.com/item?id=50673756 Points: 2 # Comments: 0",
-    "url": "https://www.bbc.com/news/articles/ckp80d8vz1ego",
-    "published": "Sat, 28 Nov 2026 02:15:26 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "208 startup directories checked by hand: the 71 that give a followed link",
-    "summary": "Article URL: https://listhero.app/directories/ Comments URL: https://news.ycombinator.com/item?id=50671833 Points: 3 # Comments: 1",
-    "url": "https://listhero.app/directories/",
-    "published": "Fri, 27 Nov 2026 21:27:27 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "South Africa Launches $5.9M AI Startup Fund",
-    "summary": "Article URL: https://www.forbesafrica.com/current-affairs/2026/11/25/south-africa-launches-5-9-million-ai-start-up-initiative-professor-underlines-requirements Comments URL: https://news.ycombinator.com/item?id=50663999 Points: 2 # Comments: 0",
-    "url": "https://www.forbesafrica.com/current-affairs/2026/11/25/south-africa-launches-5-9-million-ai-start-up-initiative-professor-underlines-requirements",
-    "published": "Fri, 27 Nov 2026 07:46:45 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "CXMT Accelerates 4F² DRAM Push, Eyes Year-End Server DDR5 Rdimm Launch",
-    "summary": "Article URL: https://www.trendforce.com/news/2026/10/12/news-cxmt-accelerates-4f%c2%b2-dram-push-eyes-year-end-server-ddr5-rdimm-launch/ Comments URL: https://news.ycombinator.com/item?id=50661634 Points: 1 # Comments: 0",
-    "url": "https://www.trendforce.com/news/2026/10/12/news-cxmt-accelerates-4f%c2%b2-dram-push-eyes-year-end-server-ddr5-rdimm-launch/",
-    "published": "Fri, 27 Nov 2026 01:11:59 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "ESO statement on approval of launch of one million space data centres",
-    "summary": "Article URL: https://www.eso.org/public/news/eso2614/ Comments URL: https://news.ycombinator.com/item?id=50661224 Points: 48 # Comments: 64",
-    "url": "https://www.eso.org/public/news/eso2614/",
-    "published": "Fri, 27 Nov 2026 00:03:44 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Ask HN: What is the OpenRouter equivalent to launch in 2026?",
-    "summary": "What type of AI related business would you start that A) has a real value for its users and B) could realistically be bootstrapped and build by single person? I know OpenRouter wasn't launched by single person, but you get what I mean, it wouldn't have been overwhelming for a single good developer to build and launch. Since I don't only want to leech value I will give one idea myself: Hosting and access to unrestricted open source LLMs for cybersecurity, agent testing, defense & biological resea",
-    "url": "https://news.ycombinator.com/item?id=50660683",
-    "published": "Thu, 26 Nov 2026 22:44:05 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "UK to launch first licensing scheme for knife sales",
-    "summary": "Article URL: https://www.theguardian.com/uk-news/2026/nov/25/uk-knife-sales-licensing-scheme Comments URL: https://news.ycombinator.com/item?id=50660324 Points: 2 # Comments: 1",
-    "url": "https://www.theguardian.com/uk-news/2026/nov/25/uk-knife-sales-licensing-scheme",
-    "published": "Thu, 26 Nov 2026 22:04:36 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Z.ai clarifies GLM-5.5 has not been delayed, scheduled for December launch",
-    "summary": "Article URL: https://reddit.com/r/LocalLLaMA/comments/1y6260i/zai_clarifies_glm55_has_not_been_delayed/ Comments URL: https://news.ycombinator.com/item?id=50657724 Points: 27 # Comments: 4",
-    "url": "https://reddit.com/r/LocalLLaMA/comments/1y6260i/zai_clarifies_glm55_has_not_been_delayed/",
-    "published": "Thu, 26 Nov 2026 17:55:10 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Microsoft GitHub Deletes Tweet Celebrating PS5 Repo after GTA VI launch",
-    "summary": "Article URL: https://kotaku.com/github-microsoft-ps5-anyps5-emulation-sony-grand-theft-auto-gta6-2001000617 Comments URL: https://news.ycombinator.com/item?id=50657637 Points: 4 # Comments: 0",
-    "url": "https://kotaku.com/github-microsoft-ps5-anyps5-emulation-sony-grand-theft-auto-gta6-2001000617",
-    "published": "Thu, 26 Nov 2026 17:46:49 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "CheeseDB 0.5: 8x faster startup with snapshots, plus a server, Docker and Helm",
-    "summary": "Article URL: https://github.com/govinargo-labs/cheesedb Comments URL: https://news.ycombinator.com/item?id=50657523 Points: 2 # Comments: 0",
-    "url": "https://github.com/govinargo-labs/cheesedb",
-    "published": "Thu, 26 Nov 2026 17:36:33 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Neuralink Receives FDA Approval to Launch Link Pivotal Study",
-    "summary": "Article URL: https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/ Comments URL: https://news.ycombinator.com/item?id=50654405 Points: 3 # Comments: 0",
-    "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
-    "published": "Thu, 26 Nov 2026 12:06:37 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "微博",
-    "title": "#奈雪创始人夫妇被传资不抵税#",
-    "summary": "",
-    "url": "https://s.weibo.com/weibo?q=%23奈雪创始人夫妇被传资不抵税%23",
-    "published": "2026-11-30",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-30",
-    "meta": {
-      "hotValue": 303463,
-      "rank": 32
-    }
   },
   {
     "source": "GitHub新星",
@@ -913,26 +729,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 10127,
-      "forks": 3068,
+      "stars": 10846,
+      "forks": 3214,
       "language": "Rust",
       "createdDaysAgo": 4
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "nexu-io/opengame",
-    "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-    "url": "https://github.com/nexu-io/opengame",
-    "published": "2026-11-25T10:35:45Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-30",
-    "meta": {
-      "stars": 3945,
-      "forks": 598,
-      "language": "TypeScript",
-      "createdDaysAgo": 5
     }
   },
   {
@@ -945,9 +745,25 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 3928,
-      "forks": 611,
-      "language": "Python",
+      "stars": 4183,
+      "forks": 638,
+      "language": "Assembly",
+      "createdDaysAgo": 5
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "nexu-io/opengame",
+    "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "url": "https://github.com/nexu-io/opengame",
+    "published": "2026-11-25T10:35:45Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-30",
+    "meta": {
+      "stars": 4100,
+      "forks": 629,
+      "language": "TypeScript",
       "createdDaysAgo": 5
     }
   },
@@ -961,10 +777,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 3801,
-      "forks": 894,
+      "stars": 4014,
+      "forks": 1029,
       "language": "Swift",
-      "createdDaysAgo": 4
+      "createdDaysAgo": 5
     }
   },
   {
@@ -977,10 +793,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 3398,
-      "forks": 1014,
+      "stars": 3395,
+      "forks": 1010,
       "language": "Rust",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 6
     }
   },
   {
@@ -993,10 +809,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 2792,
-      "forks": 292,
+      "stars": 3286,
+      "forks": 334,
       "language": "Python",
-      "createdDaysAgo": 3
+      "createdDaysAgo": 4
     }
   },
   {
@@ -1009,10 +825,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1909,
+      "stars": 2127,
       "forks": 1,
       "language": "C#",
-      "createdDaysAgo": 2
+      "createdDaysAgo": 3
     }
   },
   {
@@ -1025,26 +841,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1869,
-      "forks": 0,
+      "stars": 2095,
+      "forks": 1,
       "language": "Python",
-      "createdDaysAgo": 2
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "ZigZagBoi1/ScarlettPort",
-    "summary": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
-    "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-    "published": "2026-11-24T09:36:26Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-30",
-    "meta": {
-      "stars": 1779,
-      "forks": 245,
-      "language": "Rust",
-      "createdDaysAgo": 6
+      "createdDaysAgo": 3
     }
   },
   {
@@ -1057,10 +857,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1763,
-      "forks": 0,
+      "stars": 2014,
+      "forks": 1,
       "language": "Haskell",
-      "createdDaysAgo": 2
+      "createdDaysAgo": 3
     }
   },
   {
@@ -1073,26 +873,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1742,
+      "stars": 1998,
       "forks": 1,
       "language": "C++",
-      "createdDaysAgo": 2
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "riveran0226/windows-explorer-blur-mica",
-    "summary": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
-    "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
-    "published": "2026-11-27T15:22:34Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-30",
-    "meta": {
-      "stars": 1675,
-      "forks": 2,
-      "language": "C++",
-      "createdDaysAgo": 2
+      "createdDaysAgo": 3
     }
   },
   {
@@ -1105,10 +889,42 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1670,
+      "stars": 1952,
       "forks": 2,
       "language": "C++",
-      "createdDaysAgo": 2
+      "createdDaysAgo": 3
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "riveran0226/windows-explorer-blur-mica",
+    "summary": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+    "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+    "published": "2026-11-27T15:22:34Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-30",
+    "meta": {
+      "stars": 1944,
+      "forks": 2,
+      "language": "C++",
+      "createdDaysAgo": 3
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "ZigZagBoi1/ScarlettPort",
+    "summary": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+    "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+    "published": "2026-11-24T09:36:26Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-30",
+    "meta": {
+      "stars": 1887,
+      "forks": 252,
+      "language": "Rust",
+      "createdDaysAgo": 6
     }
   },
   {
@@ -1121,10 +937,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1553,
+      "stars": 1850,
       "forks": 1,
       "language": "C#",
-      "createdDaysAgo": 2
+      "createdDaysAgo": 3
     }
   },
   {
@@ -1137,25 +953,9 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1452,
+      "stars": 1751,
       "forks": 2,
       "language": "C++",
-      "createdDaysAgo": 2
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "sol1560/Captae",
-    "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-    "url": "https://github.com/sol1560/Captae",
-    "published": "2026-11-26T17:28:47Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-30",
-    "meta": {
-      "stars": 1440,
-      "forks": 181,
-      "language": "Rust",
       "createdDaysAgo": 3
     }
   },
@@ -1169,10 +969,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1434,
-      "forks": 0,
+      "stars": 1738,
+      "forks": 1,
       "language": "C#",
-      "createdDaysAgo": 2
+      "createdDaysAgo": 3
     }
   },
   {
@@ -1185,10 +985,26 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1319,
+      "stars": 1664,
       "forks": 0,
       "language": "C#",
-      "createdDaysAgo": 2
+      "createdDaysAgo": 3
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "readmet3xt-lab/foxhound",
+    "summary": "VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title.",
+    "url": "https://github.com/readmet3xt-lab/foxhound",
+    "published": "2026-11-26T21:26:45Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-30",
+    "meta": {
+      "stars": 1662,
+      "forks": 238,
+      "language": "Rust",
+      "createdDaysAgo": 4
     }
   },
   {
@@ -1201,10 +1017,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1318,
+      "stars": 1634,
       "forks": 0,
       "language": "C#",
-      "createdDaysAgo": 2
+      "createdDaysAgo": 3
     }
   },
   {
@@ -1217,10 +1033,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1305,
+      "stars": 1633,
       "forks": 1,
       "language": "C++",
-      "createdDaysAgo": 2
+      "createdDaysAgo": 3
     }
   }
 ]
