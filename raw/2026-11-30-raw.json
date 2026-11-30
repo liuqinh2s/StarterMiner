@@ -1,15 +1,5 @@
 [
   {
-    "source": "少数派",
-    "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-    "summary": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。 查看全文",
-    "url": "https://sspai.com/post/116773",
-    "published": "Thu, 26 Nov 2026 17:30:00 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
     "source": "创业邦",
     "title": "中国商飞等在上海成立私募投资基金 出资额20亿",
     "summary": "天眼查App显示，近日，商飞私募投资基金（上海）合伙企业（有限合伙）成立，执行事务合伙人为商飞私募基金管理（上海）有限责任公司，出资额20亿元人民币，经营范围为以私募基金从事股权投资、投资管理、资产管理等活动。合伙人信息显示，该基金由中国商飞旗下商飞资本有限公司、建信信托有限责任公司、国开科技创业投资有限责任公司、上海浦东引领区投资中心（有限合伙）、上海国盛（集团）有限公司、商飞私募基金管理（上海）有限责任公司共同出资。",
@@ -81,70 +71,30 @@
   },
   {
     "source": "钛媒体",
-    "title": "AI订单越签越多，债券收益率冲上17.9%：循环融资快转不动了",
-    "summary": "AI繁荣的资金暗线。",
-    "url": "https://www.tmtpost.com/8221015.html",
-    "published": "Mon, 30 Nov 2026 11:57:23 +0800",
+    "title": "估值泡沫退去，才是小马智行和文远知行较量的开始",
+    "summary": "从广州到迪拜，小马和文远的Q3讲了什么故事？",
+    "url": "https://www.tmtpost.com/8222863.html",
+    "published": "Mon, 30 Nov 2026 17:12:57 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-11-30"
   },
   {
-    "source": "钛媒体",
-    "title": "DeepSeek把大模型成本账摊到聊天框里",
-    "summary": "DeepSeek开始向C端用户展示对话算力成本账单。",
-    "url": "https://www.tmtpost.com/8220874.html",
-    "published": "Mon, 30 Nov 2026 11:54:00 +0800",
+    "source": "极客公园",
+    "title": "一家百年美妆公司的科技长期主义",
+    "summary": "走进 2026 年进博会消费品展区，欧莱雅的展台很难被忽略。展台中央，引人注目的大型艺术装置作品「龙凤美神」，引导参观者开启对「美之奥德赛」的探索。展台前，不少人排着队，等待亲身体验最新的美妆科技：把面部取样贴片贴在脸上，放进形似「电饭煲」的仪器，几分钟就能拿到个性化皮肤报告；再往前走，K-SCAN AI 智能精测仪用三种光源分析头皮，快速输出评级与风险分析。 巴黎卡诗 K-SPA「院线级」护理（K-SCAN+K-STATION） 从不断推陈出新的美妆产品，到大胆前瞻的美妆科技探索，创新始终是欧莱雅鲜明的标签。而走进展台，人们看到的是这份创新背后更深厚的科技积淀，以及欧莱雅对美妆未来的持续探索。除了展台上这些新奇的体验，更值得关注的变化藏在看不见的地方：AI 开始参与分子设计和配方预测，科学家能够按照具体需求个体化构建不同肤质的模型，而新一轮生命科学研究，则让「皮肤寿命」的研究和延长，有了更多可能性。 欧莱雅对科技的投入并非从这轮 AI 热潮才开始。早在 2010 年，欧莱雅集团就启动数字化转型，2018 年进一步明确了美妆科技的发展方向。今天的问题已经不只是如何在产品里加入新技术，而",
+    "url": "http://www.geekpark.net/news/374687",
+    "published": "Mon, 30 Nov 2026 16:35:00 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-11-30"
   },
   {
-    "source": "钛媒体",
-    "title": "奔驰、小鹏、特斯拉相继推出付费功能，欧洲“自动驾驶订阅时代”开启",
-    "summary": "欧洲开启“自动驾驶订阅时代”。",
-    "url": "https://www.tmtpost.com/8220871.html",
-    "published": "Mon, 30 Nov 2026 11:28:00 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "钛媒体",
-    "title": "中国神华连发三份公告，董事长空缺20个月后，换帅只是开始，还债才是正题",
-    "summary": "神华同日换董事长并融资，核心为平衡负债与保供盈利。",
-    "url": "https://www.tmtpost.com/8222428.html",
-    "published": "Mon, 30 Nov 2026 11:23:28 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "钛媒体",
-    "title": "人形机器人与太空的十五年：在地球上寻找答案",
-    "summary": "11月25日，神舟二十四号将三名航天员送入太空，一天后，一台俄罗斯人形机器人也抵达了国际空间站。鲜为人知的是，今天蓬勃发展的人形机器人产业，与十五年前的航天研究有着密切联系。",
-    "url": "https://www.tmtpost.com/8222352.html",
-    "published": "Mon, 30 Nov 2026 10:30:00 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "钛媒体",
-    "title": "从真人到AIGC：内容行业的旧报价单失效了？",
-    "summary": "一个以查证和科学传播见长的创作者，开始怀疑自己是否过度依赖 AI；与此同时，Snapchat 把“真人制作”写进推荐规则。",
-    "url": "https://www.tmtpost.com/8222262.html",
-    "published": "Mon, 30 Nov 2026 10:18:00 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "钛媒体",
-    "title": "创新药半年BD千亿，器械只能一台台卖：两套不相交的估值坐标系",
-    "summary": "创新药千亿BD多为绑定临床与商业化节点的或有对价，器械出海则靠本地注册、服务和渠道的重资产复利；两者估值坐标系不相交，器械不会迎来创新药式BD爆发。",
-    "url": "https://www.tmtpost.com/8221833.html",
-    "published": "Mon, 30 Nov 2026 10:12:00 +0800",
+    "source": "极客公园",
+    "title": "三十而立前夜, 广汽在广州车展交了一份怎样的答卷?",
+    "summary": "主场作战的广汽, 这次没有只拿一款爆款车说事。它端出了六个品牌、73 辆展车, 还有一套叫「双 V 模型」的产品开发方法论。 11 月 27 日, 第二十四届广州国际汽车展览会开幕。广汽集团携传祺、昊铂、埃安、启境、广汽本田、广汽丰田六大品牌, 集结在广交会展馆 A 区 2.2 号馆, 办了一场主题为「双轮驱动, 品质同行」的新闻发布会。 发布会上, 新车和新 LOGO 不少。但把这些信息串起来看, 广汽想讲的其实是一件事:行业进入攻坚期, 靠单点爆款撑不住, 得有一套能反复兑现的体系。 一、「双 V 模型」:让市场和技术互相咬合 广汽集团总经理閤先庆介绍了「市场+技术」双轮驱动的「双 V 模型」。思路是用市场需求定义产品, 用硬核技术支撑产品, 再用前瞻技术去开辟新的市场品类。 广汽称, 产品开发正在从「工程师思维」转向「用户思维」。几个例子可以看出这种转向的落点: 埃安 i60 与传祺越 7 包揽了中国智驾大赛南昌站冠亚军。启境 GX7 靠「二十秒成床」, 把大床房搬进了座舱。埃安 Ray7 则把大 5 米轿车的百公里电耗带进了「9 字头」。 这些都是很具体的场景和数字, 而不是抽",
+    "url": "http://www.geekpark.net/news/374676",
+    "published": "Mon, 30 Nov 2026 15:28:06 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-11-30"
@@ -410,26 +360,6 @@
     "fetchedAt": "2026-11-30"
   },
   {
-    "source": "极客公园",
-    "title": "1.27 万亿美元，Anthropic 挂牌上市；吴泳铭：千问已在平头哥芯片训练下一代模型；苹果被曝自研 AI 智能体｜极客早知道",
-    "summary": "「史上最大 IPO」：Anthropic 上市首日收盘大涨 17%，市值达 1.27 万亿美元 11 月 20 日消息，AI 公司 Anthropic 于当地时间 11 月 19 日在美国纳斯达克上市， 首日股价以 97.17 美元（现汇率约合 649.2 元人民币）收盘，较 83 美元（现汇率约合 554.5 元人民币）的发行价上涨 17.07%。 该股开盘即报 111.5 美元（现汇率约合 744.9 元人民币），较发行价高出约 34.3%；盘中一度突破 115 美元（现汇率约合 768.3 元人民币），随后回落至 100 美元（现汇率约合 668.1 元人民币）下方。 按收盘价计算，Anthropic 市值约为 1.27 万亿美元（现汇率约合 8.48 万亿元人民币），成为全球最受关注的 AI 公司之一。不过，其每股收益为 -59.62 美元（现汇率约合 -398.3 元人民币），意味着公司仍处于高投入、尚未实现稳定盈利的阶段；市场目前更多是在为 AI 基础模型、企业级应用及未来商业化能力定价。 按照「IPO 募资额」计算，Anthropic 本次上市募资 813 亿美元（现汇率",
-    "url": "http://www.geekpark.net/news/374235",
-    "published": "Fri, 20 Nov 2026 09:04:08 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "极客公园",
-    "title": "「北美大豆包」谷歌，终于杀回 AI 牌桌中央",
-    "summary": "作者｜Wildcard 编辑｜靖宇 谷歌，这次是真的回来了。 11 月 18 日，Google DeepMind 点亮了 Gemini 4 Neon 的霓虹灯牌。 这是 Gemini 4 系列在短短 7 周内甩出的第 4 款元素模型 。如果看一眼官方放出的基准跑分长表和社区实测反馈，你会发现它精准卡在了一个极其舒服的「甜点」位上，既有接近、甚至局部反超旗舰的硬核智商，又把单任务成本砍到了竞争对手的一半左右。 在 Reddit 技术社区里，挑剔的开发者们罕见地给出了一边倒的好评，直呼它「 便宜得离谱又强得可怕 」。每月花 19.99 美元订阅 Google AI Pro 的普通用户更是喜出望外，不用咬牙上 Ultra 档位，就能在 Gemini App 里直接用上准旗舰水准的模型。加上整个 11 月密集落地的模型与工具矩阵，那个曾经在牌桌边缘徘徊的谷歌 AI，终于重新杀回了牌桌中央。 唯一让全球程序员一头雾水的，大概只有谷歌神秘的命名学。从 9 月底的 Argon（氩）、10 月底的 Carbon（碳），到 11 月中旬的 Hydrogen（氢）和如今的 Neon（氖），既不按原子序数排",
-    "url": "http://www.geekpark.net/news/374196",
-    "published": "Thu, 19 Nov 2026 14:10:00 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
     "source": "爱范儿",
     "title": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
     "summary": "· iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 · 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 · 神舟二十三号成功着陆，中国空间站首名外籍航天员返回 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -475,6 +405,26 @@
     "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
     "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
     "published": "Thu, 26 Nov 2026 16:00:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "source": "TechNode",
+    "title": "AI chipmaker Imvision Innovation raises over RMB 1 billion in Series C",
+    "summary": "Chinese AI chip developer Imvision Innovation has completed a Series C round exceeding RMB 1 billion, bringing its funding over the past six months to more than RMB 2 billion. The round was led by Chengtong’s reform investment fund, with participation from new investors and additional backing from existing shareholders. Founded in October 2024 and […]",
+    "url": "https://technode.com/2026/11/30/ai-chipmaker-imvision-innovation-raises-over-rmb-1-billion-in-series-c/",
+    "published": "Mon, 30 Nov 2026 07:09:45 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-11-30"
+  },
+  {
+    "source": "TechNode",
+    "title": "Tencent launches Chatterfly voice assistant for writing and editing",
+    "summary": "Tencent launched Chatterfly on Monday, bringing its AI voice assistant to Windows, macOS, Android and iOS. The product lets users dictate loosely structured thoughts, add details or correct themselves mid-sentence, then receive organized text based on the full recording. Chatterfly combines speech recognition with task-specific “Skills” for work reports, meeting notes, project updates, marketing copy, […]",
+    "url": "https://technode.com/2026/11/30/tencent-launches-chatterfly-voice-assistant-for-writing-and-editing/",
+    "published": "Mon, 30 Nov 2026 07:06:51 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-11-30"
@@ -740,31 +690,11 @@
     "fetchedAt": "2026-11-30"
   },
   {
-    "source": "TechNode",
-    "title": "Huawei debuts OSTA smartphone brand with O1 Pro, starting at RMB 5,499",
-    "summary": "Huawei launched its new smartphone brand OSTA and its first handset, the O1 Pro, on Friday, with introductory prices ranging from RMB 5,499 to RMB 8,799. Powered by the Kirin 9030S chip, the wide-screen handset debuts an AI-focused edition of HarmonyOS 7 that lets users request services through natural-language conversations. The phone puts an animated […]",
-    "url": "https://technode.com/2026/11/20/huawei-debuts-osta-smartphone-brand-with-o1-pro-starting-at-rmb-5499/",
-    "published": "Fri, 20 Nov 2026 14:14:13 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "TechNode",
-    "title": "Tencent says Hunyuan Hy4 flash surpasses 50 trillion tokens in first-day usage",
-    "summary": "The rise of lightweight AI models is challenging the notion that bigger is always better. Tencent’s Hunyuan said on Wednesday that Hy4 flash processed more than 50 trillion tokens on its first day after launching on November 16, marking the highest first-day usage among models in the Hunyuan series. Hy4 flash’s strong debut was also […]",
-    "url": "https://technode.com/2026/11/19/tencent-says-hunyuan-hy4-flash-surpasses-50-trillion-tokens-in-first-day-usage/",
-    "published": "Thu, 19 Nov 2026 07:24:19 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-11-30"
-  },
-  {
-    "source": "The Verge",
-    "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-    "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There […]",
-    "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-    "published": "2026-11-29T12:17:00-05:00",
+    "source": "Hacker News",
+    "title": "Isar Aerospace moves forward with Canadian launch site – SpaceNews",
+    "summary": "Article URL: https://spacenews.com/isar-aerospace-moves-forward-with-canadian-launch-site/ Comments URL: https://news.ycombinator.com/item?id=50698237 Points: 2 # Comments: 0",
+    "url": "https://spacenews.com/isar-aerospace-moves-forward-with-canadian-launch-site/",
+    "published": "Mon, 30 Nov 2026 10:46:54 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-11-30"
@@ -812,7 +742,7 @@
   {
     "source": "Hacker News",
     "title": "At YC Startup School, No One Cares About Anything",
-    "summary": "Article URL: https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares Comments URL: https://news.ycombinator.com/item?id=50681524 Points: 120 # Comments: 24",
+    "summary": "Article URL: https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares Comments URL: https://news.ycombinator.com/item?id=50681524 Points: 122 # Comments: 24",
     "url": "https://moresystem02.substack.com/p/at-yc-startup-school-no-one-cares",
     "published": "Sat, 28 Nov 2026 20:09:15 +0000",
     "lang": "en",
@@ -960,30 +890,17 @@
     "fetchedAt": "2026-11-30"
   },
   {
-    "source": "B站",
-    "title": "看中国汽车如何踏浪出海",
+    "source": "微博",
+    "title": "#奈雪创始人夫妇被传资不抵税#",
     "summary": "",
-    "url": "https://search.bilibili.com/all?keyword=看中国汽车如何踏浪出海",
+    "url": "https://s.weibo.com/weibo?q=%23奈雪创始人夫妇被传资不抵税%23",
     "published": "2026-11-30",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "hotValue": 284686
-    }
-  },
-  {
-    "source": "V2EX",
-    "title": "个人观点：黎曼猜想的解决预示着，大模型战争的第一阶段以西大胜利而结束。",
-    "summary": "观点：黎曼猜想的解决，表明在大模型算力比拼中，西大获得了压倒性胜利。 补充：我认为这是第一阶段结束的标志性事件，也算是大模型厂商对前期海量资源投入后，得到的非常完美的结果。 我的疑惑：第二阶段的战场在哪里？第二阶段的完美成果是什么？高潮后就会陷入空虚，是否对于着资本市场挤泡沫？",
-    "url": "https://www.v2ex.com/t/1260817",
-    "published": 1796002856,
-    "lang": "zh",
-    "type": "community",
-    "fetchedAt": "2026-11-30",
-    "meta": {
-      "replies": 55,
-      "node": "问与答"
+      "hotValue": 303463,
+      "rank": 32
     }
   },
   {
@@ -996,10 +913,26 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 9673,
-      "forks": 2976,
+      "stars": 10127,
+      "forks": 3068,
       "language": "Rust",
       "createdDaysAgo": 4
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "nexu-io/opengame",
+    "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "url": "https://github.com/nexu-io/opengame",
+    "published": "2026-11-25T10:35:45Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-30",
+    "meta": {
+      "stars": 3945,
+      "forks": 598,
+      "language": "TypeScript",
+      "createdDaysAgo": 5
     }
   },
   {
@@ -1012,26 +945,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 3790,
-      "forks": 590,
+      "stars": 3928,
+      "forks": 611,
       "language": "Python",
-      "createdDaysAgo": 4
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "nexu-io/opengame",
-    "summary": "The Super Game Agent — build & monetize your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Ship 3D games, playable ads & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-    "url": "https://github.com/nexu-io/opengame",
-    "published": "2026-11-25T10:35:45Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-30",
-    "meta": {
-      "stars": 3738,
-      "forks": 566,
-      "language": "TypeScript",
-      "createdDaysAgo": 4
+      "createdDaysAgo": 5
     }
   },
   {
@@ -1044,8 +961,8 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 3535,
-      "forks": 765,
+      "stars": 3801,
+      "forks": 894,
       "language": "Swift",
       "createdDaysAgo": 4
     }
@@ -1060,8 +977,8 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 3397,
-      "forks": 1015,
+      "stars": 3398,
+      "forks": 1014,
       "language": "Rust",
       "createdDaysAgo": 5
     }
@@ -1076,8 +993,8 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 2149,
-      "forks": 247,
+      "stars": 2792,
+      "forks": 292,
       "language": "Python",
       "createdDaysAgo": 3
     }
@@ -1092,7 +1009,7 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1861,
+      "stars": 1909,
       "forks": 1,
       "language": "C#",
       "createdDaysAgo": 2
@@ -1108,25 +1025,9 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1827,
+      "stars": 1869,
       "forks": 0,
       "language": "Python",
-      "createdDaysAgo": 2
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "Codelab781/windows-clipboard-sync-manager",
-    "summary": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
-    "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
-    "published": "2026-11-27T15:29:52Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-30",
-    "meta": {
-      "stars": 1790,
-      "forks": 0,
-      "language": "C#",
       "createdDaysAgo": 2
     }
   },
@@ -1140,10 +1041,10 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1739,
-      "forks": 240,
+      "stars": 1779,
+      "forks": 245,
       "language": "Rust",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 6
     }
   },
   {
@@ -1156,7 +1057,7 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1726,
+      "stars": 1763,
       "forks": 0,
       "language": "Haskell",
       "createdDaysAgo": 2
@@ -1172,8 +1073,8 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1680,
-      "forks": 0,
+      "stars": 1742,
+      "forks": 1,
       "language": "C++",
       "createdDaysAgo": 2
     }
@@ -1188,8 +1089,8 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1629,
-      "forks": 1,
+      "stars": 1675,
+      "forks": 2,
       "language": "C++",
       "createdDaysAgo": 2
     }
@@ -1204,8 +1105,8 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1613,
-      "forks": 1,
+      "stars": 1670,
+      "forks": 2,
       "language": "C++",
       "createdDaysAgo": 2
     }
@@ -1220,7 +1121,7 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1495,
+      "stars": 1553,
       "forks": 1,
       "language": "C#",
       "createdDaysAgo": 2
@@ -1236,40 +1137,8 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1394,
-      "forks": 1,
-      "language": "C++",
-      "createdDaysAgo": 2
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "Loris-593/notebook-fan-control-windows",
-    "summary": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
-    "url": "https://github.com/Loris-593/notebook-fan-control-windows",
-    "published": "2026-11-27T15:11:59Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-30",
-    "meta": {
-      "stars": 1362,
-      "forks": 0,
-      "language": "C#",
-      "createdDaysAgo": 2
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "Riven-639/windows-dwm-blur-glass-customizer",
-    "summary": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
-    "url": "https://github.com/Riven-639/windows-dwm-blur-glass-customizer",
-    "published": "2026-11-27T15:20:45Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-11-30",
-    "meta": {
-      "stars": 1330,
-      "forks": 0,
+      "stars": 1452,
+      "forks": 2,
       "language": "C++",
       "createdDaysAgo": 2
     }
@@ -1284,10 +1153,42 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1267,
-      "forks": 162,
+      "stars": 1440,
+      "forks": 181,
       "language": "Rust",
       "createdDaysAgo": 3
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "Loris-593/notebook-fan-control-windows",
+    "summary": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
+    "url": "https://github.com/Loris-593/notebook-fan-control-windows",
+    "published": "2026-11-27T15:11:59Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-30",
+    "meta": {
+      "stars": 1434,
+      "forks": 0,
+      "language": "C#",
+      "createdDaysAgo": 2
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "leaf7684/windows-modern-media-player",
+    "summary": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
+    "url": "https://github.com/leaf7684/windows-modern-media-player",
+    "published": "2026-11-27T15:34:01Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-30",
+    "meta": {
+      "stars": 1319,
+      "forks": 0,
+      "language": "C#",
+      "createdDaysAgo": 2
     }
   },
   {
@@ -1300,9 +1201,25 @@
     "type": "signal",
     "fetchedAt": "2026-11-30",
     "meta": {
-      "stars": 1246,
+      "stars": 1318,
       "forks": 0,
       "language": "C#",
+      "createdDaysAgo": 2
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "Red2076-arch/waifu2x-image-upscaler-windows",
+    "summary": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+    "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+    "published": "2026-11-27T15:17:56Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-11-30",
+    "meta": {
+      "stars": 1305,
+      "forks": 1,
+      "language": "C++",
       "createdDaysAgo": 2
     }
   }
