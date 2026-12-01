@@ -51,6 +51,16 @@
   },
   {
     "source": "钛媒体",
+    "title": "三年之后，白鸦终于把有赞“拆”了",
+    "summary": "一家SaaS公司亲手拆掉自己的品类身份，换一张进入更大牌桌的门票。",
+    "url": "https://www.tmtpost.com/8224369.html",
+    "published": "Tue, 01 Dec 2026 20:32:07 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "source": "钛媒体",
     "title": "具身智能挤了一年泡沫，还剩什么？",
     "summary": "已有30家公司倒下，接下来只会更多。",
     "url": "https://www.tmtpost.com/8224024.html",
@@ -85,6 +95,26 @@
     "summary": "又掀一波融资热潮",
     "url": "https://www.tmtpost.com/8223545.html",
     "published": "Tue, 01 Dec 2026 18:01:08 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "source": "极客公园",
+    "title": "1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线",
+    "summary": "一个月前，我首次见到影石新一代运动相机 Ace Pro 3 时，产品经理的第一个演示动作，就让我吃了一惊： 他拿起相机，按住镜头外圈一转，直接把机身那块凸出的超广角镜头拧了下来。 要知道，从 GoPro 把相机绑上冲浪板那天起，超广角就一直长在运动相机的脸上。改变镜头形态，几乎可以算得上是「打破祖宗家法」的行为。 但运动相机正在变得越来越「不运动」。除了冲浪、跳伞、滑雪等运动场景，更多用户开始用它拍摄 vlog、记录旅行和生活。在影石的用户调研中， 用运动相机拍摄运动和生活场景的比例 ， 几乎已经达到了 50:50 。 如果再装上「街拍手柄」这个近最两年越来越火的配件，运动相机的外形越来越接近一台小型微单。 有两个很有意思的细节。当我把测试样机第一次带回编辑时，大部分同事拿起产品的第一直觉，是单手抬起用它拍了张照片；关心这个手柄配件价格的同事，甚至比关心相机本身价格的比例还高。 拧下一片镜头，看起来简单，背后却牵出一串工程难题：镜头能拆，但装回去还必须同样做到20米防水；焦段变长，防抖就更难了；为了对焦，还要第一次在运动相机里装进推动镜片的马达…… 这些事没有现成的先例照搬，为此产品研",
+    "url": "http://www.geekpark.net/news/374753",
+    "published": "Tue, 01 Dec 2026 22:31:48 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "source": "极客公园",
+    "title": "互相猜忌的硅谷，又一起给 AI「自进化」喊刹车",
+    "summary": "在沉寂了一段时间后，关于是否要给 AI 模型发展减速这件事的讨论，又被 Anthropic 和 OpenAI 两家点着了。 11 月 30 日，Anthropic CEO Dario Amodei 发表长文，说公司先给自己定下试验性的规矩，能力明显更强的新模型训练完后，头 14 天不拿去研究怎么提升下一代模型。他还说，公司把下一代模型的训练从 11 月推到了明年 1 月。 同一天，OpenAI CEO Sam Altman 等人也联名发文，主张超级智能比人聪明多少应该有上限。 Anthropic 点名要限的这种自进化，另一个名字叫递归自我改进，缩写是 RSI，就是让 AI 帮着造下一代 AI。而两家共同的对手谷歌，这个秋天刚靠它回到第一。 11 月早些时候，旧金山的一场开发者大会上，谷歌负责 Gemini 出厂调教的副总裁 Melvin Johnson 上台，头一件事是把外界骂谷歌的话念了一遍。8 月初一篇文章的标题是「Gemini 完了」，文中还说做 Gemini 的 DeepMind「已经算不上前沿实验室」。 上台先念差评｜图片来源：AI Engineer 念完他还来了一句： 「我",
+    "url": "http://www.geekpark.net/news/374752",
+    "published": "Tue, 01 Dec 2026 21:28:22 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-01"
@@ -360,26 +390,6 @@
     "fetchedAt": "2026-12-01"
   },
   {
-    "source": "极客公园",
-    "title": "二级回收，将成为争夺下一代太空经济入场券的「新风向标」",
-    "summary": "美国中部时间 11 月 14 日，星舰飞船在结束约 22.5 小时的轨道飞行后返回地球，被发射塔机械臂捕获。这是人类航天史上第一次完成了轨道级大载重飞船的回收工程验证，二级回收也第一次有了成功案例。 在一些业内人士看来，这不是一次普通的「回收动作」。 二级回收真正影响的，可能是太空经济的成本曲线。 全可重复使用、大规模天地往返运输一旦跑通，人类进入太空并返回地球的成本有望明显下降，太空旅游、太空算力、太空基建也将随之打开新的空间。 有观点判断，拐点已至，窗口期正在到来；对中国商业航天而言，追赶的紧迫性也随之上升。 业内常有一种误读：把星舰当成一枚传统意义上的「火箭」，进而把二级回收理解成一级回收的翻版。事实上，此次「筷子」接住的是星舰飞船，所谓二级回收，回收的也是这艘飞船。 一级回收和二级回收，并不在同一个技术命题里。一级分离时速度约 2 公里/秒，返回全程 6 到 7 分钟；二级则要从约 7.8 公里/秒的轨道速度再入大气层，闯过热防护、通信黑障、气动减速和精准着陆等重重难关，返回过程长达 30 分钟~1 小时。也正因如此， 两者的技术谱系并不相同：二级回收的关键是无动力受控再入，技",
-    "url": "http://www.geekpark.net/news/374355",
-    "published": "Mon, 23 Nov 2026 15:49:06 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-01"
-  },
-  {
-    "source": "极客公园",
-    "title": "OpenAI 首席科学家：AI 最早明年加速进化；B 站开始清理「大肥鱼」泛滥；瘫痪患者用脑机打 GTA6｜极客早知道",
-    "summary": "OpenAI 首席科学家警告：AI 最早可能在 2027 年加速自身发展，奥尔特曼赞同为 AI 开发设限 11 月 23 日消息，当地时间于 11 月 22 日，OpenAI 首席科学家雅库布 · 帕霍茨基（Jakub Pachocki）发文，提议 AI 企业应建立行业统一标准，对先进 AI 模型的开发设置共同限制，在研究人员具备更可靠的模型行为理解和监控能力之前，不应突破约定的发展门槛。 他认为，传统 AI 能力评测基准会随着技术进步迅速过时，而困惑度（Perplexity）可以作为衡量模型预训练进展的参考指标（困惑度用于衡量 AI 模型预测下一个文本 Token 的能力，数值越低，代表模型的预测能力越强）。 帕霍茨基还公布了 OpenAI 内部使用的部分模型评测数据：GPT-3.5 的对数困惑度约为 0.99，GPT-4 约为 0.91。当这一指标低于 0.8 时，OpenAI 观察到了模型在网络安全和数学领域出现新的能力；当指标达到约 0.76 时，模型开始在部分开放数学问题上取得突破性成果。 帕霍茨基预计，当对数困惑度进入 0.68 至 0.7 区间时，模型可能出现更多变革性能",
-    "url": "http://www.geekpark.net/news/374304",
-    "published": "Mon, 23 Nov 2026 09:22:36 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-01"
-  },
-  {
     "source": "爱范儿",
     "title": "48小时，150 个复杂具身任务，自变量举办的黑客松更像是一场开发者大会",
     "summary": "具身智能最终还是要落在应用端，那就需要开发者。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -401,30 +411,40 @@
   },
   {
     "source": "TechCrunch",
-    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-    "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-    "published": "Tue, 01 Dec 2026 08:00:00 +0000",
+    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+    "published": "Tue, 01 Dec 2026 21:31:12 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-01"
   },
   {
     "source": "TechCrunch",
-    "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-    "summary": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
-    "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
-    "published": "Tue, 01 Dec 2026 06:00:00 +0000",
+    "title": "There’s a lot of open-source robotics data all of a sudden",
+    "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+    "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+    "published": "Tue, 01 Dec 2026 20:50:04 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-01"
   },
   {
     "source": "TechCrunch",
-    "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-    "summary": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
-    "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-    "published": "Mon, 30 Nov 2026 15:30:00 +0000",
+    "title": "AI data startup Eon raises $250M at $7B valuation",
+    "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+    "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+    "published": "Tue, 01 Dec 2026 19:38:52 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-01"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "published": "Tue, 01 Dec 2026 18:59:25 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-01"
@@ -701,57 +721,13 @@
   },
   {
     "source": "The Verge",
-    "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
-    "summary": "Ikea's new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unorthodox designs. Over the past few years, Ikea has launched speakers integrated into lamps, wrapped in stylish fabrics, and even one shaped like a little mouse. The curvy Kulturell speaker can look like an inverted question mark or […]",
-    "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
-    "published": "2026-12-01T05:00:00-05:00",
+    "title": "Meta is launching a new app to help you find local events",
+    "summary": "Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be available on iOS and on Android, and it already has an App Store listing that includes an […]",
+    "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+    "published": "2026-12-01T15:18:03-05:00",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-01"
-  },
-  {
-    "source": "微博",
-    "title": "#英伟达芯片租赁价暴跌40%#",
-    "summary": "新",
-    "url": "https://s.weibo.com/weibo?q=%23英伟达芯片租赁价暴跌40%%23",
-    "published": "2026-12-01",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-01",
-    "meta": {
-      "hotValue": 334668,
-      "rank": 19
-    }
-  },
-  {
-    "source": "微博",
-    "title": "#DeepSeek被曝招聘具身智能人才#",
-    "summary": "新",
-    "url": "https://s.weibo.com/weibo?q=%23DeepSeek被曝招聘具身智能人才%23",
-    "published": "2026-12-01",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-01",
-    "meta": {
-      "hotValue": 135752,
-      "rank": 49
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "trustno1-coder/VIctory-NVIDIA",
-    "summary": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA f",
-    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-    "published": "2026-11-25T23:35:29Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-01",
-    "meta": {
-      "stars": 11190,
-      "forks": 3306,
-      "language": "Rust",
-      "createdDaysAgo": 5
-    }
   },
   {
     "source": "GitHub新星",
@@ -763,9 +739,25 @@
     "type": "signal",
     "fetchedAt": "2026-12-01",
     "meta": {
-      "stars": 4408,
-      "forks": 681,
+      "stars": 4578,
+      "forks": 712,
       "language": "Assembly",
+      "createdDaysAgo": 6
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "nexu-io/opengame",
+    "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "url": "https://github.com/nexu-io/opengame",
+    "published": "2026-11-25T10:35:45Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-01",
+    "meta": {
+      "stars": 4527,
+      "forks": 694,
+      "language": "TypeScript",
       "createdDaysAgo": 6
     }
   },
@@ -779,42 +771,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-01",
     "meta": {
-      "stars": 4366,
-      "forks": 1192,
+      "stars": 4473,
+      "forks": 1238,
       "language": "Swift",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "nexu-io/opengame",
-    "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-    "url": "https://github.com/nexu-io/opengame",
-    "published": "2026-11-25T10:35:45Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-01",
-    "meta": {
-      "stars": 4365,
-      "forks": 666,
-      "language": "TypeScript",
       "createdDaysAgo": 6
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "gary23w/f-ck_data_brokers",
-    "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-    "url": "https://github.com/gary23w/f-ck_data_brokers",
-    "published": "2026-11-26T17:53:07Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-01",
-    "meta": {
-      "stars": 3428,
-      "forks": 347,
-      "language": "Python",
-      "createdDaysAgo": 4
     }
   }
 ]
