@@ -110,11 +110,11 @@
     "fetchedAt": "2026-12-02"
   },
   {
-    "source": "钛媒体",
-    "title": "大模型研发要放缓？两派吵起来了",
-    "summary": "两大巨头打的好算盘。",
-    "url": "https://www.tmtpost.com/8226096.html",
-    "published": "Wed, 02 Dec 2026 17:56:48 +0800",
+    "source": "极客公园",
+    "title": "鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者",
+    "summary": "作者｜陈方圆 编辑｜靖宇 破亿之后的新变化。 提起鸿蒙，很多人会先想到华为的技术攻坚。随着鸿蒙操作系统的发展，越来越多的开发者、企业和用户也开始参与进来。而当设备规模超过一亿台之后，这些参与者的投入有了哪些变化？ 目前，搭载鸿蒙的设备已超过一亿台，能用的应用和服务有 46 万个，全球注册开发者 1200 万。 华为轮值董事长徐直军今年 8 月曾公开表示，100 万用户，能验证系统底层能力；1000 万用户，能及时发现体验问题、快速提升体验；1 亿用户，就有了让开发者实现商业闭环的土壤。 横向对比，安卓从首款商用机到激活量破亿用了约两年八个月，iPhone 从开售到 iOS 设备销量破亿用了约三年，而鸿蒙从开启公测到终端破亿，用了约 25 个月。 用户规模的扩大，让开发者做出的应用有机会触达到更多的人和真实反馈，也让一些过去难以落地的产品和服务有了新的应用场景和尝试。 团购平台的产品经理曾发现，单手操作时，手机上的登录按钮不方便触达；水务工程师需要解决不同厂家设备之间的数据互通问题，减少巡检人员反复切换系统的麻烦；燃气表团队上门安装时，也遇到过一位七十多岁的老人，设备装好后仍不敢操作，理",
+    "url": "http://www.geekpark.net/news/374815",
+    "published": "Wed, 02 Dec 2026 21:17:19 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-02"
@@ -400,16 +400,6 @@
     "fetchedAt": "2026-12-02"
   },
   {
-    "source": "极客公园",
-    "title": "极客公园创新大会 2027 全议程公布！",
-    "summary": "17 年， IF，永远是创新者的主场。 这一年，AI 的能力还在不断突破，工作、创作、商业，一件件被改写。 你笃定了多年的经验，正在被重新定价；你以为早已看懂的赛道，换个角度，结论可能完全不同。 这是一场价值的重估，也是今年的主题「Revaluation 价值，另有答案」想要回答的事。 可是重估之后，新的坐标在哪里？它又指向何方？ 这从来不是一个人、一个角度能回答的问题。 所以我们决定，请最关键的人，回答最关键的问题。 他们是在技术、产品、组织里一路向前的创业者，是在没有答案的地方，先走出了一步的人。 他们会把自己在价值重估中看到的新坐标、新指向，毫无保留地带到 IF 的现场。 哪些能力还值钱，哪些正在贬值？ 一个团队该怎样重新分工，一个产品该押注哪里？ 下一个 500 天，机会究竟落在谁手里？ 这些问题没有标准答案， 但有人已经在真实的业务里，先走出了一步。 今天，IF 2027 全议程揭晓。 来自不同赛道的创业者，会把自己用真金白银和真实试错换来的判断，带到 12 月 5-6 日的北京 798艺术区。",
-    "url": "http://www.geekpark.net/news/374395",
-    "published": "Tue, 24 Nov 2026 12:37:47 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-02"
-  },
-  {
     "source": "爱范儿",
     "title": "48小时，150 个复杂具身任务，自变量举办的黑客松更像是一场开发者大会",
     "summary": "具身智能最终还是要落在应用端，那就需要开发者。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -421,60 +411,30 @@
   },
   {
     "source": "TechCrunch",
-    "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
-    "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
-    "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
-    "published": "Wed, 02 Dec 2026 07:00:00 +0000",
+    "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+    "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
+    "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+    "published": "Wed, 02 Dec 2026 22:44:41 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-02"
   },
   {
     "source": "TechCrunch",
-    "title": "The unfolding Jensen Huang scandal: a timeline",
-    "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-    "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-    "published": "Tue, 01 Dec 2026 23:45:58 +0000",
+    "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+    "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+    "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+    "published": "Wed, 02 Dec 2026 21:42:03 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-02"
   },
   {
     "source": "TechCrunch",
-    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-    "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-    "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-    "published": "Tue, 01 Dec 2026 21:31:12 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-02"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "There’s a lot of open-source robotics data all of a sudden",
-    "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-    "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-    "published": "Tue, 01 Dec 2026 20:50:04 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-02"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "AI data startup Eon raises $250M at $7B valuation",
-    "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
-    "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-    "published": "Tue, 01 Dec 2026 19:38:52 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-02"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-    "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-    "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-    "published": "Tue, 01 Dec 2026 18:59:25 +0000",
+    "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
+    "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
+    "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+    "published": "Wed, 02 Dec 2026 18:35:45 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-02"
@@ -731,13 +691,37 @@
   },
   {
     "source": "The Verge",
-    "title": "Meta is launching a new app to help you find local events",
-    "summary": "Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be available on iOS and on Android, and it already has an App Store listing that includes an […]",
-    "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
-    "published": "2026-12-01T15:18:03-05:00",
+    "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+    "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+    "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+    "published": "2026-12-02T14:01:43-05:00",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-02"
+  },
+  {
+    "source": "The Verge",
+    "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
+    "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an overlay on your feed - much like X, Bluesky, and Threads. The composer, which previously lived in Mastodon's sidebar, now more clearly displays visibility, language, and quote settings in the 5.0 update, and allows […]",
+    "url": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
+    "published": "2026-12-02T12:42:27-05:00",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-02"
+  },
+  {
+    "source": "微博",
+    "title": "#曝腾讯阿里字节转国产芯片#",
+    "summary": "",
+    "url": "https://s.weibo.com/weibo?q=%23曝腾讯阿里字节转国产芯片%23",
+    "published": "2026-12-02",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-02",
+    "meta": {
+      "hotValue": 87282,
+      "rank": 32
+    }
   },
   {
     "source": "V2EX",
@@ -749,22 +733,8 @@
     "type": "community",
     "fetchedAt": "2026-12-02",
     "meta": {
-      "replies": 68,
+      "replies": 69,
       "node": "职场话题"
-    }
-  },
-  {
-    "source": "V2EX",
-    "title": "想搞个机器部署本地大模型供全家流畅使用，用什么方案比较好？",
-    "summary": "今晚吃饭给家里的财主介绍大模型，听得他上头了，说要支持一下。一家老小大概有 10 人，基本就是我一天要写 8-10 小时代码，其他大人查各种资料写作，小孩子各种查作业和做一些小编程项目。预算尽量控制在 80 万？最多不要超过 100 万。当然有省钱方案更好。",
-    "url": "https://www.v2ex.com/t/1261398",
-    "published": 1796137938,
-    "lang": "zh",
-    "type": "community",
-    "fetchedAt": "2026-12-02",
-    "meta": {
-      "replies": 61,
-      "node": "Local LLM"
     }
   }
 ]

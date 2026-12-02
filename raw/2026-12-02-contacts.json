@@ -155,7 +155,7 @@
         "emails": [],
         "socials": {
           "twitter": "tinytechfox",
-          "linkedin": "viktor-h-97942b125"
+          "linkedin": "justinhammon"
         },
         "careerPage": "https://buildhop.io/careers",
         "jobListings": []
@@ -1266,7 +1266,6 @@
         },
         "careerPage": "https://www.minimax.com/career",
         "jobListings": [
-          "On this page you will find all the \"Technical Product information\" to our product portfolio.",
           "Data Center",
           "Data privacy policy"
         ]
@@ -1527,8 +1526,13 @@
       "fetchedAt": "2026-12-02",
       "website": {
         "website": "https://www.latitudemedia.com/news/span-to-launch-mini-ai-data-centers-for-distributed-at-home-compute/",
-        "emails": [],
-        "socials": {},
+        "emails": [
+          "info@latitudemedia.com"
+        ],
+        "socials": {
+          "twitter": "intent",
+          "linkedin": "latitude-media-inc"
+        },
         "careerPage": null,
         "jobListings": []
       },
