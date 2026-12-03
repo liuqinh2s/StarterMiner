@@ -152,10 +152,12 @@
       "fetchedAt": "2026-12-03",
       "website": {
         "website": "https://buildhop.io",
-        "emails": [],
+        "emails": [
+          "muhammad.khalid@voiceagent.chat"
+        ],
         "socials": {
           "twitter": "tinytechfox",
-          "linkedin": "utkuacikgoz"
+          "linkedin": "ewillis1"
         },
         "careerPage": "https://buildhop.io/careers",
         "jobListings": []
@@ -1794,6 +1796,7 @@
         "socials": {},
         "careerPage": "https://link-ai.cc/careers",
         "jobListings": [
+          "LinkAI 管理台",
           "content=\"Unified AI API gateway and admin dashboard.\""
         ]
       },
