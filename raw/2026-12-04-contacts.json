@@ -155,7 +155,7 @@
         "emails": [],
         "socials": {
           "twitter": "tinytechfox",
-          "linkedin": "heisgroot"
+          "linkedin": "altonpeques"
         },
         "careerPage": "https://buildhop.io/careers",
         "jobListings": []
@@ -1529,10 +1529,11 @@
       "website": {
         "website": "https://www.latitudemedia.com/news/span-to-launch-mini-ai-data-centers-for-distributed-at-home-compute/",
         "emails": [
-          "info@latitudemedia.com"
+          "info@latitudemedia.com",
+          "events@latitudemedia.com"
         ],
         "socials": {
-          "twitter": "intent",
+          "twitter": "_LatitudeMedia",
           "linkedin": "latitude-media-inc"
         },
         "careerPage": null,
@@ -2333,7 +2334,10 @@
       "fetchedAt": "2026-12-04",
       "website": {
         "website": "https://designverse.ai",
-        "emails": [],
+        "emails": [
+          "hello@designverse.ai",
+          "sales@designverse.ai"
+        ],
         "socials": {
           "linkedin": "designverseai"
         },

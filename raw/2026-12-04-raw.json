@@ -1,15 +1,5 @@
 [
   {
-    "source": "少数派",
-    "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
-    "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ... 查看全文",
-    "url": "https://sspai.com/post/119867",
-    "published": "Wed, 02 Dec 2026 11:37:05 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-04"
-  },
-  {
     "source": "创业邦",
     "title": "新里程拟2.5亿收购控股股东旗下康养公司",
     "summary": "这笔2.5亿元交易的买方与卖方，穿透后是同一母公司。 12月2日，新里程健康科技集团（下称新里程）公告，拟以2.5亿元收购重庆祉瑞康养产业有限公司（下称祉瑞康养）100%股权，交易对手为控股股东，构成关联交易，尚需股东会批准。天眼查App显示，祉瑞康养成立于2026年3月4日，注册资本9500万元，成立当月由“重庆新里程康养产业有限公司”更名为现名，经营养老服务、医院管理、护理机构服务。 天眼查App显示，股东为北京新里程健康产业集团有限公司（51%）与新里程（天津）健康科技集团有限公司（49%），两家均由新里程国际健康产业集团有限公司100%持有；前者即新里程控股股东，截至2026年9月30日持股23.93%。 新里程2026年三季度末净资产20.36亿元，2.5亿元约占12.3%。公告显示，标的8月31日净资产2.39亿元，作价溢价约4.6%；1—8月营收1.34亿元、净利1530.69万元。 同一控制人下的转让，作价与评估值完全一致；三年业绩承诺与现金补偿条款，把承诺期风险留在卖方一侧。",
@@ -91,6 +81,16 @@
   },
   {
     "source": "钛媒体",
+    "title": "剑桥科技光芯片“保供”代价：并购标的一年估值涨逾10倍，遭上交所闪电问询 | 并购一线",
+    "summary": "2026年前8个月营收不足5000万的苏州鼎芯，2027年的营收目标是12亿。",
+    "url": "https://www.tmtpost.com/8229664.html",
+    "published": "Fri, 04 Dec 2026 20:27:21 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "钛媒体",
     "title": "吉利汽车前11月出口破百万辆；霸王茶姬海外GMV增长105.1%；比亚迪匈牙利工厂拟2027年投产 ｜ 出海参考",
     "summary": "一文看遍本周大公司出海动态。",
     "url": "https://www.tmtpost.com/8229216.html",
@@ -115,16 +115,6 @@
     "summary": "法特迪创业板IPO过会。",
     "url": "https://www.tmtpost.com/8229033.html",
     "published": "Fri, 04 Dec 2026 18:28:08 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-04"
-  },
-  {
-    "source": "钛媒体",
-    "title": "卡住 AI 造芯片的，不是模型不会写 RTL",
-    "summary": "通用 coding agent 缺的不是能力，是反馈接口。",
-    "url": "https://www.tmtpost.com/8229299.html",
-    "published": "Fri, 04 Dec 2026 18:08:30 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-04"
@@ -421,6 +411,36 @@
   },
   {
     "source": "TechCrunch",
+    "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+    "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+    "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+    "published": "Fri, 04 Dec 2026 20:51:06 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Data centers and startups face big changes with new permitting bill",
+    "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+    "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+    "published": "Fri, 04 Dec 2026 14:14:01 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+    "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
+    "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+    "published": "Fri, 04 Dec 2026 08:50:43 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "TechCrunch",
     "title": "T. Rowe Price raises $880M for late-stage startups",
     "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
     "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
@@ -432,7 +452,7 @@
   {
     "source": "TechCrunch",
     "title": "Inference startup Baseten raises $3B at $30B valuation",
-    "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+    "summary": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
     "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
     "published": "Thu, 03 Dec 2026 23:49:46 +0000",
     "lang": "en",
@@ -455,36 +475,6 @@
     "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
     "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
     "published": "Thu, 03 Dec 2026 21:43:28 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-04"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "YouTube TV’s base plan price is increasing by $7",
-    "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
-    "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
-    "published": "Thu, 03 Dec 2026 19:10:41 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-04"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-    "summary": "Pillowfort will be available to users aged 18 and above at launch.",
-    "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
-    "published": "Thu, 03 Dec 2026 18:00:00 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-04"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-    "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-    "published": "Thu, 03 Dec 2026 16:27:49 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-04"
@@ -730,6 +720,200 @@
     "fetchedAt": "2026-12-04"
   },
   {
+    "source": "Hacker News",
+    "title": "I compared Ahrefs DR 3 and DR 4 for the 621 launch sites on my list",
+    "summary": "Article URL: https://another.directory/where-to-launch/report Comments URL: https://news.ycombinator.com/item?id=50762820 Points: 1 # Comments: 1",
+    "url": "https://another.directory/where-to-launch/report",
+    "published": "Fri, 04 Dec 2026 16:16:21 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "A SaaS startup got copied through scraping – a playground for fighting back",
+    "summary": "Article URL: https://github.com/SignalGate/signalgate-playground Comments URL: https://news.ycombinator.com/item?id=50761532 Points: 1 # Comments: 0",
+    "url": "https://github.com/SignalGate/signalgate-playground",
+    "published": "Fri, 04 Dec 2026 14:46:30 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc over $4.6M loan",
+    "summary": "Article URL: https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html Comments URL: https://news.ycombinator.com/item?id=50761176 Points: 3 # Comments: 2",
+    "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+    "published": "Fri, 04 Dec 2026 14:21:34 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Quint: Yet another auto-formalization / executable specification startup",
+    "summary": "Article URL: https://quint.sh Comments URL: https://news.ycombinator.com/item?id=50760481 Points: 2 # Comments: 0",
+    "url": "https://quint.sh",
+    "published": "Fri, 04 Dec 2026 13:31:57 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Using a \"chaos loop\" to harden the Claude Docs launch",
+    "summary": "Article URL: https://claude.dev/blog/chaos-loop-claude-docs-launch/ Comments URL: https://news.ycombinator.com/item?id=50760358 Points: 1 # Comments: 0",
+    "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch/",
+    "published": "Fri, 04 Dec 2026 13:20:04 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Balsio is the first app to launch group chats with WhatsApp users",
+    "summary": "Article URL: https://www.balsio.com/blog/balsio-is-the-first-app-to-launch-group-chats-with-whatsapp-users Comments URL: https://news.ycombinator.com/item?id=50760186 Points: 1 # Comments: 0",
+    "url": "https://www.balsio.com/blog/balsio-is-the-first-app-to-launch-group-chats-with-whatsapp-users",
+    "published": "Fri, 04 Dec 2026 13:03:54 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Venture News – HN for funding rounds",
+    "summary": "Hi HN, I a SWE who like the ideas/business model side of things as much as engineering them. Because of that I'm always curious to find out which companies are getting funded. I wanted a HN-like website to keep track of that. I built https://venturenews.fyi to do this. Every morning several agents go hunting on the web for new funding rounds and feed them into the Venture News database. (Human users can also submit their own.) I also quite like VC podcasts and \"company building\" opinion articles",
+    "url": "https://news.ycombinator.com/item?id=50760036",
+    "published": "Fri, 04 Dec 2026 12:46:55 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Geothermal startup is betting lasers can slash drilling costs 95%",
+    "summary": "Article URL: https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/ Comments URL: https://news.ycombinator.com/item?id=50754497 Points: 4 # Comments: 0",
+    "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+    "published": "Fri, 04 Dec 2026 00:17:03 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "TechCrunch laid off 5 of its last startup-focused reporters today",
+    "summary": "Article URL: https://twitter.com/joshconstine/status/2128221317895995509 Comments URL: https://news.ycombinator.com/item?id=50754472 Points: 4 # Comments: 0",
+    "url": "https://twitter.com/joshconstine/status/2128221317895995509",
+    "published": "Fri, 04 Dec 2026 00:14:49 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Launch Rehearsal",
+    "summary": "Article URL: https://github.com/medlmobileenterprises/launch-rehearsal Comments URL: https://news.ycombinator.com/item?id=50752818 Points: 1 # Comments: 0",
+    "url": "https://github.com/medlmobileenterprises/launch-rehearsal",
+    "published": "Thu, 03 Dec 2026 21:37:36 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "First AI system-on-chip reduces startup time to 65.7 milliseconds",
+    "summary": "Article URL: https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html Comments URL: https://news.ycombinator.com/item?id=50748298 Points: 1 # Comments: 0",
+    "url": "https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html",
+    "published": "Thu, 03 Dec 2026 16:31:05 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "How Claude Became an Accomplice in a Plot to Steal a Startup's Codebase",
+    "summary": "Article URL: https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup Comments URL: https://news.ycombinator.com/item?id=50744857 Points: 6 # Comments: 3",
+    "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+    "published": "Thu, 03 Dec 2026 12:49:59 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Amazon just broke its own record for the largest launch contract in history",
+    "summary": "Article URL: https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/ Comments URL: https://news.ycombinator.com/item?id=50744097 Points: 1 # Comments: 0",
+    "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+    "published": "Thu, 03 Dec 2026 11:25:42 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Free Launch Directory Badge Slider",
+    "summary": "Article URL: https://emailfa.st/tools Comments URL: https://news.ycombinator.com/item?id=50743793 Points: 1 # Comments: 1",
+    "url": "https://emailfa.st/tools",
+    "published": "Thu, 03 Dec 2026 10:53:52 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Jeff Dean's startup raises $1.2B",
+    "summary": "Article URL: https://www.discoveryloop.com/blog/our-seed-round/ Comments URL: https://news.ycombinator.com/item?id=50740755 Points: 110 # Comments: 76",
+    "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+    "published": "Thu, 03 Dec 2026 04:29:02 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Databricks in Talks for $232B Value with New Funding",
+    "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-02/databricks-in-talks-for-232-billion-value-with-new-funding Comments URL: https://news.ycombinator.com/item?id=50737936 Points: 4 # Comments: 0",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/databricks-in-talks-for-232-billion-value-with-new-funding",
+    "published": "Wed, 02 Dec 2026 23:09:47 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "SF startup leader (Gary Tan) praises Trump on defense: 'Absolutely amazing'",
+    "summary": "Article URL: https://www.politico.com/news/2026/12/01/gary-tan-convo-01187676 Comments URL: https://news.ycombinator.com/item?id=50735876 Points: 4 # Comments: 3",
+    "url": "https://www.politico.com/news/2026/12/01/gary-tan-convo-01187676",
+    "published": "Wed, 02 Dec 2026 20:44:43 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+    "summary": "Hello HN! We’re Leo and Mandeep, founders of Pump Up ( https://pumpup.com ). Pump Up makes it easy to build fully agentic workflows, specifically for operators in early stage companies. We have been running start-ups for fourteen years, as the founders of companies like Kivo (YC S13) and Datapane. This time around, we wanted to automate as much of our company as possible. So we took the playbooks we used to manually run across product, analytics, sales, and marketing, and tried to implement them",
+    "url": "https://pumpup.com",
+    "published": "Wed, 02 Dec 2026 18:12:40 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "微博",
+    "title": "#美议员称中国自己也能造芯片#",
+    "summary": "",
+    "url": "https://s.weibo.com/weibo?q=%23美议员称中国自己也能造芯片%23",
+    "published": "2026-12-04",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-04",
+    "meta": {
+      "hotValue": 58249,
+      "rank": 32
+    }
+  },
+  {
     "source": "V2EX",
     "title": "Token 滞销，领福利啦！",
     "summary": "✨ 站点亮点 - ✅ Grok 倍率低至 0.02x - ✅ GPT 倍率低至 0.04x - ✅ Claude 倍率低至 0.06x - ✅ DeepSeek 倍率低至 0.05x - ✅ 内置生图模型：gpt-image-2 / gpt-image-2.5 / gpt-image-2.6，0.03/张 - ✅ 每日签到、幸运抽奖，白嫖额度 - ✅ 邀请返利：10% 永久返利，好友消费你拿分成 - ✅ 智商检测：每天定时检测模型智商，及时维护 --- ✏️ 简单说明 稳定中转，接口兼容 OpenAI 格式，支持全部主流大模型，可直接对接各类客户端。支持流",
@@ -739,7 +923,7 @@
     "type": "community",
     "fetchedAt": "2026-12-04",
     "meta": {
-      "replies": 65,
+      "replies": 93,
       "node": "推广"
     }
   },
@@ -753,10 +937,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-04",
     "meta": {
-      "stars": 6528,
-      "forks": 528,
+      "stars": 7665,
+      "forks": 623,
       "language": "Rust",
-      "createdDaysAgo": 1
+      "createdDaysAgo": 2
     }
   },
   {
@@ -769,8 +953,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-04",
     "meta": {
-      "stars": 2710,
-      "forks": 170,
+      "stars": 3149,
+      "forks": 189,
       "language": "C++",
       "createdDaysAgo": 2
     }
@@ -785,8 +969,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-04",
     "meta": {
-      "stars": 2184,
-      "forks": 191,
+      "stars": 2292,
+      "forks": 200,
       "language": "Go",
       "createdDaysAgo": 6
     }
