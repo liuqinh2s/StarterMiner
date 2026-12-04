@@ -91,10 +91,40 @@
   },
   {
     "source": "钛媒体",
-    "title": "人形机器人，需要一道新的围栏",
-    "summary": "随着人形机器人接近真正的通用生产力，安全不再只是一个工程问题，也在成为决定其商业价值的重要因素。",
-    "url": "https://www.tmtpost.com/8228220.html",
-    "published": "Fri, 04 Dec 2026 10:47:00 +0800",
+    "title": "吉利汽车前11月出口破百万辆；霸王茶姬海外GMV增长105.1%；比亚迪匈牙利工厂拟2027年投产 ｜ 出海参考",
+    "summary": "一文看遍本周大公司出海动态。",
+    "url": "https://www.tmtpost.com/8229216.html",
+    "published": "Fri, 04 Dec 2026 18:54:53 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "钛媒体",
+    "title": "挪瓦咖啡完成近亿元新一轮融资；霸王茶姬Q3净收入同比增长25.1%；波司登创始人高德康拟收购乐卡克55%股权｜消研所周报",
+    "summary": "耐克全球首家跑步店于上海开业；Zara母公司上季度销售额同比增长9.7%至108亿欧元。",
+    "url": "https://www.tmtpost.com/8229368.html",
+    "published": "Fri, 04 Dec 2026 18:54:22 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "钛媒体",
+    "title": "苏州隐形冠军IPO：一款产品撑起六成营收，苹果、沐曦、燧原是客户",
+    "summary": "法特迪创业板IPO过会。",
+    "url": "https://www.tmtpost.com/8229033.html",
+    "published": "Fri, 04 Dec 2026 18:28:08 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "钛媒体",
+    "title": "卡住 AI 造芯片的，不是模型不会写 RTL",
+    "summary": "通用 coding agent 缺的不是能力，是反馈接口。",
+    "url": "https://www.tmtpost.com/8229299.html",
+    "published": "Fri, 04 Dec 2026 18:08:30 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-04"
@@ -461,6 +491,46 @@
   },
   {
     "source": "TechNode",
+    "title": "Xiaomi AI Glasses Pro reportedly adds eye tracking and 50MP camera",
+    "summary": "Xiaomi’s next-generation AI glasses will reportedly feature eye tracking and a 50-megapixel camera, with a launch expected on December 10. The company has opened reservations for a new flagship pair of AI glasses, while details of the proposed Pro model come from XR Vision, according to ITHome. The report describes a design broadly similar to […]",
+    "url": "https://technode.com/2026/12/04/xiaomi-ai-glasses-pro-reportedly-adds-eye-tracking-and-50mp-camera/",
+    "published": "Fri, 04 Dec 2026 07:15:04 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "TechNode",
+    "title": "ByteDance’s PICO launches Space Pro headset with separate computing unit",
+    "summary": "ByteDance’s PICO has launched the Space Pro mixed-reality headset in China, with an introductory price of RMB 13,499, or about $2,000, for the 256GB version. The device moves its battery and main computing components into a separate connected unit, reducing the head-worn portion to 264 grams. The headset uses two Micro-OLED displays with a resolution […]",
+    "url": "https://technode.com/2026/12/04/bytedances-pico-launches-space-pro-headset-with-separate-computing-unit/",
+    "published": "Fri, 04 Dec 2026 07:14:02 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "TechNode",
+    "title": "MiniMax launches M4 flagship model with million-token context and domestic chip support",
+    "summary": "MiniMax has released M4, a multimodal flagship model with 2.74 trillion parameters, 66 billion activated per token and a one-million-token context window. Available through MiniMax Code and its API, the model targets extended software engineering tasks alongside professional knowledge work, computer use and creative production. In its release announcement, MiniMax highlighted an architecture designed to […]",
+    "url": "https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/",
+    "published": "Fri, 04 Dec 2026 07:10:58 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "TechNode",
+    "title": "Made in China, shaped by the world: How a Chinese CNC maker is building a global brand",
+    "summary": "A Beijing startup is pairing Shenzhen’s rapid prototyping network with Kickstarter’s maker community to take desktop CNC machines global. Editor’s note: Founded in 2019, Makera makes desktop CNC machines for makers. Its three Kickstarter campaigns raised over $15 million in pledges between 2021 and 2025, followed by a several-hundred-million-yuan Series A in 2026. This story […]",
+    "url": "https://technode.com/2026/12/04/made-in-china-shaped-by-the-world-how-a-chinese-cnc-maker-is-building-a-global-brand/",
+    "published": "Fri, 04 Dec 2026 06:43:22 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-04"
+  },
+  {
+    "source": "TechNode",
     "title": "Tencent, Alibaba and ByteDance reportedly shift AI chip budgets to domestic suppliers",
     "summary": "Tencent, Alibaba and ByteDance are redirecting part of their planned 2027 spending on Nvidia chips and computing services toward domestic alternatives following tighter US restrictions, Reuters reported, citing people familiar with the discussions. Tencent is considering shifting as much as half of its Nvidia-related budget to Chinese suppliers. It had originally planned to spend at […]",
     "url": "https://technode.com/2026/12/03/tencent-alibaba-and-bytedance-reportedly-shift-ai-chip-budgets-to-domestic-suppliers/",
@@ -660,44 +730,18 @@
     "fetchedAt": "2026-12-04"
   },
   {
-    "source": "TechNode",
-    "title": "XPeng plans January production of IRON humanoid robot, with showroom deployment to follow",
-    "summary": "XPeng plans to begin hardware production of its IRON humanoid robot in January 2027, with an external launch targeted for the second quarter, CEO He Xiaopeng said at the company’s technology event on Wednesday. The robot will first work as a trainee sales assistant in XPeng’s Chinese showrooms during the first quarter. IRON walked onto […]",
-    "url": "https://technode.com/2026/11/26/xpeng-plans-january-production-of-iron-humanoid-robot-with-showroom-deployment-to-follow/",
-    "published": "Thu, 26 Nov 2026 06:21:24 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-04"
-  },
-  {
-    "source": "TechNode",
-    "title": "Insta360 sets December 1 Ace Pro 3 launch, teasing interchangeable lenses",
-    "summary": "Insta360 will unveil its Ace Pro 3 action camera on December 1 at 8 p.m. Beijing time, the company announced in a teaser released Tuesday evening. The video points to interchangeable lenses, a variable aperture, focusing controls and background blur as the product’s main imaging upgrades. Those features would give users greater control over framing, […]",
-    "url": "https://technode.com/2026/11/25/insta360-sets-december-1-ace-pro-3-launch-teasing-interchangeable-lenses/",
-    "published": "Wed, 25 Nov 2026 05:13:59 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-04"
-  },
-  {
-    "source": "TechNode",
-    "title": "Xiaomi targets Germany car launch in third quarter of 2027",
-    "summary": "Xiaomi plans to begin selling cars in Germany in the third quarter of 2027, management said during the company’s quarterly earnings call on Tuesday. The announcement gives a more specific timetable for its European launch, which the company had previously scheduled for the second half of next year. President Lu Weibing said Xiaomi has established […]",
-    "url": "https://technode.com/2026/11/25/xiaomi-targets-germany-car-launch-in-third-quarter-of-2027/",
-    "published": "Wed, 25 Nov 2026 05:13:31 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-04"
-  },
-  {
-    "source": "TechNode",
-    "title": "Bambu Lab launches $1,149 P3C with seven-slot tool changer",
-    "summary": "Bambu Lab launched its P3C desktop 3D printer worldwide on Tuesday, bringing the tool-changing architecture of its flagship H3C to a $1,149 package. The P3C AMS Combo includes the printer, an AMS 3P filament-management system and five print tools, with two additional slots available for expansion. Each print tool has an independent filament path. The […]",
-    "url": "https://technode.com/2026/11/25/bambu-lab-launches-1149-p3c-with-seven-slot-tool-changer/",
-    "published": "Wed, 25 Nov 2026 05:13:03 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-04"
+    "source": "V2EX",
+    "title": "Token 滞销，领福利啦！",
+    "summary": "✨ 站点亮点 - ✅ Grok 倍率低至 0.02x - ✅ GPT 倍率低至 0.04x - ✅ Claude 倍率低至 0.06x - ✅ DeepSeek 倍率低至 0.05x - ✅ 内置生图模型：gpt-image-2 / gpt-image-2.5 / gpt-image-2.6，0.03/张 - ✅ 每日签到、幸运抽奖，白嫖额度 - ✅ 邀请返利：10% 永久返利，好友消费你拿分成 - ✅ 智商检测：每天定时检测模型智商，及时维护 --- ✏️ 简单说明 稳定中转，接口兼容 OpenAI 格式，支持全部主流大模型，可直接对接各类客户端。支持流",
+    "url": "https://www.v2ex.com/t/1262104",
+    "published": 1796354863,
+    "lang": "zh",
+    "type": "community",
+    "fetchedAt": "2026-12-04",
+    "meta": {
+      "replies": 65,
+      "node": "推广"
+    }
   },
   {
     "source": "GitHub新星",
@@ -709,8 +753,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-04",
     "meta": {
-      "stars": 5631,
-      "forks": 454,
+      "stars": 6528,
+      "forks": 528,
       "language": "Rust",
       "createdDaysAgo": 1
     }
@@ -725,10 +769,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-04",
     "meta": {
-      "stars": 2384,
-      "forks": 149,
+      "stars": 2710,
+      "forks": 170,
       "language": "C++",
-      "createdDaysAgo": 1
+      "createdDaysAgo": 2
     }
   },
   {
@@ -741,10 +785,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-04",
     "meta": {
-      "stars": 2081,
-      "forks": 186,
+      "stars": 2184,
+      "forks": 191,
       "language": "Go",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 6
     }
   }
 ]
