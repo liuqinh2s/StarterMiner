@@ -81,50 +81,20 @@
   },
   {
     "source": "钛媒体",
-    "title": "Edge AI Daily 早报（12月6日）",
-    "summary": "前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家投资与并购标的；特朗普一边推动1.5万亿美元防务预算押注AI芯片及国内供应链，一边对英伟达保留调查裁量。",
-    "url": "https://www.tmtpost.com/8230339.html",
-    "published": "Sun, 06 Dec 2026 09:47:01 +0800",
+    "title": "从行业分类与层级偏离度视角，看A股行业市盈率梯队",
+    "summary": "综合三个层级的排名，行业中位数PE（整体法）是暴露行业困境的诚实标尺，层级偏离度则把\"谁被高估、谁被低估\"转化为可按图索骥的结构化坐标；在剔除亏损干扰后，A股估值呈现清晰的\"成长溢价集中于硬科技军工、价值折价留给红利与地产链\"的定价梯度。",
+    "url": "https://www.tmtpost.com/8230831.html",
+    "published": "Sun, 06 Dec 2026 18:55:15 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-06"
   },
   {
     "source": "钛媒体",
-    "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
-    "summary": "从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。",
-    "url": "https://www.tmtpost.com/8230262.html",
-    "published": "Sun, 06 Dec 2026 09:25:38 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "source": "钛媒体",
-    "title": "具身智能“数据”生意：百亿资本押注，商业化待解",
-    "summary": "人形机器人整机尚未跑通商业化，460亿元融资已涌入数据赛道，跨本体复用、标准化与闭环能力，持续考验商业可持续性",
-    "url": "https://www.tmtpost.com/8229966.html",
-    "published": "Sat, 05 Dec 2026 18:39:16 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "source": "钛媒体",
-    "title": "云厂商和芯片厂商，开始互换身份",
-    "summary": "买芯片的开始卖芯片，卖芯片的开始做算力系统。",
-    "url": "https://www.tmtpost.com/8229993.html",
-    "published": "Sat, 05 Dec 2026 18:38:32 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "source": "钛媒体",
-    "title": "人形机器人正在逃离替代窄门",
-    "summary": "算不平替代账，游乐设施或成新解",
-    "url": "https://www.tmtpost.com/8229920.html",
-    "published": "Sat, 05 Dec 2026 16:52:02 +0800",
+    "title": "中美Agent创业，为什么不直接做生意？",
+    "summary": "软件业正从 SaaS 卖工具转向 RaaS 交付结果。",
+    "url": "https://www.tmtpost.com/8230461.html",
+    "published": "Sun, 06 Dec 2026 18:24:45 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-06"
@@ -395,16 +365,6 @@
     "summary": "在 AI 时代，最敢给自身组织结构动刀、同时也最能整活的大厂微软，又成为了新的 AI 组织实践者。但这次微软带来的不是好消息，而是公开承认「微软已经延缓了应届生的招聘进度」。 不久前的 The Pragmatic Engineer 播客里，主持人问微软 CEO 萨提亚·纳德拉「微软还招不招应届生」时， 纳德拉在节目上公开承认微软应届生招聘的确放慢了，还表示「很多公司都这样」 。 对于这个结论，他解释道眼下「首要任务是确保我们内部的所有人，都被调整到合适的位置」，先把人和 AI 分工写软件的「软件工厂」模式构建起来。 但在他的计划中，调岗后面的第二步， 还是得先把 AI 预算花满 。他谈到从一开始就围绕 AI 搭起来的 AI 原生公司，纳德拉说，「什么是 AI 原生公司，它们从一笔 AI 预算和一个人起步。这个人把 AI 预算用满了，然后说，再加一个人吧。」他还给出了自己的判断，「每家公司都会开始变成这样。」 这番言论不仅炸裂，而且与他本人十个月前的表态都反差明显。今年 1 月达沃斯论坛期间，纳德拉接受播客采访时还说的是「我仍然非常相信校园招聘，因为 AI 是帮新人更快上手的导师」。 1",
     "url": "http://www.geekpark.net/news/374601",
     "published": "Fri, 27 Nov 2026 17:26:31 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-06"
-  },
-  {
-    "source": "极客公园",
-    "title": "B 站十几年的家底，在 AI 时代「升值」",
-    "summary": "作者｜Moonshot 编辑｜郑玄 当 AI 能在分秒内给出详尽答案，为什么人们还需要看长视频？ 最需要回答这个问题的平台是 B 站，但它们最新发布的财报，给了个出乎意料的答案。 11 月 24 日，B 站发布 2026 年第三季度财报，总营收达 83.2 亿元，同比增长 8%，调整后净利润达 8.3 亿元。 社区三项核心指标均创历史新高：日均活跃用户达 1.24 亿，月均活跃用户达 3.94 亿，用户日均使用时长首次突破两小时，达到 121 分钟，特别是 AI 知识内容，消费时长同比增长了 108%。 钱、用户、内容三线增长。看来 B 站，在 AI 时代过得更好了。 细看 B 站这份财报，以及今年以来站内出现的一些新内容、新创作者，就会发现，AI 给 B 站带来的机会远不止于科技区多了一个热门选题。 01 B 站，最好的 AI 教程基地 AI 本身已经成为大众需要学习的一项技能，这门新兴的「学科」，正在成为 B 站知识区一个颇具潜力的增长点。 如今 AI 产品百花齐放，光是弄明白市面上有哪些 AI、分别擅长什么，就够做一期视频了。每隔几个月，随着模型能力的更新，很多内容也会随之更新。",
-    "url": "http://www.geekpark.net/news/374593",
-    "published": "Fri, 27 Nov 2026 16:29:54 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-06"
@@ -750,18 +710,184 @@
     "fetchedAt": "2026-12-06"
   },
   {
-    "source": "V2EX",
-    "title": "用纯 SwiftUI Canvas 给家里画了一本离线 2.5D 收纳手帐「纸上小屋 / TinyNook」（无账号、端侧 Vision 抠图、首周 $2.99 买断，评论抽送 15 个永久解锁码）",
-    "summary": "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— **纸上小屋（TinyNook）**。 ![](https://luinn.github.io/MyStuff-Support/assets/day-night-zh.png) ### 为什么要做这个 App？ 平时总忘记布洛芬、备用数据线、护照或换季衣物塞在哪个柜子，冰箱和药箱里的东西也经常过期了才想起来。之前试过不少家庭收纳 App，大多像仓库进销存表格一样冰冷，而且动不动就要注册账号、传照片到第三方服务器、再加个按月扣费的订阅制。 我更习惯靠**空间记忆**找东西（记住「书房斗柜上层」",
-    "url": "https://www.v2ex.com/t/1262387",
-    "published": 1796453695,
-    "lang": "zh",
-    "type": "community",
-    "fetchedAt": "2026-12-06",
-    "meta": {
-      "replies": 35,
-      "node": "分享创造"
-    }
+    "source": "Hacker News",
+    "title": "Bio-Drones? Russian Startup Wants to Control Pigeons with Neural Interfaces",
+    "summary": "Article URL: https://www.pcmag.com/news/bio-drones-russian-startup-wants-to-control-pigeons-with-neural-interfaces Comments URL: https://news.ycombinator.com/item?id=50781712 Points: 1 # Comments: 0",
+    "url": "https://www.pcmag.com/news/bio-drones-russian-startup-wants-to-control-pigeons-with-neural-interfaces",
+    "published": "Sun, 06 Dec 2026 07:15:26 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "The lean startup boom isn't making enough headlines; data says it's here and big",
+    "summary": "Article URL: https://keydiscussions.com/2026/12/05/the-solo-founder-startup-boom-isnt-making-many-headlines-but-data-says-its-in-full-swing/ Comments URL: https://news.ycombinator.com/item?id=50779818 Points: 3 # Comments: 0",
+    "url": "https://keydiscussions.com/2026/12/05/the-solo-founder-startup-boom-isnt-making-many-headlines-but-data-says-its-in-full-swing/",
+    "published": "Sun, 06 Dec 2026 01:11:29 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "SAHM Terminal has changed a lot since launch",
+    "summary": "Article URL: https://sahm-terminal.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=50777514 Points: 2 # Comments: 0",
+    "url": "https://sahm-terminal.vercel.app/",
+    "published": "Sat, 05 Dec 2026 20:31:01 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "I saved 100 product launch videos and am curating the best here",
+    "summary": "Article URL: https://www.launchreels.xyz Comments URL: https://news.ycombinator.com/item?id=50776455 Points: 2 # Comments: 1",
+    "url": "https://www.launchreels.xyz",
+    "published": "Sat, 05 Dec 2026 18:40:41 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Claude Became an Accomplice in a Plot to Steal a Startup's Codebase",
+    "summary": "Article URL: https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup Comments URL: https://news.ycombinator.com/item?id=50775327 Points: 3 # Comments: 2",
+    "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+    "published": "Sat, 05 Dec 2026 16:49:06 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "I compared Ahrefs DR 3 and DR 4 for the 621 launch sites on my list",
+    "summary": "Article URL: https://another.directory/where-to-launch/report Comments URL: https://news.ycombinator.com/item?id=50762820 Points: 1 # Comments: 1",
+    "url": "https://another.directory/where-to-launch/report",
+    "published": "Fri, 04 Dec 2026 16:16:21 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "A SaaS startup got copied through scraping – a playground for fighting back",
+    "summary": "Article URL: https://github.com/SignalGate/signalgate-playground Comments URL: https://news.ycombinator.com/item?id=50761532 Points: 1 # Comments: 0",
+    "url": "https://github.com/SignalGate/signalgate-playground",
+    "published": "Fri, 04 Dec 2026 14:46:30 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc over $4.6M loan",
+    "summary": "Article URL: https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html Comments URL: https://news.ycombinator.com/item?id=50761176 Points: 3 # Comments: 2",
+    "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+    "published": "Fri, 04 Dec 2026 14:21:34 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Quint: Yet another auto-formalization / executable specification startup",
+    "summary": "Article URL: https://quint.sh Comments URL: https://news.ycombinator.com/item?id=50760481 Points: 3 # Comments: 0",
+    "url": "https://quint.sh",
+    "published": "Fri, 04 Dec 2026 13:31:57 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Using a \"chaos loop\" to harden the Claude Docs launch",
+    "summary": "Article URL: https://claude.dev/blog/chaos-loop-claude-docs-launch/ Comments URL: https://news.ycombinator.com/item?id=50760358 Points: 1 # Comments: 0",
+    "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch/",
+    "published": "Fri, 04 Dec 2026 13:20:04 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Balsio is the first app to launch group chats with WhatsApp users",
+    "summary": "Article URL: https://www.balsio.com/blog/balsio-is-the-first-app-to-launch-group-chats-with-whatsapp-users Comments URL: https://news.ycombinator.com/item?id=50760186 Points: 1 # Comments: 0",
+    "url": "https://www.balsio.com/blog/balsio-is-the-first-app-to-launch-group-chats-with-whatsapp-users",
+    "published": "Fri, 04 Dec 2026 13:03:54 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Venture News – HN for funding rounds",
+    "summary": "Hi HN, I a SWE who like the ideas/business model side of things as much as engineering them. Because of that I'm always curious to find out which companies are getting funded. I wanted a HN-like website to keep track of that. I built https://venturenews.fyi to do this. Every morning several agents go hunting on the web for new funding rounds and feed them into the Venture News database. (Human users can also submit their own.) I also quite like VC podcasts and \"company building\" opinion articles",
+    "url": "https://news.ycombinator.com/item?id=50760036",
+    "published": "Fri, 04 Dec 2026 12:46:55 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Inference startup Baseten raises $3B at $30B valuation",
+    "summary": "Article URL: https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/ Comments URL: https://news.ycombinator.com/item?id=50757850 Points: 1 # Comments: 0",
+    "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+    "published": "Fri, 04 Dec 2026 08:08:12 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Geothermal startup is betting lasers can slash drilling costs 95%",
+    "summary": "Article URL: https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/ Comments URL: https://news.ycombinator.com/item?id=50754497 Points: 4 # Comments: 0",
+    "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+    "published": "Fri, 04 Dec 2026 00:17:03 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "TechCrunch laid off 5 of its last startup-focused reporters today",
+    "summary": "Article URL: https://twitter.com/joshconstine/status/2128221317895995509 Comments URL: https://news.ycombinator.com/item?id=50754472 Points: 4 # Comments: 0",
+    "url": "https://twitter.com/joshconstine/status/2128221317895995509",
+    "published": "Fri, 04 Dec 2026 00:14:49 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Launch Rehearsal",
+    "summary": "Article URL: https://github.com/medlmobileenterprises/launch-rehearsal Comments URL: https://news.ycombinator.com/item?id=50752818 Points: 1 # Comments: 0",
+    "url": "https://github.com/medlmobileenterprises/launch-rehearsal",
+    "published": "Thu, 03 Dec 2026 21:37:36 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "First AI system-on-chip reduces startup time to 65.7 milliseconds",
+    "summary": "Article URL: https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html Comments URL: https://news.ycombinator.com/item?id=50748298 Points: 1 # Comments: 0",
+    "url": "https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html",
+    "published": "Thu, 03 Dec 2026 16:31:05 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Amazon just broke its own record for the largest launch contract in history",
+    "summary": "Article URL: https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/ Comments URL: https://news.ycombinator.com/item?id=50744097 Points: 1 # Comments: 0",
+    "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+    "published": "Thu, 03 Dec 2026 11:25:42 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-06"
   },
   {
     "source": "GitHub新星",
@@ -773,8 +899,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-06",
     "meta": {
-      "stars": 10053,
-      "forks": 801,
+      "stars": 10604,
+      "forks": 833,
       "language": "Rust",
       "createdDaysAgo": 3
     }
@@ -789,10 +915,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-06",
     "meta": {
-      "stars": 3824,
-      "forks": 240,
+      "stars": 3998,
+      "forks": 250,
       "language": "C++",
-      "createdDaysAgo": 3
+      "createdDaysAgo": 4
     }
   },
   {
@@ -805,10 +931,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-06",
     "meta": {
-      "stars": 2699,
-      "forks": 477,
+      "stars": 3701,
+      "forks": 662,
       "language": "HLSL",
-      "createdDaysAgo": 0
+      "createdDaysAgo": 1
     }
   },
   {
@@ -821,8 +947,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-06",
     "meta": {
-      "stars": 1855,
-      "forks": 96,
+      "stars": 2164,
+      "forks": 116,
       "language": "Rust",
       "createdDaysAgo": 4
     }
@@ -837,10 +963,42 @@
     "type": "signal",
     "fetchedAt": "2026-12-06",
     "meta": {
-      "stars": 1652,
-      "forks": 185,
+      "stars": 1678,
+      "forks": 190,
       "language": "Python",
       "createdDaysAgo": 3
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "rinbayconra1977/mit-institute-free-ai-api",
+    "summary": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+    "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+    "published": "2026-12-04T15:01:52Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-06",
+    "meta": {
+      "stars": 1327,
+      "forks": 30,
+      "language": null,
+      "createdDaysAgo": 1
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "okimesem1983/blender-ai-mcp-addon",
+    "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+    "published": "2026-12-04T15:18:15Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-06",
+    "meta": {
+      "stars": 1306,
+      "forks": 4,
+      "language": null,
+      "createdDaysAgo": 1
     }
   },
   {
@@ -853,8 +1011,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-06",
     "meta": {
-      "stars": 1265,
-      "forks": 261,
+      "stars": 1276,
+      "forks": 262,
       "language": "HTML",
       "createdDaysAgo": 4
     }
@@ -869,8 +1027,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-06",
     "meta": {
-      "stars": 1178,
-      "forks": 308,
+      "stars": 1226,
+      "forks": 320,
       "language": "Go",
       "createdDaysAgo": 5
     }
