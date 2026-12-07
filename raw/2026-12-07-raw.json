@@ -91,6 +91,16 @@
   },
   {
     "source": "钛媒体",
+    "title": "【钛晨报】政治局会议定调2027年经济工作，楼市、股市释放新信号；特斯拉与SpaceX终止合并谈判；社保基金投资范围大幅放宽，权益投资上限可达40%",
+    "summary": "英伟达GPU被曝存在漏洞；LG新能源全球工厂已陆续恢复生产；《机动车出厂合格证》强制性国家标准发布；《富爸爸穷爸爸》作者宣布清仓加密货币；科沃斯、石头科技等大举囤存储芯片；国晟科技：光伏业务板块主要子公司尚未恢复生产，公司股票12月9日起被实施其他风险警示；中国央行连续第25个月增持黄金。",
+    "url": "https://www.tmtpost.com/8231961.html",
+    "published": "Tue, 08 Dec 2026 07:20:00 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-07"
+  },
+  {
+    "source": "钛媒体",
     "title": "具身智能热潮中，他们给AI恋人“手搓”身体",
     "summary": "情感陪伴不再只局限于App",
     "url": "https://www.tmtpost.com/8231597.html",
@@ -130,11 +140,21 @@
     "fetchedAt": "2026-12-07"
   },
   {
-    "source": "钛媒体",
-    "title": "人均价值2800万美元，17岁陈广宇加入一场豪赌",
-    "summary": "种子轮融资12亿美元的Discovery Loop，买下了陈广宇这颗“种子”。",
-    "url": "https://www.tmtpost.com/8231449.html",
-    "published": "Mon, 07 Dec 2026 15:59:07 +0800",
+    "source": "极客公园",
+    "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+    "summary": "作者｜Cynthia 编辑｜郑玄 就在前不久，我们编辑部拿到了 MiniMax 一款 内部代号 M78 的模型测试名额。 几轮实测下来，我们一致认为，至少在前端、视觉编程等方向，这款模型有很大概率冲击国模 SOTA，甚至和 GPT 6.2 Astra、Claude fable5.2 坐一桌。 但对比到一半，大家突然发现，好像有一点点不对。 M78 是什么？是传说中的光之国，是距离地球 300 万光年，猎户座最明亮的弥漫反射星云，还是「光之国」奥特曼的老家。至于奥特曼在如今的大模型圈子里还有什么别的意思，不必多说。 而关于 M78 的真实身份，相信到了今天大家也猜到了，正是 MiniMax 在外网直接炸场的 2.74 万亿总参数旗舰模型——Minimax M4。 那么问题来了，这款模型实力到底有多强，才会玩这个梗？ 01 三道测试： M4 把开源模型带到了新高度 过去，很多人测模型能力，还停留在写代码就刷 LeetCode，做动画就测鹈鹕骑自行车的老梗。但说实话，这些玩具题，现在随便一个开源 70B 模型都能写得有模有样。 真正能拉开身位的，还得是从 0 到 1 的复杂创意工程落地 。这",
+    "url": "http://www.geekpark.net/news/375030",
+    "published": "Tue, 08 Dec 2026 01:43:52 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-07"
+  },
+  {
+    "source": "极客公园",
+    "title": "国产大模型，出了一口恶气",
+    "summary": "作者｜宇航猿 编辑｜靖宇 刚刚过去的 11 月底，中国大模型圈子里弥漫着一股低气压。 一头是海外巨头收紧了反蒸馏防线。10 月中旬，Anthropic 升级防护，声称把平台上疑似外部提取的推理数据压低了九成以上；到了 11 月 20 日，OpenAI 新版使用政策正式生效，明令禁止用它的模型输出去训练竞品、搭建强化学习环境或提供评分反馈。很快，外媒就传出国内部分团队研发成本抬升、被迫寻找替代方案的消息。 另一头，外部算力供应的口子也在迅速收紧。11 月起，海外云端租卡通道面临更严审核。进入 12 月第一周，英伟达 CEO 黄仁勋在 1 日和 3 日连赴两场美国国会听证会，公开承诺升级供应链合规审查与芯片位置核验工具。12 月 4 日，英伟达股价单日大跌近 8%。 行业里几乎形成了一个共识，靠海外租卡或非正规渠道获取高端算力的路径正在彻底关闭 。 「缺卡加反蒸馏，国产模型迎来至暗时刻」，类似的悲观论调在社交媒体上迅速发酵。甚至有人断定，离了外部数据输血和高端显卡，国内大模型的迭代马上就要停滞。 MiniMax 新模型跑分对比｜图片来源：MiniMax 结果话音刚落，12 月 1 日到 4",
+    "url": "http://www.geekpark.net/news/375027",
+    "published": "Mon, 07 Dec 2026 22:19:00 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-07"
@@ -390,26 +410,6 @@
     "fetchedAt": "2026-12-07"
   },
   {
-    "source": "极客公园",
-    "title": "谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元",
-    "summary": "消息称苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起 11 月 28 日消息，长期关注国内手机市场份额的数码博主 @RD 观测 发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 46 周（11 月 9 日-11 月 15 日）约 43.57 万台。 作为参考，苹果在 2026 年秋季发布会上发布了旗下首款折叠屏手机 iPhone Duo，10 月 23 日正式发售，国行定价 15,999 元起。该机型首销期（首销日 + 后三天）销量接近 20 万台。 另外，市场调查机构集邦咨询（TrendForce）在 10 月 28 日发布博文，预估 2026 年苹果首款折叠 iPhone Duo 出货量约为 500 万部，上市第一年即占据全球折叠手机出货量约 24.8% 市场份额。集邦咨询估计，2026 年全球折叠手机出货量将微幅成长 0.5%。（来源：IT 之家） 特斯拉或收购德国机床制造商 EMAG，用以制造 Optimus 精密部件 据悉，特斯拉计划收购德国机床制造商 EMAG，以将其纳入其人形机器人 Optimus 的供",
-    "url": "http://www.geekpark.net/news/374627",
-    "published": "Sun, 29 Nov 2026 09:19:43 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-07"
-  },
-  {
-    "source": "极客公园",
-    "title": "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作",
-    "summary": "OpenAI 转守为攻：反诉苹果窃密，喊话「不公平竞争」 当地时间周五（27 日），OpenAI 在美国加利福尼亚州圣何塞联邦法院对苹果提起反诉，指控苹果窃取其商业机密，并阻挠其与硬件供应商合作。 今年 7 月，苹果曾以窃取商业机密为由起诉 OpenAI。随着 OpenAI 反诉，这场官司从苹果一方起诉变成了双方互诉。 据报道，OpenAI 正准备推出一系列新的个人设备，并称这些设备有望「在苹果视为自家地盘的领域胜过苹果」。 据报道，OpenAI 在诉状中称，苹果这样做是为了「不择手段地进行不公平竞争」。OpenAI 还指控苹果利用自身的「规模和财力来阻碍竞争」，存在「各种违法、不公平和侵权行为」。 有分析指出，这场诉讼关系到未来 AI 设备由谁主导。这类设备可能不再依赖传统的应用程序或操作系统，一旦成功，可能分走消费者对苹果最畅销产品 iPhone 的关注。分析人士称，OpenAI 正在开发手机或其他自有设备。两家科技巨头均未立即回应媒体的置评请求。（来源：第一财经） iPhone 18 量产再度推迟，苹果新机上市前备货时间承压 苹果即将推出的 iPhone 18 和 iPhone ",
-    "url": "http://www.geekpark.net/news/374621",
-    "published": "Sat, 28 Nov 2026 08:53:50 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-07"
-  },
-  {
     "source": "爱范儿",
     "title": "国产大模型的天花板，不该由英伟达决定",
     "summary": "国产大模型的上限，不该由英伟达决定 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -451,40 +451,60 @@
   },
   {
     "source": "TechCrunch",
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "published": "Mon, 07 Dec 2026 21:23:35 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-07"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+    "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+    "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+    "published": "Mon, 07 Dec 2026 18:39:09 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-07"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "published": "Mon, 07 Dec 2026 14:09:15 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-07"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Cohere updates its open source transcription model, launches a nano version",
+    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "published": "Mon, 07 Dec 2026 14:00:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-07"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+    "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "published": "Mon, 07 Dec 2026 13:00:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-07"
+  },
+  {
+    "source": "TechCrunch",
     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
     "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
     "published": "Sun, 06 Dec 2026 21:42:49 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-07"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-    "published": "Sun, 06 Dec 2026 16:32:36 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-07"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-    "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-    "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-    "published": "Sun, 06 Dec 2026 16:00:00 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-07"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-    "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
-    "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-    "published": "Fri, 04 Dec 2026 20:51:06 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-07"
@@ -730,26 +750,6 @@
     "fetchedAt": "2026-12-07"
   },
   {
-    "source": "The Verge",
-    "title": "YouTube is demonetizing AI music",
-    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-    "published": "2026-12-06T11:21:15-05:00",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-07"
-  },
-  {
-    "source": "The Verge",
-    "title": "Fortnite launches its ‘next era’ with a new way to play",
-    "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a […]",
-    "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-    "published": "2026-12-05T15:33:04-05:00",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-07"
-  },
-  {
     "source": "V2EX",
     "title": "agent 开发到底在做什么",
     "summary": "因为之前一直做大数据开发，转向 Agent 领域后，我便一直在琢磨如何解决“智能问数”这个场景。我的终极期望，是做出一款像 Claude Code 或 Codex 那样通用且开箱即用的产品。 这也引出了一个很自然的问题：既然市面上已经有了 Claude Code、Codex 这样成熟的 Agent，为什么我不直接拿来用？或者说，为什么企业还要自己下场做 Agent 开发？ 先抛一个我的“暴论”：在我看来，Agent 开发的本质其实非常简单，核心就是 LLM + 工具调用。而支撑工具调用准确性的关键，则在于上下文管理——在 Vibe Coding 的过程中大家应该都深有体会，只要给到足够完整",
@@ -759,24 +759,24 @@
     "type": "community",
     "fetchedAt": "2026-12-07",
     "meta": {
-      "replies": 89,
+      "replies": 91,
       "node": "程序员"
     }
   },
   {
     "source": "GitHub新星",
-    "title": "wrong-nebula/forma",
+    "title": "wrong-nebula/sculta",
     "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-    "url": "https://github.com/wrong-nebula/forma",
+    "url": "https://github.com/wrong-nebula/sculta",
     "published": "2026-12-02T18:09:07Z",
     "lang": "en",
     "type": "signal",
     "fetchedAt": "2026-12-07",
     "meta": {
-      "stars": 12039,
-      "forks": 977,
+      "stars": 12667,
+      "forks": 1018,
       "language": "Rust",
-      "createdDaysAgo": 4
+      "createdDaysAgo": 5
     }
   },
   {
@@ -789,8 +789,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-07",
     "meta": {
-      "stars": 7481,
-      "forks": 1347,
+      "stars": 9189,
+      "forks": 1615,
       "language": "HLSL",
       "createdDaysAgo": 2
     }
@@ -805,8 +805,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-07",
     "meta": {
-      "stars": 4756,
-      "forks": 302,
+      "stars": 5045,
+      "forks": 324,
       "language": "C++",
       "createdDaysAgo": 5
     }
@@ -821,42 +821,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-07",
     "meta": {
-      "stars": 2786,
-      "forks": 154,
+      "stars": 2969,
+      "forks": 162,
       "language": "Rust",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "luka0x12/Lyra",
-    "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-    "url": "https://github.com/luka0x12/Lyra",
-    "published": "2026-12-02T20:52:39Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-07",
-    "meta": {
-      "stars": 1768,
-      "forks": 205,
-      "language": "Python",
-      "createdDaysAgo": 4
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "okimesem1983/blender-ai-mcp-addon",
-    "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-    "published": "2026-12-04T15:18:15Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-07",
-    "meta": {
-      "stars": 1581,
-      "forks": 5,
-      "language": null,
-      "createdDaysAgo": 2
+      "createdDaysAgo": 6
     }
   },
   {
@@ -869,40 +837,24 @@
     "type": "signal",
     "fetchedAt": "2026-12-07",
     "meta": {
-      "stars": 1580,
-      "forks": 159,
+      "stars": 2318,
+      "forks": 224,
       "language": "JavaScript",
       "createdDaysAgo": 1
     }
   },
   {
     "source": "GitHub新星",
-    "title": "paipiange/uncensored-nsfw-ai-zh",
-    "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-    "published": "2026-12-01T11:45:03Z",
+    "title": "luka0x12/Lyra",
+    "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "url": "https://github.com/luka0x12/Lyra",
+    "published": "2026-12-02T20:52:39Z",
     "lang": "en",
     "type": "signal",
     "fetchedAt": "2026-12-07",
     "meta": {
-      "stars": 1334,
-      "forks": 272,
-      "language": "HTML",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "seeARMS/keystone",
-    "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-    "url": "https://github.com/seeARMS/keystone",
-    "published": "2026-12-01T19:40:17Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-07",
-    "meta": {
-      "stars": 1242,
-      "forks": 138,
+      "stars": 1812,
+      "forks": 211,
       "language": "Python",
       "createdDaysAgo": 5
     }
@@ -917,8 +869,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-07",
     "meta": {
-      "stars": 1232,
-      "forks": 116,
+      "stars": 1446,
+      "forks": 128,
       "language": "JavaScript",
       "createdDaysAgo": 3
     }

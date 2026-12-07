@@ -468,7 +468,7 @@
           "emails": [],
           "socials": {
             "twitter": "tinytechfox",
-            "linkedin": "mattanderson823"
+            "linkedin": "allanmacgregor"
           },
           "careerPage": "https://buildhop.io/careers",
           "jobListings": []
@@ -3511,7 +3511,6 @@
           },
           "careerPage": "https://www.minimax.com/career",
           "jobListings": [
-            "On this page you will find all the \"Technical Product information\" to our product portfolio.",
             "Data Center",
             "Data privacy policy"
           ]
@@ -4208,7 +4207,7 @@
             "info@latitudemedia.com"
           ],
           "socials": {
-            "twitter": "_LatitudeMedia",
+            "twitter": "intent",
             "linkedin": "latitude-media-inc"
           },
           "careerPage": null,
@@ -4922,8 +4921,26 @@
           "socials": {},
           "careerPage": "https://link-ai.cc/careers",
           "jobListings": [
-            "LinkAI 管理台",
-            "content=\"Unified AI API gateway and admin dashboard.\""
+            "开发文档 ↗",
+            "看开发文档 ↗",
+            "设计原则：①倍率严格升序 ②每个模型至少 2 个不同上游（容灾）",
+            "async function loadBaseData(skipPublic) {",
+            "let initialBaseData = Promise.resolve();",
+            "initialBaseData,",
+            "const rowsData = all.slice(keyPage * keyPageSize, keyPage * keyPageSize + keyPageSize);",
+            "const rows = rowsData.map(t => {",
+            "initialBaseData = loadBaseData(true);",
+            "if (rk === 'keys' || rk === 'pricing') await initialBaseData;",
+            "控制台 · LinkAI",
+            "LinkAI",
+            "['all', '全部'], ['openai', 'OpenAI'], ['claude', 'Claude'], ['gemini', 'Gemini'],",
+            "const AUTO_CHAIN = [",
+            "const groups = (g === 'auto') ? AUTO_CHAIN : (g ? [g] : null);",
+            "全场景通用OpenAI 兼容接口",
+            "支持 OpenAI 兼容的客户端可填写此地址。可调用的模型取决于密钥设置和模型限制。",
+            "const label = (t && t.name) ? 'LinkAI-' + t.name : 'LinkAI';",
+            "使用 LinkAI 兑换码充值当前余额 ¥${rmb}",
+            "支持代理商自带域名快速搭建独立算力中转分站，共享 LinkAI 209+ 全模态（GPT / Claude / Gemini / 4K生图 / 32款视频）源头池，利润全归分站站长。"
           ]
         },
         "github": {},
@@ -8608,7 +8625,9 @@
         "fetchedAt": "2026-12-07",
         "website": {
           "website": "https://www.termark.app",
-          "emails": [],
+          "emails": [
+            "support@termark.app"
+          ],
           "socials": {
             "github": "termark-app",
             "wechat": "-en"
