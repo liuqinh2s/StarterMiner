@@ -80,41 +80,31 @@
     "fetchedAt": "2026-12-08"
   },
   {
-    "source": "创业邦",
-    "title": "上海金浦工融未来智造私募投资基金登记成立 出资额5亿",
-    "summary": "天眼查App显示，近日，上海金浦工融未来智造私募投资基金合伙企业（有限合伙）成立，执行事务合伙人为工银资本管理有限公司、上海骐瑾企业管理合伙企业（有限合伙），出资额5亿元人民币，经营范围为以私募基金从事股权投资、投资管理、资产管理等活动。合伙人信息显示，该基金由上海国际集团资产管理有限公司、工银金融资产投资有限公司、工银资本管理有限公司、上海商盎智能科技有限公司、上海橙游信息科技有限公司、上海崧泽私募投资基金合伙企业（有限合伙）、上海骐瑾企业管理合伙企业（有限合伙）共同出资。",
-    "url": "https://www.cyzone.cn/article/854205.html",
-    "published": "Tue, 17 Nov 2026 03:59:55 GMT",
+    "source": "钛媒体",
+    "title": "大模型2026，谁在领跑谁在陪跑",
+    "summary": "轮番领先成常态。",
+    "url": "https://www.tmtpost.com/8233037.html",
+    "published": "Tue, 08 Dec 2026 17:51:58 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-08"
   },
   {
     "source": "钛媒体",
-    "title": "特斯拉和SpaceX因估值僵局终止合并谈判",
-    "summary": "特斯拉与SpaceX史上最大合并案因估值控制权分歧终止。",
-    "url": "https://www.tmtpost.com/8231964.html",
-    "published": "Tue, 08 Dec 2026 10:59:17 +0800",
+    "title": "AI正在终结廉价消费电子时代",
+    "summary": "AI数据中心需求推高存储芯片成本，低价手机、电脑及影像设备随之涨价，消费电子的规模采购优势减弱。入门设备变贵，可能抬高互联网与AI使用门槛；行业要重新寻找低成本生产、维修升级和二手流通的价值。",
+    "url": "https://www.tmtpost.com/8232963.html",
+    "published": "Tue, 08 Dec 2026 17:42:04 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-08"
   },
   {
     "source": "钛媒体",
-    "title": "具身智能的下一场战争，拼的不是机器人",
-    "summary": "热闹之上，是一个“缺数据”的冷现实。",
-    "url": "https://www.tmtpost.com/8232040.html",
-    "published": "Tue, 08 Dec 2026 10:40:25 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-08"
-  },
-  {
-    "source": "钛媒体",
-    "title": "放弃蒸馏之后，字节开始在国产芯片上“修路”",
-    "summary": "放弃知识蒸馏、押注Scaling，字节Seed把国产芯片推上预训练牌桌。",
-    "url": "https://www.tmtpost.com/8231962.html",
-    "published": "Tue, 08 Dec 2026 10:40:18 +0800",
+    "title": "本土酒店出海东南亚的蜜糖与砒霜，藏在这座老挝小城",
+    "summary": "湄公河边，中国酒店出海的两张面孔。",
+    "url": "https://www.tmtpost.com/8232473.html",
+    "published": "Tue, 08 Dec 2026 17:37:28 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-08"
@@ -431,6 +421,16 @@
   },
   {
     "source": "TechCrunch",
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+    "published": "Tue, 08 Dec 2026 11:00:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-08"
+  },
+  {
+    "source": "TechCrunch",
     "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
     "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
     "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
@@ -485,6 +485,46 @@
     "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
     "published": "Sun, 06 Dec 2026 21:42:49 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-08"
+  },
+  {
+    "source": "TechNode",
+    "title": "AI materials startup Kairos Materials raises nearly $100 million in Pre-A funding",
+    "summary": "Kairos Materials has raised nearly $100 million in a Pre-A round led by the Beijing Artificial Intelligence Fund and Beijing New Materials Industry Fund. Participants include funds affiliated with CICC, Sinovation Ventures, Oriza Holdings and GLP’s Hidden Hill Capital, while existing investors Monolith, Vision Plus Capital and Baidu Ventures also participated. The company develops AI […]",
+    "url": "https://technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding/",
+    "published": "Tue, 08 Dec 2026 06:15:53 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-08"
+  },
+  {
+    "source": "TechNode",
+    "title": "DeepSeek takes stake in Shanghai robotics startup",
+    "summary": "DeepSeek has acquired a roughly 1.25% stake in Shanghai-based robotics startup Wenyu Wali, according to corporate records cited by The Beijing News. The investment was recorded as part of an angel financing round completed on December 3. The startup was established on August 31, and its registered business activities include intelligent robot development and AI […]",
+    "url": "https://technode.com/2026/12/08/deepseek-takes-stake-in-shanghai-robotics-startup/",
+    "published": "Tue, 08 Dec 2026 06:15:50 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-08"
+  },
+  {
+    "source": "TechNode",
+    "title": "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs",
+    "summary": "MiniMax has open-sourced MFlashKV, an infrastructure component used by its M4 model to store long-context inference data on SSDs rather than keeping the entire cache in expensive high-bandwidth memory. The system targets extended AI agent sessions, where conversation history can occupy substantial accelerator memory and limit simultaneous requests. The company’s technical report and code describe […]",
+    "url": "https://technode.com/2026/12/08/minimax-open-sources-mflashkv-shifting-ai-inference-cache-from-hbm-to-ssds/",
+    "published": "Tue, 08 Dec 2026 06:15:48 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-08"
+  },
+  {
+    "source": "TechNode",
+    "title": "Alibaba launches HappyWan video model with 45-second generation and 70 reference inputs",
+    "summary": "Alibaba has launched HappyWan, a video generation model that produces clips up to 45 seconds long in a single pass, with dialogue, music and sound effects generated alongside the visuals. The model supports up to 70 reference inputs, allowing creators to combine images, video and audio to guide characters, settings, movement and style. According to […]",
+    "url": "https://technode.com/2026/12/08/alibaba-launches-happywan-video-model-with-45-second-generation-and-70-reference-inputs/",
+    "published": "Tue, 08 Dec 2026 06:15:45 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-08"
@@ -690,36 +730,6 @@
     "fetchedAt": "2026-12-08"
   },
   {
-    "source": "TechNode",
-    "title": "AI chipmaker Imvision Innovation raises over RMB 1 billion in Series C",
-    "summary": "Chinese AI chip developer Imvision Innovation has completed a Series C round exceeding RMB 1 billion, bringing its funding over the past six months to more than RMB 2 billion. The round was led by Chengtong’s reform investment fund, with participation from new investors and additional backing from existing shareholders. Founded in October 2024 and […]",
-    "url": "https://technode.com/2026/11/30/ai-chipmaker-imvision-innovation-raises-over-rmb-1-billion-in-series-c/",
-    "published": "Mon, 30 Nov 2026 07:09:45 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-08"
-  },
-  {
-    "source": "TechNode",
-    "title": "Tencent launches Chatterfly voice assistant for writing and editing",
-    "summary": "Tencent launched Chatterfly on Monday, bringing its AI voice assistant to Windows, macOS, Android and iOS. The product lets users dictate loosely structured thoughts, add details or correct themselves mid-sentence, then receive organized text based on the full recording. Chatterfly combines speech recognition with task-specific “Skills” for work reports, meeting notes, project updates, marketing copy, […]",
-    "url": "https://technode.com/2026/11/30/tencent-launches-chatterfly-voice-assistant-for-writing-and-editing/",
-    "published": "Mon, 30 Nov 2026 07:06:51 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-08"
-  },
-  {
-    "source": "TechNode",
-    "title": "Mercedes launches hybrid CLA in China with Doubao AI and Momenta driving system",
-    "summary": "Mercedes-Benz launched its new hybrid CLA at the Guangzhou Auto Show on Friday, with introductory prices ranging from RMB199,000 to RMB245,600. The two versions have official list prices of RMB229,000 and RMB285,600. The model combines a 48V hybrid powertrain with Chinese-developed AI services for the cabin and driver assistance. Built on Mercedes’ MB.OS software architecture, […]",
-    "url": "https://technode.com/2026/11/27/mercedes-launches-hybrid-cla-in-china-with-doubao-ai-and-momenta-driving-system/",
-    "published": "Fri, 27 Nov 2026 13:47:10 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-08"
-  },
-  {
     "source": "The Verge",
     "title": "Here are the first photos from NASA’s new Roman Space Telescope",
     "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A […]",
@@ -728,6 +738,34 @@
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-08"
+  },
+  {
+    "source": "微博",
+    "title": "#甲亢哥西湖遇国产人形机器人#",
+    "summary": "",
+    "url": "https://s.weibo.com/weibo?q=%23甲亢哥西湖遇国产人形机器人%23",
+    "published": "2026-12-08",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-08",
+    "meta": {
+      "hotValue": 138538,
+      "rank": 49
+    }
+  },
+  {
+    "source": "V2EX",
+    "title": "为什么大家都在用 Tailscale，而不是功能看起来差不多的 ZeroTier？",
+    "summary": "最近折腾异地组网，把 ZeroTier 和 Tailscale 都装了一遍。 单看功能清单，两家其实高度重叠：免费额度、NAT 穿透、虚拟内网、ACL、子网路由、Exit Node / 网关、全平台客户端…… 但不管是看教程、问朋友还是翻帖子，最后被推荐的几乎都是 Tailscale，ZeroTier 出现的频率明显低很多。所以想认真请教一下： 1. 你最后选 Tailscale 的决定性因素是什么？NAT 穿透成功率、延迟、稳定性，还是 MagicDNS / ACL / Exit Node 这些细节体验？ 2. ZeroTier 当年也挺火，为什么现在中文社区声量弱了？是",
+    "url": "https://www.v2ex.com/t/1263051",
+    "published": 1796711627,
+    "lang": "zh",
+    "type": "community",
+    "fetchedAt": "2026-12-08",
+    "meta": {
+      "replies": 56,
+      "node": "宽带症候群"
+    }
   },
   {
     "source": "GitHub新星",
@@ -739,8 +777,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-08",
     "meta": {
-      "stars": 12968,
-      "forks": 1041,
+      "stars": 13369,
+      "forks": 1081,
       "language": "Rust",
       "createdDaysAgo": 5
     }
@@ -755,10 +793,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-08",
     "meta": {
-      "stars": 9708,
-      "forks": 1702,
+      "stars": 10513,
+      "forks": 1792,
       "language": "HLSL",
-      "createdDaysAgo": 2
+      "createdDaysAgo": 3
     }
   },
   {
@@ -771,10 +809,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-08",
     "meta": {
-      "stars": 5179,
-      "forks": 331,
+      "stars": 5443,
+      "forks": 348,
       "language": "C++",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 6
     }
   },
   {
@@ -787,26 +825,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-08",
     "meta": {
-      "stars": 2679,
-      "forks": 260,
+      "stars": 3168,
+      "forks": 330,
       "language": "JavaScript",
-      "createdDaysAgo": 1
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "luka0x12/Lyra",
-    "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-    "url": "https://github.com/luka0x12/Lyra",
-    "published": "2026-12-02T20:52:39Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-08",
-    "meta": {
-      "stars": 1829,
-      "forks": 215,
-      "language": "Python",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 2
     }
   }
 ]
