@@ -81,30 +81,20 @@
   },
   {
     "source": "钛媒体",
+    "title": "前次募投失约，股价腰斩缺口仍在，美迪凯再募7亿遭灵魂追问",
+    "summary": "题材炒作退潮，再融资填平转型巨亏？",
+    "url": "https://www.tmtpost.com/8233565.html",
+    "published": "Tue, 08 Dec 2026 22:56:24 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-08"
+  },
+  {
+    "source": "钛媒体",
     "title": "大模型2026，谁在领跑谁在陪跑",
     "summary": "轮番领先成常态。",
     "url": "https://www.tmtpost.com/8233037.html",
     "published": "Tue, 08 Dec 2026 17:51:58 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-08"
-  },
-  {
-    "source": "钛媒体",
-    "title": "AI正在终结廉价消费电子时代",
-    "summary": "AI数据中心需求推高存储芯片成本，低价手机、电脑及影像设备随之涨价，消费电子的规模采购优势减弱。入门设备变贵，可能抬高互联网与AI使用门槛；行业要重新寻找低成本生产、维修升级和二手流通的价值。",
-    "url": "https://www.tmtpost.com/8232963.html",
-    "published": "Tue, 08 Dec 2026 17:42:04 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-08"
-  },
-  {
-    "source": "钛媒体",
-    "title": "本土酒店出海东南亚的蜜糖与砒霜，藏在这座老挝小城",
-    "summary": "湄公河边，中国酒店出海的两张面孔。",
-    "url": "https://www.tmtpost.com/8232473.html",
-    "published": "Tue, 08 Dec 2026 17:37:28 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-08"
@@ -421,70 +411,60 @@
   },
   {
     "source": "TechCrunch",
-    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-    "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-    "published": "Tue, 08 Dec 2026 11:00:00 +0000",
+    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+    "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+    "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "published": "Tue, 08 Dec 2026 22:54:27 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-08"
   },
   {
     "source": "TechCrunch",
-    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-    "published": "Mon, 07 Dec 2026 21:23:35 +0000",
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "published": "Tue, 08 Dec 2026 18:00:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-08"
   },
   {
     "source": "TechCrunch",
-    "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-    "summary": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
-    "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
-    "published": "Mon, 07 Dec 2026 18:39:09 +0000",
+    "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+    "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
+    "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+    "published": "Tue, 08 Dec 2026 18:00:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-08"
   },
   {
     "source": "TechCrunch",
-    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-    "published": "Mon, 07 Dec 2026 14:09:15 +0000",
+    "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+    "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
+    "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+    "published": "Tue, 08 Dec 2026 16:41:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-08"
   },
   {
     "source": "TechCrunch",
-    "title": "Cohere updates its open source transcription model, launches a nano version",
-    "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-    "published": "Mon, 07 Dec 2026 14:00:00 +0000",
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "published": "Tue, 08 Dec 2026 16:00:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-08"
   },
   {
     "source": "TechCrunch",
-    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-    "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-    "published": "Mon, 07 Dec 2026 13:00:00 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-08"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-    "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-    "published": "Sun, 06 Dec 2026 21:42:49 +0000",
+    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+    "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+    "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "published": "Tue, 08 Dec 2026 14:00:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-08"
@@ -731,26 +711,36 @@
   },
   {
     "source": "The Verge",
-    "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-    "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A […]",
-    "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-    "published": "2026-12-07T18:46:01-05:00",
+    "title": "Apple’s robot HomeView may launch next year",
+    "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]",
+    "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+    "published": "2026-12-08T16:25:51-05:00",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-08"
+  },
+  {
+    "source": "The Verge",
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "published": "2026-12-08T14:40:46-05:00",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-08"
   },
   {
     "source": "微博",
-    "title": "#甲亢哥西湖遇国产人形机器人#",
-    "summary": "",
-    "url": "https://s.weibo.com/weibo?q=%23甲亢哥西湖遇国产人形机器人%23",
+    "title": "#美芯片新规对国产AI影响多大#",
+    "summary": "新",
+    "url": "https://s.weibo.com/weibo?q=%23美芯片新规对国产AI影响多大%23",
     "published": "2026-12-08",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-08",
     "meta": {
-      "hotValue": 138538,
-      "rank": 49
+      "hotValue": 83806,
+      "rank": 48
     }
   },
   {
@@ -763,24 +753,24 @@
     "type": "community",
     "fetchedAt": "2026-12-08",
     "meta": {
-      "replies": 56,
+      "replies": 68,
       "node": "宽带症候群"
     }
   },
   {
     "source": "GitHub新星",
     "title": "wrong-nebula/sculta",
-    "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "url": "https://github.com/wrong-nebula/sculta",
     "published": "2026-12-02T18:09:07Z",
     "lang": "en",
     "type": "signal",
     "fetchedAt": "2026-12-08",
     "meta": {
-      "stars": 13369,
-      "forks": 1081,
+      "stars": 13922,
+      "forks": 1144,
       "language": "Rust",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 6
     }
   },
   {
@@ -793,8 +783,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-08",
     "meta": {
-      "stars": 10513,
-      "forks": 1792,
+      "stars": 11926,
+      "forks": 1996,
       "language": "HLSL",
       "createdDaysAgo": 3
     }
@@ -809,8 +799,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-08",
     "meta": {
-      "stars": 5443,
-      "forks": 348,
+      "stars": 5739,
+      "forks": 367,
       "language": "C++",
       "createdDaysAgo": 6
     }
@@ -825,8 +815,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-08",
     "meta": {
-      "stars": 3168,
-      "forks": 330,
+      "stars": 3547,
+      "forks": 363,
       "language": "JavaScript",
       "createdDaysAgo": 2
     }
