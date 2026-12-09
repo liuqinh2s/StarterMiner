@@ -61,6 +61,16 @@
   },
   {
     "source": "钛媒体",
+    "title": "凯莱英35亿加码新分子CDMO：新兴业务撑起1/3营收，资本开支考验现金流",
+    "summary": "这场围绕新分子CDMO的产能竞赛，既是业务结构转换的关键一步，也持续考验企业对行业周期的把控能力。",
+    "url": "https://www.tmtpost.com/8234590.html",
+    "published": "Wed, 09 Dec 2026 21:38:32 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-09"
+  },
+  {
+    "source": "钛媒体",
     "title": "蓝驰创投戎璟：AI的投资机会，藏在产业尚未解决的难题中",
     "summary": "从创新药、新材料到脑机接口，AI的投资价值最终取决于产业需求与商业兑现。",
     "url": "https://www.tmtpost.com/8234370.html",
@@ -80,11 +90,21 @@
     "fetchedAt": "2026-12-09"
   },
   {
-    "source": "钛媒体",
-    "title": "钛媒体「最佳AI算力与国产芯片」揭榜丨2026 EDGE AWARDS",
-    "summary": "2026年国产算力实现了跨越，从单芯片算力，到超节点技术，在实现百花齐放的过程中，国产算力也跑出了各自不同的差异化优势，“最佳AI算力与国产芯片”奖项，聚焦AI时代的算力底座与国产芯片突破。",
-    "url": "https://www.tmtpost.com/8234089.html",
-    "published": "Wed, 09 Dec 2026 17:03:42 +0800",
+    "source": "极客公园",
+    "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+    "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」（GEEKPARK Innovation Festival，以下简称「IF」），在北京 798艺术区成功举办。 今年是 IF 的第 17 年，主题为「Revaluation 价值，另有答案」。过去四年，全球有 20 亿人开始使用 AI，但价值创造的扩散并没有同步发生。经验、技能与产品的定价正被 AI 重新改写。 IF 已经连续举办 17 年，这个舞台不仅见证了特斯拉创始人马斯克、谷歌董事长施密特、苹果联合创始人沃兹尼亚克、Uber 创始人卡拉尼克等全球传奇极客的亮相，还记录了雷军、张一鸣、王兴、黄峥、宇树王兴兴等中国杰出创新者的最初起点和高光时刻。 如今，极客公园已经成为由内容社区，与早期投资共同构成的创业者生态平台。 本次大会汇聚四十余位全球创新者，通过主舞台演讲、5 场「小场深谈」及极客市集等多元形式，探讨技术趋势、产品创新与人类未来，现场同步发布「2026 年度极客最爱好物」、「InnoForce 50」年度创新力量。 极客公园创始人 & CEO 张鹏在 IF 2027 开场演讲 极客公园创始人 & CEO ",
+    "url": "http://www.geekpark.net/news/375149",
+    "published": "Wed, 09 Dec 2026 21:25:51 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-09"
+  },
+  {
+    "source": "极客公园",
+    "title": "字节告别「APP 工厂」",
+    "summary": "头图来源： 视觉中国 过去十几年，中国互联网公司的组织架构基本都是围绕产品搭建的：一个产品配一个团队，做大了升格为事业群，再往下孵化新的产品线。 这套逻辑属于移动互联网时代，那时用户规模和流量入口决定胜负，谁离产品和市场更近，谁就握有决策权。 大模型出现之后，这套逻辑开始失效。 决定一家公司上限的，不再是能做出多少个爆款产品，而是底层的计算与研发规模——算力够不够、数据能不能打通、训练效率高不高，这些问题都无法在单条业务线内部解决。 过去两三年，大厂都在谈 All in AI，但真正为此动摇顶层架构的并不多，多数只是把 AI 团队内部归并，或者新设一个部门。 直到 12 月 8 日，字节跳动宣布新一轮组织架构调整，打破了已经运行五年的事业部制。 抖音、TikTok、今日头条、番茄小说、红果短剧，这些撑起公司基本盘的信息平台产品，其产品战略、工程研发、算法团队被整体抽离、分别归并，交由支颖、梁宇明、刘作涛三人统筹。 AI 方面，CEO 梁汝波兼任 Seed Model 大模型部门负责人，吴永辉、项亮、时光、朱文佳等技术骨干悉数向他汇报；「创造力服务平台」负责人谭待，汇报线也转到了梁汝波名",
+    "url": "http://www.geekpark.net/news/375150",
+    "published": "Wed, 09 Dec 2026 21:05:15 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-09"
@@ -340,26 +360,6 @@
     "fetchedAt": "2026-12-09"
   },
   {
-    "source": "极客公园",
-    "title": "与听证会撞期，黄仁勋或缺席 GTC 大会；苹果推出 5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道",
-    "summary": "黄仁勋预计缺席 GTC 大会，与国会听证撞期 11 月 30 日，据外媒报道，英伟达首席执行官黄仁勋正面临重返岗位后的首个重大考验，其国会听证会日程与该公司在华盛顿举行的年度 GTC 开发者大会发生罕见的「撞期」。 最新的日程冲突显示，在 12 月 1 日原定发表 GTC 主题演讲的同一天，黄仁勋必须接受美国众议院三个委员会的闭门质询，随后在 12 月 3 日作为唯一证人出席参议院银行委员会的公开听证会。 受此影响，其主题演讲已被重新分配给公司副总裁 Ian Buck，英伟达方面拒绝透露黄仁勋是否会亲自出席这场首次在美国首都举办的旗舰活动。（来源：格隆汇） 苹果宣布与多家新闻机构合作，在 Siri AI 回答中拓展新闻内容调取能力 11 月 30 日，苹果宣布和一大批新闻出版商达成商业合作，将新闻内容接入 Siri AI 的回答结果中。这项合作拓展了 Siri AI 的能力，可向用户提供来自互联网的准确、实时资讯，同时延续苹果长期对新闻行业的支持。依托该合作，全球多家指定媒体的往期报道与实时新闻，将被整合进 Siri AI 的通识类问答回复里。 首批参与合作的媒体包括美联社、《大西洋月",
-    "url": "http://www.geekpark.net/news/374705",
-    "published": "Tue, 01 Dec 2026 08:20:38 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-09"
-  },
-  {
-    "source": "极客公园",
-    "title": "腾讯想对豆包，再来一次「偷袭珍珠港」",
-    "summary": "头图来源： AI 生成 4.19 亿 vs 3733 万，国内 AI 入口这一仗打到现在，正面战场的胜负已经没什么悬念。 据 QuestMobile 今年 9 月的数据，仅独立豆包 App 的月活就已达 4.19 亿，是第二名千问的 2.65 倍，第四名腾讯元宝的月活仅 3733 万，与豆包已不在同一量级。 在大众用户中，「有问题先问豆包」的行为惯性已经形成。靠同款产品正面追赶的窗口，基本关闭了。 但腾讯显然没打算认输。它只是换了一套打法，把突破口放在了元宝搜索上。 图片来源：元宝搜索 过去一个月，这条线的动作密度远超外界预期：先是 10 月下旬通过腾讯云对外开放 API，把搜索能力输出给全行业开发者；紧接着 11 月 11 日元宝搜索网页版上线，直接面向普通用户开放。而在微信生态内部，AI 搜索的渗透更早：读公众号长文时 @元宝就能生成结构化摘要，刷视频号可以一键唤起 AI 提炼核心信息，负一屏的 AI 搜索入口也在持续迭代，承接主动查询需求。 这些碎片化调用每天数以亿计，自然嵌入内容消费的全流程，多数用户甚至不会意识到，自己触发的是一套完整的搜索引擎能力。 这有点让人想起十年前的移",
-    "url": "http://www.geekpark.net/news/374702",
-    "published": "Mon, 30 Nov 2026 22:14:42 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-09"
-  },
-  {
     "source": "爱范儿",
     "title": "安卓秒变Steam掌机！教你把PC游戏放进口袋",
     "summary": "最近，开源项目 DroidDeck 在 GitHub 上火了。它基于 Valve 的兼容层，让安卓手机和平板在本地直接运行 Steam 游戏。我们用 iQOO Neo12 和 iQOO Pad Pro 8.8\"，试了试 PC 游戏，在安卓设备上，到底体验如何。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -391,60 +391,100 @@
   },
   {
     "source": "TechCrunch",
-    "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
-    "summary": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
-    "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
-    "published": "Wed, 09 Dec 2026 10:00:00 +0000",
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+    "published": "Wed, 09 Dec 2026 22:26:39 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-09"
   },
   {
     "source": "TechCrunch",
-    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-    "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-    "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-    "published": "Tue, 08 Dec 2026 22:54:27 +0000",
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "published": "Wed, 09 Dec 2026 22:19:32 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-09"
   },
   {
     "source": "TechCrunch",
-    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-    "published": "Tue, 08 Dec 2026 18:00:00 +0000",
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+    "published": "Wed, 09 Dec 2026 21:17:22 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-09"
   },
   {
     "source": "TechCrunch",
-    "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
-    "summary": "The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.",
-    "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
-    "published": "Tue, 08 Dec 2026 18:00:00 +0000",
+    "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+    "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "published": "Wed, 09 Dec 2026 19:11:23 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-09"
   },
   {
     "source": "TechCrunch",
-    "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-    "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
-    "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
-    "published": "Tue, 08 Dec 2026 16:41:00 +0000",
+    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+    "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+    "published": "Wed, 09 Dec 2026 17:50:19 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-09"
   },
   {
     "source": "TechCrunch",
-    "title": "Nori launches an AI agent to help families manage their everyday lives",
-    "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-    "published": "Tue, 08 Dec 2026 16:00:00 +0000",
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+    "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-09"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+    "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+    "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+    "published": "Wed, 09 Dec 2026 16:44:28 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-09"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+    "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the same idea.",
+    "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+    "published": "Wed, 09 Dec 2026 16:33:45 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-09"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+    "published": "Wed, 09 Dec 2026 15:25:26 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-09"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+    "summary": "Google has launched its own breed of cute little AI helpers.",
+    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "published": "Wed, 09 Dec 2026 14:30:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-09"
@@ -681,23 +721,27 @@
   },
   {
     "source": "The Verge",
-    "title": "Apple’s robot HomeView may launch next year",
-    "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]",
-    "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-    "published": "2026-12-08T16:25:51-05:00",
+    "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
+    "summary": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressively comfortable wireless headset for the price, one that’s compatible with PC, the original Nintendo Switch and […]",
+    "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
+    "published": "2026-12-09T13:31:46-05:00",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-09"
   },
   {
-    "source": "The Verge",
-    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
-    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
-    "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-    "published": "2026-12-08T14:40:46-05:00",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-09"
+    "source": "V2EX",
+    "title": "程序员的丐版家庭网络",
+    "summary": "作为程序员，家里的网络设备不只是为了上网，还要能承担开发、测试、文件存储和服务部署。 所以我没有走「路由器 + NAS + 服务器」这条常规路线，而是尽量把**网络网关**和**家庭服务器**合并到一台 N150 小主机上。 有家人有孩子，投入预算有限，跟大佬们没法比，本来想叫``程序员的家庭网络``，还是叫``程序员的丐版家庭网络``吧。 ## 一、整体架构 目前采用的组网方式： ```text Internet | 光猫（桥接）",
+    "url": "https://www.v2ex.com/t/1263282",
+    "published": 1796784862,
+    "lang": "zh",
+    "type": "community",
+    "fetchedAt": "2026-12-09",
+    "meta": {
+      "replies": 59,
+      "node": "宽带症候群"
+    }
   },
   {
     "source": "GitHub新星",
@@ -709,8 +753,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-09",
     "meta": {
-      "stars": 13107,
-      "forks": 2118,
+      "stars": 14053,
+      "forks": 2241,
       "language": "HLSL",
       "createdDaysAgo": 4
     }
@@ -725,10 +769,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-09",
     "meta": {
-      "stars": 3907,
-      "forks": 411,
+      "stars": 4641,
+      "forks": 451,
       "language": "JavaScript",
       "createdDaysAgo": 3
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "RitOnchain/awesome-claude-trading",
+    "summary": "Curated list of awesome Claude trading resources.",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "published": "2026-12-08T10:52:45Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-09",
+    "meta": {
+      "stars": 3531,
+      "forks": 513,
+      "language": "Python",
+      "createdDaysAgo": 1
     }
   }
 ]

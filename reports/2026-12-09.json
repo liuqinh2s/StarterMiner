@@ -386,8 +386,15 @@
         "fetchedAt": "2026-12-09",
         "website": {
           "website": "https://deepseek.com",
-          "emails": [],
-          "socials": {},
+          "emails": [
+            "service@deepseek.com",
+            "security@deepseek.com"
+          ],
+          "socials": {
+            "twitter": "deepseek_ai",
+            "github": "deepseek-ai",
+            "wechat": "Tooltip"
+          },
           "careerPage": null,
           "jobListings": []
         },
@@ -461,7 +468,7 @@
           "emails": [],
           "socials": {
             "twitter": "tinytechfox",
-            "linkedin": "heisgroot"
+            "linkedin": "damjan-dabo"
           },
           "careerPage": "https://buildhop.io/careers",
           "jobListings": []
