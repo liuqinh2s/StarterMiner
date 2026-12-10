@@ -61,6 +61,16 @@
   },
   {
     "source": "钛媒体",
+    "title": "硅光元年，国产芯片产业链机会来了？",
+    "summary": "国产硅光产业链正走入“繁华与暗礁”并存的突围场。",
+    "url": "https://www.tmtpost.com/8236056.html",
+    "published": "Thu, 10 Dec 2026 19:27:24 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "钛媒体",
     "title": "此刻的超级工业浪潮，散热开始与芯片、HBM平起平坐",
     "summary": "三星砸145亿美金，看谁还说AI基建退潮。",
     "url": "https://www.tmtpost.com/8235706.html",
@@ -85,6 +95,26 @@
     "summary": "容百科技全球最大的钠离子电池正极材料制造基地近日开工。",
     "url": "https://www.tmtpost.com/8235886.html",
     "published": "Thu, 10 Dec 2026 17:11:17 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "极客公园",
+    "title": "字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争",
+    "summary": "作者｜Moonshot 编辑｜郑玄 在通用大模型领域，OpenAI、Anthropic 和 Google（OAG）常被称为全球大模型的「御三家」。 到了 2026 年底，国产视频模型也出现了类似的竞争故事。今年风光了一整年的 Seedance，迎来了两个强劲的挑战者：Sand.ai 的 MAGI-2，以及阿里于 12 月 8 日发布的 HappyWan。 近期，三款模型一度占据 Higgsfield Arena 视频模型盲测榜单的前三席。 12 月 7 日 Higgsfield Arena 的榜单记录｜图片来源：SandBase 国产 AI 视频领域，似乎也有了自己的「御三家」。 三家公司的体量相差很大，字节和阿里都是拥有庞大产业生态的互联网巨头，Sand.ai（三呆科技）则是一家成立不到三年的独立模型公司。 12 月 7 日，Sand.ai 正式开放了 MAGI-2 的国内标准 API 和 Batch API，后者专门面向有大规模视频生产需求的企业，单批最多可以提交 5 万条生成任务。 从技术研发到商业化，AI 视频的生意正在发生变化。 01 视频模型的技术门槛， 越来越高了 过去两",
+    "url": "http://www.geekpark.net/news/375235",
+    "published": "Thu, 10 Dec 2026 21:03:03 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "极客公园",
+    "title": "70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」",
+    "summary": "作者｜Wildcard 编辑｜靖宇 为验证一家刚拿到天价融资的初创公司到底有什么壁垒，我在终端里花五分钱跑了一次接口请求。 输入一长串自然语言，让它去找「独立工程师分析传统关键词搜索，为何对 AI Agent 和 RAG 失效的博客」。1.83 秒后，屏幕跳出 5 条 JSON 格式的结果。 里面没有一条 SEO 营销聚合页 ，直接捞出了 2026 年的几篇 arXiv 最新检索论文，以及独立工程师 Sara Zan 探讨 grep 与向量数据库优劣的技术长文。 提供这个接口的公司叫 Exa。 就在当地时间 12 月 9 日，这家连 C 端网页搜索首页都主动砍掉的 AI 搜索基础设施公司， 宣布完成 5 亿美元 D 轮融资，投后估值直接飙到了 70 亿美元 。 把时间轴拉长一点，更能看出硅谷资本对它的狂热。2024 年 7 月 A 轮融资时，它只拿了 Lightspeed 领投的 1700 万美元；2025 年 9 月 Benchmark 领投 B 轮，估值到 7 亿美元；今年 5 月 a16z 领投 C 轮 2.5 亿美元，估值 22 亿美元。 短短 7 个月估值翻了三倍多，15 个",
+    "url": "http://www.geekpark.net/news/375233",
+    "published": "Thu, 10 Dec 2026 20:18:31 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-10"
@@ -350,26 +380,6 @@
     "fetchedAt": "2026-12-10"
   },
   {
-    "source": "极客公园",
-    "title": "机器人开始求签了，年轻人还想让它干点什么？",
-    "summary": "具身智能正在从「少数人的玩具」，走向大众应用。 作者｜Li Yuan 编辑｜郑玄 神明会眷顾机械臂吗？ 在自变量「具亮计划·全球具身智能黑客松」深圳场，我们遇到了想试一试的两位年轻人。 他们的队名叫「一掷得胜」，带来的项目是「赛博求签与掷圣杯」：把潮汕民俗里的「掷杯」搬上桌面，让机械臂掷下一对月牙形的杯筊。一阴一阳，就算得到神明应允。 两人还准备了签筒，想把求签的流程也交给机器人。人用手晃一晃的事情，到了机械臂这里，却得琢磨怎样保持倾角、控制频率，让一根签慢慢滑出来。古老仪式里的每一个小动作，都成了新的技术挑战。 类似的脑洞，在现场还有不少。机械臂拿起扫把和簸箕，开始清扫桌面；面对一件衣服，要试试从短袖换成长袖，还能不能叠好。有人甚至搬来了锅和漏勺，挑战煮饺子——下锅之后，还得想办法把饺子捞进碗里。 这些任务，选手要在 48 小时内完成开发。而这次比赛有一个不同寻常的要求： 不能针对任务重新采集数据、训练或微调模型，这些任务的难度也远超现场采数能够完成的动作。大家得凭模型已有的能力，让机器人直接迎接新活儿。 绝大多数选手选择了行业最新的技术范式：上层 Agent 拆解任务、规划动作，下",
-    "url": "http://www.geekpark.net/news/374784",
-    "published": "Wed, 02 Dec 2026 12:16:32 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-10"
-  },
-  {
-    "source": "极客公园",
-    "title": "英伟达 SpaceX 联手开发太空计算平台；B 站推出 AI 开源先锋计划，亿级流量扶持；「股神」巴菲特去世｜极客早知道",
-    "summary": "英伟达联手 SpaceX 开发太空计算平台，计划 2027 年发射 英伟达宣布与 SpaceX 达成合作，双方将基于 Vera Rubin NVL72 系统开发名为 Kyber Galaxy 的太空计算基础设施，计划于 2027 年通过 SpaceX 火箭发射，为航天产业构建新一代轨道计算平台。 Kyber Galaxy 搭载英伟达 Rubin GPU 和 36 颗 Vera CPU，通过 NVLink 技术互联，组成统一的加速计算系统。 搭载该系统的轨道数据中心将集成至 SpaceX 卫星，部署于近地轨道，完全依靠太阳能供电。为适应太空环境，该系统采用紧凑型无缆线设计，具备抗辐射及单粒子翻转恢复能力，并使用低放气材料。（来源：IT 之家） 亚马逊发布开放权重模型 Ergo 及新一代 AI 芯片 亚马逊在年度云计算大会上发布开放权重 AI 模型 Ergo，同时推出专为 AI 推理任务设计的新型芯片 Trainium3SR，进一步强化其在企业级 AI 基础设施市场的布局。 Ergo 主要面向智能体编程及专业办公场景，运行于亚马逊自研 Trainium3 处理器，每秒可生成超过 400 个",
-    "url": "http://www.geekpark.net/news/374758",
-    "published": "Wed, 02 Dec 2026 08:26:51 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-10"
-  },
-  {
     "source": "爱范儿",
     "title": "早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾",
     "summary": "· 苹果 App Store 等五项服务崩了，现已全部恢复 · 中国科大「词元计划」用量突破 10 万亿，师生每天可领 1 亿 Token · 华为否认余承东不再负责 AI 大模型业务传闻 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -390,111 +400,71 @@
     "fetchedAt": "2026-12-10"
   },
   {
-    "source": "爱范儿",
-    "title": "早报｜特斯拉与SpaceX终止合并谈判/卢伟冰：手机还会继续涨价/高德为iPhone Duo推出分屏导航",
-    "summary": "· 蓝色起源首轮外部融资超 100 亿美元，亚马逊、英伟达和 OpenAI 参投 · 特斯拉上海超级工厂第 500 万辆整车下线 · 乘联分会负责人：建议设 C7 驾照，给低速代步车用户多一种选择 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "url": "https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign",
-    "published": "Tue, 08 Dec 2026 00:17:44 +0000",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-10"
-  },
-  {
     "source": "TechCrunch",
-    "title": "Former product chief at X launches trust infrastructure startup called Foil",
-    "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-    "published": "Wed, 09 Dec 2026 22:26:39 +0000",
+    "title": "It shouldn’t be this easy to launch an online smear campaign",
+    "summary": "The weird beef between Bitcoiners and CloudFlare on X has had some real world consequences. It really should not be so easy to fabricate a panic like this.",
+    "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+    "published": "Thu, 10 Dec 2026 23:08:36 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-10"
   },
   {
     "source": "TechCrunch",
-    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-    "published": "Wed, 09 Dec 2026 22:19:32 +0000",
+    "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+    "summary": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+    "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+    "published": "Thu, 10 Dec 2026 22:26:15 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-10"
   },
   {
     "source": "TechCrunch",
-    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-    "published": "Wed, 09 Dec 2026 21:17:22 +0000",
+    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+    "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+    "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+    "published": "Thu, 10 Dec 2026 21:09:57 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-10"
   },
   {
     "source": "TechCrunch",
-    "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-    "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-    "published": "Wed, 09 Dec 2026 19:11:23 +0000",
+    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+    "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "published": "Thu, 10 Dec 2026 15:20:13 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-10"
   },
   {
     "source": "TechCrunch",
-    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-    "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "published": "Wed, 09 Dec 2026 17:50:19 +0000",
+    "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+    "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+    "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+    "published": "Thu, 10 Dec 2026 14:00:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-10"
   },
   {
     "source": "TechCrunch",
-    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-    "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-    "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "published": "Thu, 10 Dec 2026 13:00:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-10"
   },
   {
     "source": "TechCrunch",
-    "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-    "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
-    "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-    "published": "Wed, 09 Dec 2026 16:44:28 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-10"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-    "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the same idea.",
-    "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-    "published": "Wed, 09 Dec 2026 16:33:45 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-10"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-    "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-    "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-    "published": "Wed, 09 Dec 2026 15:25:26 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-10"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-    "summary": "Google has launched its own breed of cute little AI helpers.",
-    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-    "published": "Wed, 09 Dec 2026 14:30:00 +0000",
+    "title": "Uber launches EV charging features to get more drivers to go electric",
+    "summary": "The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.",
+    "url": "https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric/",
+    "published": "Thu, 10 Dec 2026 13:00:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-10"
@@ -721,20 +691,230 @@
   },
   {
     "source": "The Verge",
-    "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-    "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvidia isn't saying what took so long to get Reflex […]",
-    "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-    "published": "2026-12-10T05:00:00-05:00",
+    "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+    "published": "2026-12-10T16:59:56-05:00",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-10"
   },
   {
     "source": "The Verge",
-    "title": "House House confirms it pulled Untitled Goose Game from Xbox",
-    "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's connections with Israel and the Israeli military, and House House this year […]",
-    "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
-    "published": "2026-12-09T19:45:02-05:00",
+    "title": "The FCC has failed to whack DJI’s latest mole",
+    "summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn't just clone […]",
+    "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
+    "published": "2026-12-10T15:00:01-05:00",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "The Verge",
+    "title": "Google’s new Gemini transcription models are built right into the app",
+    "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "published": "2026-12-10T14:29:32-05:00",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "SpaceX ships Super Heavy booster to Florida ahead of first Starship launch from",
+    "summary": "Article URL: https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos Comments URL: https://news.ycombinator.com/item?id=50843950 Points: 1 # Comments: 0",
+    "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos",
+    "published": "Thu, 10 Dec 2026 20:30:20 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+    "summary": "Article URL: https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/ Comments URL: https://news.ycombinator.com/item?id=50843127 Points: 3 # Comments: 0",
+    "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+    "published": "Thu, 10 Dec 2026 19:37:50 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Why This Startup Is Connecting Bluetooth to Space [video]",
+    "summary": "Article URL: https://www.youtube.com/watch?v=O2NZbIlHUB4 Comments URL: https://news.ycombinator.com/item?id=50842752 Points: 3 # Comments: 0",
+    "url": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
+    "published": "Thu, 10 Dec 2026 19:14:40 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: FundedThisWeek – Daily SEC Form D startup raises, fund noise stripped",
+    "summary": "Article URL: https://fundedthisweek.com/ Comments URL: https://news.ycombinator.com/item?id=50842202 Points: 1 # Comments: 0",
+    "url": "https://fundedthisweek.com/",
+    "published": "Thu, 10 Dec 2026 18:39:21 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Deleting 85% of My AI Pipeline Two Weeks After Launch",
+    "summary": "Article URL: https://drawsolve.com/blog/deleting-my-ai-pipeline Comments URL: https://news.ycombinator.com/item?id=50841636 Points: 3 # Comments: 1",
+    "url": "https://drawsolve.com/blog/deleting-my-ai-pipeline",
+    "published": "Thu, 10 Dec 2026 18:01:58 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Free pre-launch checker and cover resizer for HTML5 / browser games",
+    "summary": "Article URL: https://foundplay.io/tools/launch-check Comments URL: https://news.ycombinator.com/item?id=50841089 Points: 1 # Comments: 0",
+    "url": "https://foundplay.io/tools/launch-check",
+    "published": "Thu, 10 Dec 2026 17:22:05 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "I'm funding my open source CMS with $300K",
+    "summary": "Article URL: https://hatamoto.dev/post/funding-hatamoto-300k-no-vc Comments URL: https://news.ycombinator.com/item?id=50835828 Points: 35 # Comments: 55",
+    "url": "https://hatamoto.dev/post/funding-hatamoto-300k-no-vc",
+    "published": "Thu, 10 Dec 2026 09:45:07 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+    "summary": "Article URL: https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/ Comments URL: https://news.ycombinator.com/item?id=50835485 Points: 5 # Comments: 0",
+    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "published": "Thu, 10 Dec 2026 08:55:44 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Black Forest Labs Acquires Swiss Robotics Startup Mimic",
+    "summary": "Article URL: https://www.startup.eu/blog/post/black-forest-labs-acquires-mimic Comments URL: https://news.ycombinator.com/item?id=50835289 Points: 1 # Comments: 0",
+    "url": "https://www.startup.eu/blog/post/black-forest-labs-acquires-mimic",
+    "published": "Thu, 10 Dec 2026 08:31:05 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Nscale funding squeeze halts work on giant US data center",
+    "summary": "Article URL: https://finance.yahoo.com/technology/ai/articles/nscale-funding-squeeze-halts-giant-040414614.html Comments URL: https://news.ycombinator.com/item?id=50834862 Points: 4 # Comments: 0",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nscale-funding-squeeze-halts-giant-040414614.html",
+    "published": "Thu, 10 Dec 2026 07:35:20 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Neuralink Receives FDA Approval to Launch First Brain Implant Study",
+    "summary": "Article URL: https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/ Comments URL: https://news.ycombinator.com/item?id=50833292 Points: 25 # Comments: 4",
+    "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
+    "published": "Thu, 10 Dec 2026 03:56:34 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "AMD Acquires Robotics Simulation Startup Robotec.ai to Expand Physical AI Stack",
+    "summary": "Article URL: https://techstrong.ai/ai-at-the-edge/robotics/amd-acquires-robotics-simulation-startup-robotec-ai-to-expand-physical-ai-stack/ Comments URL: https://news.ycombinator.com/item?id=50833230 Points: 2 # Comments: 0",
+    "url": "https://techstrong.ai/ai-at-the-edge/robotics/amd-acquires-robotics-simulation-startup-robotec-ai-to-expand-physical-ai-stack/",
+    "published": "Thu, 10 Dec 2026 03:45:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Senate stumbles on funding proposal, as shutdown looms",
+    "summary": "Article URL: https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html Comments URL: https://news.ycombinator.com/item?id=50831432 Points: 3 # Comments: 0",
+    "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+    "published": "Thu, 10 Dec 2026 00:20:42 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "FramePico2 Expansion Card is on Crowd Supply for pre-launch",
+    "summary": "Article URL: https://www.crowdsupply.com/riscfruit-laboratory/framepico2-expansion-card Comments URL: https://news.ycombinator.com/item?id=50830562 Points: 1 # Comments: 1",
+    "url": "https://www.crowdsupply.com/riscfruit-laboratory/framepico2-expansion-card",
+    "published": "Wed, 09 Dec 2026 23:09:12 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Rejected by Amazon, Google, Microsoft. Started my own startup, it failed",
+    "summary": "Need some serious advice. Comments URL: https://news.ycombinator.com/item?id=50830199 Points: 5 # Comments: 7",
+    "url": "https://news.ycombinator.com/item?id=50830199",
+    "published": "Wed, 09 Dec 2026 22:42:28 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Claude and I pushed Valibot's design further on size, startup, memory, and speed",
+    "summary": "Article URL: https://www.fuz.dev/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema Comments URL: https://news.ycombinator.com/item?id=50827604 Points: 1 # Comments: 1",
+    "url": "https://www.fuz.dev/blog/2-claude-and-i-pushed-valibots-design-further-on-size-startup-memory-and-speed-with-fuz-schema",
+    "published": "Wed, 09 Dec 2026 19:35:51 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "'Don't scroll, swipe ' says startup harnessing social-style content delivery",
+    "summary": "Article URL: https://pressgazette.co.uk/publishers/dont-scroll-swipe-tech-start-up-social-media-content-delivery-publishers/ Comments URL: https://news.ycombinator.com/item?id=50825701 Points: 2 # Comments: 0",
+    "url": "https://pressgazette.co.uk/publishers/dont-scroll-swipe-tech-start-up-social-media-content-delivery-publishers/",
+    "published": "Wed, 09 Dec 2026 17:35:04 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+    "summary": "Article URL: https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/ Comments URL: https://news.ycombinator.com/item?id=50823359 Points: 1 # Comments: 0",
+    "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+    "published": "Wed, 09 Dec 2026 14:58:52 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Fusion Startup Realta Clears a Key Heat Threshold on the Road to a Power Plant",
+    "summary": "Article URL: https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/ Comments URL: https://news.ycombinator.com/item?id=50820652 Points: 1 # Comments: 0",
+    "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+    "published": "Wed, 09 Dec 2026 10:00:19 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Venture News – HN for funding rounds",
+    "summary": "Website: https://venturenews.fyi Public anonymised analytics: https://venturenews.fyi/analytics Code: https://github.com/espressoplease/venture-news Underlying site is a fork of sharc: https://github.com/shawwn/sharc Comments URL: https://news.ycombinator.com/item?id=50819711 Points: 2 # Comments: 0",
+    "url": "https://venturenews.fyi/?=hnshow",
+    "published": "Wed, 09 Dec 2026 07:41:11 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-10"
@@ -742,15 +922,15 @@
   {
     "source": "GitHub新星",
     "title": "larpcity/larp",
-    "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "summary": "Mirror (read-only). LarpCity development moved to https://git.larpcity.xyz/larpcity/larp",
     "url": "https://github.com/larpcity/larp",
     "published": "2026-12-05T11:09:19Z",
     "lang": "en",
     "type": "signal",
     "fetchedAt": "2026-12-10",
     "meta": {
-      "stars": 15019,
-      "forks": 2402,
+      "stars": 15579,
+      "forks": 2483,
       "language": "HLSL",
       "createdDaysAgo": 5
     }
@@ -765,26 +945,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-10",
     "meta": {
-      "stars": 5531,
-      "forks": 507,
+      "stars": 5768,
+      "forks": 531,
       "language": "JavaScript",
       "createdDaysAgo": 4
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "RitOnchain/awesome-claude-trading",
-    "summary": "Curated list of awesome Claude trading resources.",
-    "url": "https://github.com/RitOnchain/awesome-claude-trading",
-    "published": "2026-12-08T10:52:45Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-10",
-    "meta": {
-      "stars": 4069,
-      "forks": 595,
-      "language": "Python",
-      "createdDaysAgo": 2
     }
   },
   {
@@ -797,10 +961,42 @@
     "type": "signal",
     "fetchedAt": "2026-12-10",
     "meta": {
-      "stars": 3307,
-      "forks": 454,
+      "stars": 4725,
+      "forks": 573,
       "language": "C++",
-      "createdDaysAgo": 0
+      "createdDaysAgo": 1
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "RitOnchain/awesome-claude-trading",
+    "summary": "Curated list of awesome Claude trading resources.",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "published": "2026-12-08T10:52:45Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-10",
+    "meta": {
+      "stars": 4187,
+      "forks": 623,
+      "language": "Python",
+      "createdDaysAgo": 2
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "51bodila/quant-trading-math",
+    "summary": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "url": "https://github.com/51bodila/quant-trading-math",
+    "published": "2026-12-09T22:03:13Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-10",
+    "meta": {
+      "stars": 3018,
+      "forks": 690,
+      "language": "Python",
+      "createdDaysAgo": 1
     }
   }
 ]
