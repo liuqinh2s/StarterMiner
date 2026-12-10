@@ -1,6 +1,16 @@
 [
   {
     "source": "创业邦",
+    "title": "创始人退出野人先生前身关联公司",
+    "summary": "天眼查App显示，近日，野人先生前身野人牧坊关联公司北京野人牧坊餐饮管理有限责任公司发生工商变更，原股东朱雪屏、野人先生创始人崔建维退出，新增赵英昌为全资股东。值得一提的是，此前，崔建维还卸任了野人先生另一家关联公司爱尚鲜果（北京）商业连锁有限公司的职务，并退出该公司股东行列。 北京野人牧坊餐饮管理有限责任公司成立于2016年6月，法定代表人为赵英昌，注册资本10万人民币，经营范围含餐饮管理、新鲜水果零售、外卖递送服务等。",
+    "url": "https://www.cyzone.cn/article/856840.html",
+    "published": "Thu, 10 Dec 2026 03:31:28 GMT",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "创业邦",
     "title": "贾玲为大碗娱乐唯一股东",
     "summary": "近日，网传贾玲久未露面的原因是主动淡出台前专注导演创作，她正全力打磨自导自演的第三部电影《转念花开》。相关话题#贾玲消失了这么久原来是在憋大招#引发网友热议。 天眼查显示，贾玲（贾俞玲）名下关联5家企业，仅1家处于存续状态。北京大碗娱乐文化传媒有限公司2016年7月成立，贾玲为创始人。成立初期贾玲持股35%，孙集斌25%，北京文化与张广辉各20%。2021年北京文化将20%股权转让给三亚市文艺小红文化传媒有限公司，此后贾玲持股65%、孙集斌逐步退出。2025年5月25日，三亚小红文化退出，贾玲（本名贾俞玲）持股增至100%，成为唯一股东。旗下原签约艺人包括张小斐、许君聪、卜钰、何欢等。",
     "url": "https://www.cyzone.cn/article/856448.html",
@@ -50,31 +60,61 @@
     "fetchedAt": "2026-12-10"
   },
   {
-    "source": "创业邦",
-    "title": "腾讯等入股速芯微电子",
-    "summary": "天眼查App显示，近日，合肥市速芯微电子科技有限公司发生工商变更，新增广西腾讯创业投资有限公司、深圳君联君智创业投资基金合伙企业（有限合伙）等为股东，同时，注册资本由100万元人民币增至约215万元人民币。 该公司成立于2025年8月，法定代表人为余玉揆，经营范围包括集成电路设计、集成电路芯片及产品销售、集成电路销售等，现由深圳市速芯微领航企业管理合伙企业（有限合伙）、深圳市速芯微同创企业管理合伙企业（有限合伙）及上述新增股东等共同持股。",
-    "url": "https://www.cyzone.cn/article/854456.html",
-    "published": "Thu, 19 Nov 2026 08:30:19 GMT",
+    "source": "钛媒体",
+    "title": "此刻的超级工业浪潮，散热开始与芯片、HBM平起平坐",
+    "summary": "三星砸145亿美金，看谁还说AI基建退潮。",
+    "url": "https://www.tmtpost.com/8235706.html",
+    "published": "Thu, 10 Dec 2026 19:16:00 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-10"
   },
   {
     "source": "钛媒体",
-    "title": "地平线世界模型负责人尹炜创业，投身具身智能获得禾赛、余凯投资",
-    "summary": "地平线 “创业黄埔” 再出案例：世界模型负责人尹炜创业投身具身智能赛道。",
-    "url": "https://www.tmtpost.com/8235286.html",
-    "published": "Thu, 10 Dec 2026 12:16:43 +0800",
+    "title": "钛媒体「最佳具身智能企业」揭榜 | 2026 EDGE AWARDS",
+    "summary": "评选聚焦人形机器人、具身大模型与灵巧操作等最受关注的方向。",
+    "url": "https://www.tmtpost.com/8235984.html",
+    "published": "Thu, 10 Dec 2026 17:35:02 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-10"
   },
   {
     "source": "钛媒体",
-    "title": "连投3家机器人公司，梁文峰调整私募版图",
-    "summary": "梁文锋盯上具身智能。",
-    "url": "https://www.tmtpost.com/8234988.html",
-    "published": "Thu, 10 Dec 2026 10:52:00 +0800",
+    "title": "提前为出海铺路，全球最大钠电正极基地开工，容百把50万吨产能押在需求爆发的前夜",
+    "summary": "容百科技全球最大的钠离子电池正极材料制造基地近日开工。",
+    "url": "https://www.tmtpost.com/8235886.html",
+    "published": "Thu, 10 Dec 2026 17:11:17 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "极客公园",
+    "title": "当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」",
+    "summary": "今年的 AWS re:Invent 上，风头最盛的明星之一，是一只「鸭子」——开源数据库 DuckDB。 在数据分析师和开发者圈子里，它早就小有名气，但这一次待遇明显不一样了：DuckLAB 联合创始人 Hannes Mühleisen 连续两天登上大会主舞台。AWS CEO Matt Garman 一再强调 DuckDB 的重要性：「未来，AWS 希望开发者和 AI Agent 用同一套 DuckDB 查询语言，就能把亚马逊旗下各种数据分析服务都调动起来。」 「为 Agent 重构云基础设施」，是贯穿今年大会的主线。芯片决定了大模型跑得多快，但一个 Agent 能不能真替人干活，还得看它能不能从企业自己的数据库里找到答案。老板随口问一句「上个月收入怎么少了」，大模型张口就能编出十种听起来头头是道的猜测；可要想找到真正的原因，还得老老实实去查订单、退款和回款记录。 数据库，就这么成了 Agent 基础设施里绕不开的一环。 三个月前，亚马逊收购了 DuckDB 背后的阿姆斯特丹公司 DuckLabs，同时承诺 DuckDB 继续开源。据 AWS 披露，到今年 12 月初，它的月下载量已经",
+    "url": "http://www.geekpark.net/news/375231",
+    "published": "Thu, 10 Dec 2026 19:24:24 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "极客公园",
+    "title": "一只售价 1100 元的蝴蝶，让我们重新看了看硬件行业",
+    "summary": "硬件越来越像机器人，做它的人却不像工程师了。 作者｜Li Yuan 编辑｜郑玄 没有螺旋桨的嗡鸣，也没有任何绳索牵引，一只扑翼仿生蝴蝶就这样扇着轻薄的翅膀，晃晃悠悠飞进了会场半空。 这是地瓜机器人 DDC 2026 首届黑客松的决赛现场——近 3000 人报名，筛出 124 位选手在会场里限时 48 小时把想法落到硬件真机上，最终只有 10 组能站上这个舞台。 就在蝴蝶腾空的那一刻，全场几乎所有人的视线都被钉在了半空里。平时看惯了硬核项目的评委席全员爆灯：科沃斯 CEO 钱程直言，自己平时不太认可机器人玩具，但这一只很想买给女儿；线性资本创始合伙人王淮干脆直接摸出手机，给台上选手发私信催着下单。 更有趣的反差在台上——这只蝴蝶的研发主创，是一位来自山东小县城的初一女孩。她此前花了一年多自己打磨出这只定价 1100 元的仿生蝴蝶，这次带着它来黑客松，又在 48 小时里和搭档一起跑通了多机集群控制算法。 今年是我连续第三年来逛地瓜的活动，但像今年这样站在场边看得移不开眼、打心底觉得有意思，还是头一回。 脱胎于地平线的地瓜机器人，做的是机器人智能计算芯片和开发底座。过去两年来参加它们的开发者",
+    "url": "http://www.geekpark.net/news/375230",
+    "published": "Thu, 10 Dec 2026 19:07:24 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "极客公园",
+    "title": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」",
+    "summary": "作者｜Moonshot 编辑｜郑玄 现在，生成一段 15 秒的 AI 视频，最低只要 1 元多。 12 月 8 日，TapNow 全网同步首发上线了新一代国产视频模型 HappyWan Prime。按照 TapNow 此次推出的限时优惠，每秒视频生成仅需消耗 5 Tapies，叠加年包折扣后，生成一段 15 秒的 480P 视频，成本约为 1.96 元。目前开通 TapNow 会员，还能享受最高 7 天的 0 积分无限畅用权益。 作为新一代旗舰视频模型，HappyWan 将单次原生视频生成的时长拉到了 45 秒，支持最高 1080P 的画面输出，以及多达 70 个多模态参考素材。Prime 版本则在此基础上进一步提升了生成速度。 而赶在新一代视频模型上线的节点，TapNow 也推出了 CreativeOS 2.0，升级了 Agent 创作画布，并带来了 Cinemap 世界引擎和 Monta 后期引擎，覆盖从前期筹备、搭景、拍摄，到剪辑、视觉包装和调色的影视制作流程。 这次体验，我在 TapNow 里手搓了一个自己的「西部世界」。我可以在这个世界里搭建建筑、创造人物，给每个人编写人生故",
+    "url": "http://www.geekpark.net/news/375204",
+    "published": "Thu, 10 Dec 2026 15:23:19 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-10"
@@ -330,26 +370,6 @@
     "fetchedAt": "2026-12-10"
   },
   {
-    "source": "极客公园",
-    "title": "1 颗镜头+ 1 个配件，影石用两年时间，找到运动相机的新增长曲线",
-    "summary": "一个月前，我首次见到影石新一代运动相机 Ace Pro 3 时，产品经理的第一个演示动作，就让我吃了一惊： 他拿起相机，按住镜头外圈一转，直接把机身那块凸出的超广角镜头拧了下来。 要知道，从 GoPro 把相机绑上冲浪板那天起，超广角就一直长在运动相机的脸上。改变镜头形态，几乎可以算得上是「打破祖宗家法」的行为。 但运动相机正在变得越来越「不运动」。除了冲浪、跳伞、滑雪等运动场景，更多用户开始用它拍摄 vlog、记录旅行和生活。在影石的用户调研中， 用运动相机拍摄运动和生活场景的比例 ， 几乎已经达到了 50:50 。 如果再装上「街拍手柄」这个近最两年越来越火的配件，运动相机的外形越来越接近一台小型微单。 有两个很有意思的细节。当我把测试样机第一次带回编辑时，大部分同事拿起产品的第一直觉，是单手抬起用它拍了张照片；关心这个手柄配件价格的同事，甚至比关心相机本身价格的比例还高。 拧下一片镜头，看起来简单，背后却牵出一串工程难题：镜头能拆，但装回去还必须同样做到20米防水；焦段变长，防抖就更难了；为了对焦，还要第一次在运动相机里装进推动镜片的马达…… 这些事没有现成的先例照搬，为此产品研",
-    "url": "http://www.geekpark.net/news/374753",
-    "published": "Tue, 01 Dec 2026 22:31:48 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-10"
-  },
-  {
-    "source": "极客公园",
-    "title": "互相猜忌的硅谷，又一起给 AI「自进化」喊刹车",
-    "summary": "在沉寂了一段时间后，关于是否要给 AI 模型发展减速这件事的讨论，又被 Anthropic 和 OpenAI 两家点着了。 11 月 30 日，Anthropic CEO Dario Amodei 发表长文，说公司先给自己定下试验性的规矩，能力明显更强的新模型训练完后，头 14 天不拿去研究怎么提升下一代模型。他还说，公司把下一代模型的训练从 11 月推到了明年 1 月。 同一天，OpenAI CEO Sam Altman 等人也联名发文，主张超级智能比人聪明多少应该有上限。 Anthropic 点名要限的这种自进化，另一个名字叫递归自我改进，缩写是 RSI，就是让 AI 帮着造下一代 AI。而两家共同的对手谷歌，这个秋天刚靠它回到第一。 11 月早些时候，旧金山的一场开发者大会上，谷歌负责 Gemini 出厂调教的副总裁 Melvin Johnson 上台，头一件事是把外界骂谷歌的话念了一遍。8 月初一篇文章的标题是「Gemini 完了」，文中还说做 Gemini 的 DeepMind「已经算不上前沿实验室」。 上台先念差评｜图片来源：AI Engineer 念完他还来了一句： 「我",
-    "url": "http://www.geekpark.net/news/374752",
-    "published": "Tue, 01 Dec 2026 21:28:22 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-10"
-  },
-  {
     "source": "爱范儿",
     "title": "早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾",
     "summary": "· 苹果 App Store 等五项服务崩了，现已全部恢复 · 中国科大「词元计划」用量突破 10 万亿，师生每天可领 1 亿 Token · 华为否认余承东不再负责 AI 大模型业务传闻 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -375,16 +395,6 @@
     "summary": "· 蓝色起源首轮外部融资超 100 亿美元，亚马逊、英伟达和 OpenAI 参投 · 特斯拉上海超级工厂第 500 万辆整车下线 · 乘联分会负责人：建议设 C7 驾照，给低速代步车用户多一种选择 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
     "url": "https://www.ifanr.com/1699340?utm_source=rss&utm_medium=rss&utm_campaign",
     "published": "Tue, 08 Dec 2026 00:17:44 +0000",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-10"
-  },
-  {
-    "source": "爱范儿",
-    "title": "国产大模型的天花板，不该由英伟达决定",
-    "summary": "国产大模型的上限，不该由英伟达决定 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "url": "https://www.ifanr.com/1699315?utm_source=rss&utm_medium=rss&utm_campaign",
-    "published": "Mon, 07 Dec 2026 10:47:24 +0000",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-10"
@@ -485,6 +495,36 @@
     "summary": "Google has launched its own breed of cute little AI helpers.",
     "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
     "published": "Wed, 09 Dec 2026 14:30:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "TechNode",
+    "title": "RayNeo raises Series C funding with eyewear group De Rigo joining",
+    "summary": "Smart-glasses maker RayNeo has completed a Series C round worth several hundred million yuan, with investors including Italian eyewear group De Rigo, GF Xinde Investment and VisionHarbor Capital. The company said the financing gives it unicorn status, although it did not disclose an exact valuation. De Rigo owns the Police brand and holds eyewear licenses […]",
+    "url": "https://technode.com/2026/12/10/rayneo-raises-series-c-funding-with-eyewear-group-de-rigo-joining/",
+    "published": "Thu, 10 Dec 2026 07:12:35 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "TechNode",
+    "title": "WeRide launches GENESIS 2.0 to train autonomous vehicles in controllable parallel worlds",
+    "summary": "WeRide has introduced GENESIS 2.0, a world model that generates driving scenarios and simulates different outcomes from the same starting conditions. The system supports both robotaxi development and advanced driver-assistance testing, allowing engineers to vary road layouts, weather, traffic behavior and the vehicle’s driving strategy. In its release announcement, WeRide describes generating scenarios from text […]",
+    "url": "https://technode.com/2026/12/10/weride-launches-genesis-2-0-to-train-autonomous-vehicles-in-controllable-parallel-worlds/",
+    "published": "Thu, 10 Dec 2026 07:11:43 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-10"
+  },
+  {
+    "source": "TechNode",
+    "title": "Tencent launches PolyGen 3.0 to turn images and detailed models into game assets",
+    "summary": "Tencent has released Hy3D PolyGen 3.0, an AI model that creates low-polygon 3D assets from images or reorganizes the mesh of an existing high-resolution model. A flagship version and a faster Flash version launched together, with the latter generating results in as little as 15 seconds. The model targets retopology, the process of arranging a […]",
+    "url": "https://technode.com/2026/12/10/tencent-launches-polygen-3-0-to-turn-images-and-detailed-models-into-game-assets/",
+    "published": "Thu, 10 Dec 2026 07:09:28 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-10"
@@ -680,41 +720,11 @@
     "fetchedAt": "2026-12-10"
   },
   {
-    "source": "TechNode",
-    "title": "Huawei to unveil Pura X Max foldable globally on December 10",
-    "summary": "Huawei will introduce the Pura X Max to international audiences at a December 10 launch event in Istanbul, bringing its wide-screen foldable phone beyond China. The device will headline an event featuring eight products across phones, wearables, audio and home networking. The Pura X Max, introduced in China in April, uses a wider format than […]",
-    "url": "https://technode.com/2026/12/02/huawei-to-unveil-pura-x-max-foldable-globally-on-december-10/",
-    "published": "Wed, 02 Dec 2026 05:14:28 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-10"
-  },
-  {
-    "source": "TechNode",
-    "title": "AgiBot reportedly raises billions of yuan at valuation above $9 billion",
-    "summary": "Chinese humanoid robotics company AgiBot has completed a new funding round worth several billion yuan, pushing its valuation above RMB 60 billion, or roughly $9 billion, according to Caijing. The financing follows an October fundraising plan that targeted RMB 1 billion to RMB 1.5 billion at a valuation of around RMB 50 billion. AgiBot had […]",
-    "url": "https://technode.com/2026/12/02/agibot-reportedly-raises-billions-of-yuan-at-valuation-above-9-billion/",
-    "published": "Wed, 02 Dec 2026 05:11:59 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-10"
-  },
-  {
-    "source": "TechNode",
-    "title": "Insta360 launches Ace Pro 3 with autofocus and variable aperture",
-    "summary": "Insta360 has launched the Ace Pro 3, adding autofocus and a variable aperture to its action-camera lineup as it pushes further into street photography and everyday video. China pricing starts at RMB 3,298, or approximately $495. The camera uses a physical focusing mechanism to track subjects including people and pets, while its aperture adjusts between […]",
-    "url": "https://technode.com/2026/12/02/insta360-launches-ace-pro-3-with-autofocus-and-variable-aperture/",
-    "published": "Wed, 02 Dec 2026 05:11:39 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-10"
-  },
-  {
-    "source": "TechNode",
-    "title": "Ant’s OceanBase nears $600 million funding round, set to break China’s database funding record",
-    "summary": "Ant Group’s database company OceanBase is nearing completion of its first funding round, expected to raise more than RMB 4 billion ($600 million) at a post-money valuation exceeding RMB 24 billion. The financing, structured in A1 and A2 stages, is led by Legend Capital, CDH Investments and Shenzhen Capital Group, with more than 20 institutions […]",
-    "url": "https://technode.com/2026/12/02/ants-oceanbase-nears-600-million-funding-round-set-to-break-chinas-database-funding-record/",
-    "published": "Wed, 02 Dec 2026 03:04:35 +0000",
+    "source": "The Verge",
+    "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
+    "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. While more than 200 games already support the original Reflex tech, which reduces latency in multiplayer and single-player games, Reflex 2 is only launching in The Finals today. Nvidia isn't saying what took so long to get Reflex […]",
+    "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+    "published": "2026-12-10T05:00:00-05:00",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-10"
@@ -730,16 +740,6 @@
     "fetchedAt": "2026-12-10"
   },
   {
-    "source": "The Verge",
-    "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
-    "summary": "If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressively comfortable wireless headset for the price, one that’s compatible with PC, the original Nintendo Switch and […]",
-    "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
-    "published": "2026-12-09T13:31:46-05:00",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-10"
-  },
-  {
     "source": "GitHub新星",
     "title": "larpcity/larp",
     "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
@@ -749,10 +749,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-10",
     "meta": {
-      "stars": 14422,
-      "forks": 2314,
+      "stars": 15019,
+      "forks": 2402,
       "language": "HLSL",
-      "createdDaysAgo": 4
+      "createdDaysAgo": 5
     }
   },
   {
@@ -765,10 +765,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-10",
     "meta": {
-      "stars": 5010,
-      "forks": 466,
+      "stars": 5531,
+      "forks": 507,
       "language": "JavaScript",
-      "createdDaysAgo": 3
+      "createdDaysAgo": 4
     }
   },
   {
@@ -781,10 +781,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-10",
     "meta": {
-      "stars": 3849,
-      "forks": 563,
+      "stars": 4069,
+      "forks": 595,
       "language": "Python",
-      "createdDaysAgo": 1
+      "createdDaysAgo": 2
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "tiann/iDroid",
+    "summary": "Open an app. You're in iOS.",
+    "url": "https://github.com/tiann/iDroid",
+    "published": "2026-12-09T12:52:57Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-10",
+    "meta": {
+      "stars": 3307,
+      "forks": 454,
+      "language": "C++",
+      "createdDaysAgo": 0
     }
   }
 ]
