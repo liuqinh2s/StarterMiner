@@ -468,7 +468,7 @@
           "emails": [],
           "socials": {
             "twitter": "tinytechfox",
-            "linkedin": "utkuacikgoz"
+            "linkedin": "thijs-smudde"
           },
           "careerPage": "https://buildhop.io/careers",
           "jobListings": []
@@ -4204,8 +4204,14 @@
         "fetchedAt": "2026-12-11",
         "website": {
           "website": "https://www.latitudemedia.com/news/span-to-launch-mini-ai-data-centers-for-distributed-at-home-compute/",
-          "emails": [],
-          "socials": {},
+          "emails": [
+            "info@latitudemedia.com",
+            "events@latitudemedia.com"
+          ],
+          "socials": {
+            "twitter": "intent",
+            "linkedin": "latitude-media-inc"
+          },
           "careerPage": null,
           "jobListings": []
         },
@@ -6081,7 +6087,7 @@
           "socials": {
             "wechat": "_oauth_enabled"
           },
-          "careerPage": "https://nexus.1982video.cn/careers",
+          "careerPage": "https://nexus.1982video.cn/jobs",
           "jobListings": [
             "nexus(微信号：jjxxcc987) - AI API Gateway"
           ]

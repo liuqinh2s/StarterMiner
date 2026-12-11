@@ -61,20 +61,40 @@
   },
   {
     "source": "钛媒体",
-    "title": "Edge AI Daily 早报（12月11日）",
-    "summary": "英伟达黄仁勋赴国会就AI芯片出口管制与供应链追踪作证，合规从交付前延伸至出货后；谷歌将Gemini 4接入Notebook与第三方智能体，企业控制层竞争升温",
-    "url": "https://www.tmtpost.com/8236601.html",
-    "published": "Fri, 11 Dec 2026 08:24:05 +0800",
+    "title": "2026 EDGE AWARDS年度十大科技人物重磅揭晓",
+    "summary": "EDGE AWARDS年度十大科技人物致敬三类贡献者：把前沿研究推向产业界的科学家，以技术与产品定义新品类的创业者，以及在大型组织中主导技术落地与产业转化的管理者。",
+    "url": "https://www.tmtpost.com/8237518.html",
+    "published": "Fri, 11 Dec 2026 18:21:10 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-11"
   },
   {
     "source": "钛媒体",
-    "title": "【钛晨报】事关增收、消费！中央经济工作会议重磅部署，释放九大信号；DeepSeek计划明年2月初前提交IPO文件；百度宣布上市以来首次现金分红，拟派发约1.5亿美元",
-    "summary": "玛莎拉蒂官宣与尊界合作；芯片元器件迎来新一轮涨价；小米18起售价5499元起；迅策决定启动深交所上市计划；OPPO将推出独立相机；世界黄金协会：2027年金价上行潜力大于下行风险；美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本，商务部回应。",
-    "url": "https://www.tmtpost.com/8236461.html",
-    "published": "Fri, 11 Dec 2026 07:20:00 +0800",
+    "title": "AI陪伴硬件出海：如何跨越“三天新鲜感”？｜ 2026 T-EDGE",
+    "summary": "从弱化语音、强调主动多模态交互的情绪陪伴机器人bibo，到以塔罗、解梦等场景切入的OraOrb，两支团队选择了不同的产品入口，也面临着共同的考验：如何把用户最初的新鲜感，转化为长期的陪伴关系。",
+    "url": "https://www.tmtpost.com/8237373.html",
+    "published": "Fri, 11 Dec 2026 18:17:05 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "source": "钛媒体",
+    "title": "机器人赛道，突然挤满了大模型公司",
+    "summary": "DeepSeek、Kimi、阶跃星辰、MiniMax争相入局。",
+    "url": "https://www.tmtpost.com/8237183.html",
+    "published": "Fri, 11 Dec 2026 18:03:12 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "source": "钛媒体",
+    "title": "钛媒体「AIGC 技术先驱」揭晓｜2026 EDGE AWARDS",
+    "summary": "该奖项表彰在生成式人工智能领域取得关键技术突破、持续拓展技术能力边界的先锋企业。评选重点关注基础模型、多模态生成、推理与智能体等方向的原创创新，以及生成质量、可靠性和计算效率的实质提升。",
+    "url": "https://www.tmtpost.com/8236677.html",
+    "published": "Fri, 11 Dec 2026 17:25:51 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-11"
@@ -401,6 +421,26 @@
   },
   {
     "source": "TechCrunch",
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "published": "Fri, 11 Dec 2026 07:41:20 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+    "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+    "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+    "published": "Fri, 11 Dec 2026 06:13:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "source": "TechCrunch",
     "title": "It shouldn’t be this easy to launch an online smear campaign",
     "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
     "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
@@ -450,11 +490,31 @@
     "fetchedAt": "2026-12-11"
   },
   {
-    "source": "TechCrunch",
-    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-    "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-    "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-    "published": "Thu, 10 Dec 2026 13:00:00 +0000",
+    "source": "TechNode",
+    "title": "DJI expands into smart irrigation alongside new T120 agricultural drone",
+    "summary": "DJI Agriculture launched its T120 agricultural drone, a replenishment station and an SV smart irrigation system on Thursday. The station and irrigation equipment mark two new product categories for the business, extending its lineup beyond drones into ground-based farm operations. The T120 supports spraying, spreading and cargo transport, with an 87kg spraying capacity, a 150-liter […]",
+    "url": "https://technode.com/2026/12/11/dji-expands-into-smart-irrigation-alongside-new-t120-agricultural-drone/",
+    "published": "Fri, 11 Dec 2026 08:02:50 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "source": "TechNode",
+    "title": "Huawei launches Pura X Max overseas, with Singapore sales starting in January",
+    "summary": "Huawei introduced its Pura X Max foldable to international markets at an Istanbul launch event on Thursday. In Singapore, the model with 12GB of RAM and 512GB of storage costs S$2,398, with preorders opening December 24 and retail sales beginning January 9, 2027. First released in China in April, the phone uses a wider design […]",
+    "url": "https://technode.com/2026/12/11/huawei-launches-pura-x-max-overseas-with-singapore-sales-starting-in-january/",
+    "published": "Fri, 11 Dec 2026 08:01:59 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "source": "TechNode",
+    "title": "Xiaomi launches Xiaomi 18 with dual 200MP Leica cameras, starting at RMB 5,499",
+    "summary": "Xiaomi launched its Xiaomi 18 smartphone in China on Thursday, bringing dual 200-megapixel Leica cameras and a 7,250mAh battery to its compact flagship. Sales began the same day, with prices starting at RMB 5,499 for 12GB of RAM and 256GB of storage. The camera system pairs a 200MP main sensor with a 200MP periscope telephoto […]",
+    "url": "https://technode.com/2026/12/11/xiaomi-launches-xiaomi-18-with-dual-200mp-leica-cameras-starting-at-rmb-5499/",
+    "published": "Fri, 11 Dec 2026 08:01:07 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-11"
@@ -650,36 +710,6 @@
     "fetchedAt": "2026-12-11"
   },
   {
-    "source": "TechNode",
-    "title": "Tencent, Alibaba and ByteDance reportedly shift AI chip budgets to domestic suppliers",
-    "summary": "Tencent, Alibaba and ByteDance are redirecting part of their planned 2027 spending on Nvidia chips and computing services toward domestic alternatives following tighter US restrictions, Reuters reported, citing people familiar with the discussions. Tencent is considering shifting as much as half of its Nvidia-related budget to Chinese suppliers. It had originally planned to spend at […]",
-    "url": "https://technode.com/2026/12/03/tencent-alibaba-and-bytedance-reportedly-shift-ai-chip-budgets-to-domestic-suppliers/",
-    "published": "Thu, 03 Dec 2026 07:17:36 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-11"
-  },
-  {
-    "source": "TechNode",
-    "title": "BYD brings Shark pickup to China at about $32,500",
-    "summary": "BYD has launched its Shark plug-in hybrid pickup in China under the Fangchengbao brand, pricing its single configuration at RMB 216,800, or approximately $32,500. The domestic launch follows the pickup’s earlier rollout in overseas markets, including Mexico and Australia. Built on BYD’s DMO platform, the five-seat pickup combines a 1.5-liter turbocharged engine with front and […]",
-    "url": "https://technode.com/2026/12/03/byd-brings-shark-pickup-to-china-at-about-32500/",
-    "published": "Thu, 03 Dec 2026 07:15:11 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-11"
-  },
-  {
-    "source": "TechNode",
-    "title": "Xiaomi 18 to feature dual 200MP Leica cameras and Chinese-made sensor",
-    "summary": "Xiaomi has disclosed a dual-200-megapixel Leica camera system for the standard Xiaomi 18, ahead of the phone’s planned launch this month. The company presented the specifications and handset design at an imaging event on December 3. The camera system includes the Light Hunter 960, which Xiaomi describes as the first Chinese-made 200-megapixel sensor manufactured using […]",
-    "url": "https://technode.com/2026/12/03/xiaomi-18-to-feature-dual-200mp-leica-cameras-and-chinese-made-sensor/",
-    "published": "Thu, 03 Dec 2026 07:14:07 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-11"
-  },
-  {
     "source": "The Verge",
     "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
     "summary": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half a minute to clap and shout, he added a call to action: He asked […]",
@@ -695,6 +725,16 @@
     "summary": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a release window, but the remake is set to launch in early 2028 on […]",
     "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
     "published": "2026-12-10T20:29:29-05:00",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "source": "The Verge",
+    "title": "The Game Awards 2026: All the biggest news and trailers",
+    "summary": "Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one. Big Walk developer House House made headlines not just by winning awards, but by using the opportunity onstage to say “Free Palestine” and call for a boycott of Xbox and Game Pass. […]",
+    "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+    "published": "2026-12-10T19:30:00-05:00",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-11"
@@ -720,27 +760,31 @@
     "fetchedAt": "2026-12-11"
   },
   {
-    "source": "The Verge",
-    "title": "Google’s new Gemini transcription models are built right into the app",
-    "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
-    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-    "published": "2026-12-10T14:29:32-05:00",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-11"
-  },
-  {
     "source": "微博",
-    "title": "#影之刃零创始人回应获奖#",
+    "title": "#英伟达芯片改售为租#",
     "summary": "",
-    "url": "https://s.weibo.com/weibo?q=%23影之刃零创始人回应获奖%23",
+    "url": "https://s.weibo.com/weibo?q=%23英伟达芯片改售为租%23",
     "published": "2026-12-11",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "hotValue": 207165,
-      "rank": 41
+      "hotValue": 472577,
+      "rank": 4
+    }
+  },
+  {
+    "source": "微博",
+    "title": "#谷江山下沉市场口碑#",
+    "summary": "新",
+    "url": "https://s.weibo.com/weibo?q=%23谷江山下沉市场口碑%23",
+    "published": "2026-12-11",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-11",
+    "meta": {
+      "hotValue": 323006,
+      "rank": 9
     }
   },
   {
@@ -753,7 +797,7 @@
     "type": "community",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "replies": 40,
+      "replies": 93,
       "node": "职场话题"
     }
   },
@@ -767,26 +811,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "stars": 15689,
-      "forks": 2502,
+      "stars": 15843,
+      "forks": 2521,
       "language": "HLSL",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "HKUDS/Game-Anything",
-    "summary": "Game-Anything: Play Games. Learn Anything",
-    "url": "https://github.com/HKUDS/Game-Anything",
-    "published": "2026-12-06T05:12:35Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-11",
-    "meta": {
-      "stars": 5898,
-      "forks": 546,
-      "language": "JavaScript",
-      "createdDaysAgo": 4
+      "createdDaysAgo": 6
     }
   },
   {
@@ -799,10 +827,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "stars": 5363,
-      "forks": 637,
+      "stars": 6536,
+      "forks": 730,
       "language": "C++",
       "createdDaysAgo": 1
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "HKUDS/Game-Anything",
+    "summary": "Game-Anything: Play Games. Learn Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "published": "2026-12-06T05:12:35Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-11",
+    "meta": {
+      "stars": 6047,
+      "forks": 563,
+      "language": "JavaScript",
+      "createdDaysAgo": 5
     }
   },
   {
@@ -815,10 +859,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "stars": 4231,
-      "forks": 630,
+      "stars": 4283,
+      "forks": 636,
       "language": "Python",
-      "createdDaysAgo": 2
+      "createdDaysAgo": 3
     }
   },
   {
@@ -831,8 +875,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "stars": 3062,
-      "forks": 703,
+      "stars": 3126,
+      "forks": 713,
       "language": "Python",
       "createdDaysAgo": 1
     }
@@ -847,10 +891,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "stars": 2950,
-      "forks": 1488,
+      "stars": 3105,
+      "forks": 1565,
       "language": "Python",
       "createdDaysAgo": 5
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "51bodila/all-uncensored-ai",
+    "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "published": "2026-12-10T16:25:28Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-11",
+    "meta": {
+      "stars": 3078,
+      "forks": 306,
+      "language": "Python",
+      "createdDaysAgo": 0
     }
   }
 ]
