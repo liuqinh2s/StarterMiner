@@ -61,6 +61,16 @@
   },
   {
     "source": "钛媒体",
+    "title": "全季大观落地一周年；PANE获红杉中国与真格基金投资；坦博尔冲刺港股IPO；雅戈尔集团举办2027品牌发布会｜消研所周报",
+    "summary": "橘朵携手明星化妆师金鹤龙共创「灵巧」彩妆系列；欧莱雅“一代耀一代”科技女生赋能计划全年成果亮相科学之夜。",
+    "url": "https://www.tmtpost.com/8237589.html",
+    "published": "Fri, 11 Dec 2026 20:08:15 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "source": "钛媒体",
     "title": "2026 EDGE AWARDS年度十大科技人物重磅揭晓",
     "summary": "EDGE AWARDS年度十大科技人物致敬三类贡献者：把前沿研究推向产业界的科学家，以技术与产品定义新品类的创业者，以及在大型组织中主导技术落地与产业转化的管理者。",
     "url": "https://www.tmtpost.com/8237518.html",
@@ -90,11 +100,11 @@
     "fetchedAt": "2026-12-11"
   },
   {
-    "source": "钛媒体",
-    "title": "钛媒体「AIGC 技术先驱」揭晓｜2026 EDGE AWARDS",
-    "summary": "该奖项表彰在生成式人工智能领域取得关键技术突破、持续拓展技术能力边界的先锋企业。评选重点关注基础模型、多模态生成、推理与智能体等方向的原创创新，以及生成质量、可靠性和计算效率的实质提升。",
-    "url": "https://www.tmtpost.com/8236677.html",
-    "published": "Fri, 11 Dec 2026 17:25:51 +0800",
+    "source": "极客公园",
+    "title": "杨慧：AI 的下一次提速，可能来自量子计算",
+    "summary": "作者｜汤一涛 编辑｜靖宇 过去一年，大模型正在给机器人装上「大脑」。谷歌 DeepMind 今年 7 月发布的 Gemini Robotics 2，已经能控制人形机器人的五指灵巧手打结、封密封袋；Physical Intelligence 在 4 月发布的 π0.7，能在没见过的环境里听懂指令、完成多步骤任务。机器人开始从只会重复单一任务，向应对陌生场景迈进。 但机器人越能干、任务越长，它面对的选择也在指数级增长。 机器人把一个东西从左手递到右手，背后就是一棵不断分叉的决策树；一个能从头到尾完成复杂项目的 AI，需要做的决策更是浩如烟海。与此同时，能让模型变聪明的高质量新信息越来越难得，算力却越来越贵。 数耀量生创始人杨慧，在极客公园创新大会 2027 现场给出的答案是 Quantum for AI：用量子和经典混合计算的方式，把 AI 训练里最吃算力的采样环节交给量子计算机 。 按她的说法，在一个 10B 以下的 VLA 模型上，原本需要 8 张 H800 训练 30 小时才能达到 98.3% 的成功率；改用混合集群之后，其中经典计算节点部分只用一张 RTX PRO 6000，同样 ",
+    "url": "http://www.geekpark.net/news/375287",
+    "published": "Fri, 11 Dec 2026 19:44:46 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-11"
@@ -360,26 +370,6 @@
     "fetchedAt": "2026-12-11"
   },
   {
-    "source": "极客公园",
-    "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
-    "summary": "作者｜Cynthia 编辑｜靖宇 如果要列一份最了解中国企业 AI 落地进展的人物榜单，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光，肯定算其中一个。 过去一年，他拜访了近 200 家企业。企业类型各不相同，但把 AI Coding 用进日常开发却是共同的默契。与此同时，他发现，几乎每家企业都困惑于相同的问题：工具买了，代码生成速度提上去了，为什么真实的业务交付效率没涨多少？AI Coding 真的为企业创造了价值了吗？什么是好的 AI Coding 实践？ 对阿里云来说，这也是他们当下最关心的核心命题。过去一年，在 AI 带动下，云服务市场几乎回到了 2018 年以前的增长速度。其中，AI Coding 已是阿里云新增市场中增长最快的板块之一，它既是当下业绩的增长锚点，也是阿里云全栈 Agent 化升级中，最先走进真实生产环境、接受业务检验的试验场。 如何解答这个困惑，在「码上 2027」大会上，阿里云给出了自己的答案。 01 多少企业， 都在假装落地 AI Coding 对多数企业来说，单纯给员工订阅 AI Coding 工具，本质上是在假装落地 AI Coding。 因为零散",
-    "url": "http://www.geekpark.net/news/374844",
-    "published": "Thu, 03 Dec 2026 14:08:50 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-11"
-  },
-  {
-    "source": "极客公园",
-    "title": "苹果折叠屏手机问题持续，维修零件短缺；DeepSeek 开源昇腾生产级推理代码；「手搓」入选年度流行语｜极客早知道",
-    "summary": "DeepSeek 开源昇腾生产级推理代码，已承接实际用户流量 12 月 2 日消息，DeepSeek 宣布开源 DeepInfer 在华为昇腾平台上的生产级推理代码。此次更新覆盖算子优化、通信与内存管理、任务调度等环节。公司表示，这套方案已经在生产环境中承接 DeepSeek V4.1 Flash 的大规模用户流量，希望帮助其他团队加快国产算力部署。 根据 DeepSeek 披露的线上数据，在指定昇腾机型、平均输入约 9.84 万 Token 的条件下，首字响应时间的中位数为 277 毫秒，单路输出速度约为每秒 138 个 Token。这些指标对应其公布的具体运行条件。 报道同时指出，本次开放的是推理框架，并非可直接上线的完整服务产品。开发者若要向终端用户提供在线服务，仍需自行补齐服务编排等组件；当前版本支持的模型和硬件范围也有限。（来源：TechWeb） 据悉 Meta 接近达成协议 拟从谷歌与黑石合资企业租赁 AI 芯片 据知情人士透露，Meta Platforms Inc.接近与 Crux AI 达成协议，租赁其人工智能芯片。Crux AI 是一家由黑石集团和谷歌母公司 Alph",
-    "url": "http://www.geekpark.net/news/374816",
-    "published": "Thu, 03 Dec 2026 08:49:32 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-11"
-  },
-  {
     "source": "爱范儿",
     "title": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
     "summary": "· 三家音乐出版商重提侵权指控，称 Anthropic CEO 参与下载盗版书 · 小米 18 标准版发布，双 2 亿影像下放，电池比 Pro 更大 · Kimi 被曝将推出首款 Flash 模型，可在国产芯片上推理 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -416,6 +406,26 @@
     "url": "https://www.ifanr.com/1699851?utm_source=rss&utm_medium=rss&utm_campaign",
     "published": "Wed, 09 Dec 2026 03:06:36 +0000",
     "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+    "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+    "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+    "published": "Fri, 11 Dec 2026 18:35:40 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-11"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "published": "Fri, 11 Dec 2026 16:10:27 +0000",
+    "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-11"
   },
@@ -465,26 +475,6 @@
     "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
     "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
     "published": "Thu, 10 Dec 2026 21:09:57 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-11"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-    "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-    "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-    "published": "Thu, 10 Dec 2026 15:20:13 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-11"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
-    "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
-    "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
-    "published": "Thu, 10 Dec 2026 14:00:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-11"
@@ -711,80 +701,36 @@
   },
   {
     "source": "The Verge",
-    "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
-    "summary": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: \"Free Palestine.\" After giving the audience nearly half a minute to clap and shout, he added a call to action: He asked […]",
-    "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-    "published": "2026-12-10T21:57:18-05:00",
+    "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+    "summary": "Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was \"substantial doubt\" it could continue. At the time, the Harley-Davidson spin-off raised concerns about \"recurring operating losses\" and \"negative cash flows,\" and said it had formed a restructuring committee to look into solutions, including a sale. LiveWire […]",
+    "url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+    "published": "2026-12-11T14:55:45-05:00",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-11"
   },
   {
     "source": "The Verge",
-    "title": "The next BioShock is a new shooter called Memento Mori",
-    "summary": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a release window, but the remake is set to launch in early 2028 on […]",
-    "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
-    "published": "2026-12-10T20:29:29-05:00",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-11"
-  },
-  {
-    "source": "The Verge",
-    "title": "The Game Awards 2026: All the biggest news and trailers",
-    "summary": "Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one. Big Walk developer House House made headlines not just by winning awards, but by using the opportunity onstage to say “Free Palestine” and call for a boycott of Xbox and Game Pass. […]",
-    "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-    "published": "2026-12-10T19:30:00-05:00",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-11"
-  },
-  {
-    "source": "The Verge",
-    "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-    "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
-    "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-    "published": "2026-12-10T16:59:56-05:00",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-11"
-  },
-  {
-    "source": "The Verge",
-    "title": "The FCC has failed to whack DJI’s latest mole",
-    "summary": "This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn't just clone […]",
-    "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-    "published": "2026-12-10T15:00:01-05:00",
+    "title": "Amazon’s newest Kindles just received their first big discount",
+    "summary": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of storage, and an aluminum case is on sale for […]",
+    "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+    "published": "2026-12-11T14:05:53-05:00",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-11"
   },
   {
     "source": "微博",
-    "title": "#英伟达芯片改售为租#",
-    "summary": "",
-    "url": "https://s.weibo.com/weibo?q=%23英伟达芯片改售为租%23",
-    "published": "2026-12-11",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-11",
-    "meta": {
-      "hotValue": 472577,
-      "rank": 4
-    }
-  },
-  {
-    "source": "微博",
-    "title": "#谷江山下沉市场口碑#",
+    "title": "#MiniMax M4适配国产芯片#",
     "summary": "新",
-    "url": "https://s.weibo.com/weibo?q=%23谷江山下沉市场口碑%23",
+    "url": "https://s.weibo.com/weibo?q=%23MiniMax M4适配国产芯片%23",
     "published": "2026-12-11",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "hotValue": 323006,
-      "rank": 9
+      "hotValue": 60198,
+      "rank": 30
     }
   },
   {
@@ -797,7 +743,7 @@
     "type": "community",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "replies": 93,
+      "replies": 101,
       "node": "职场话题"
     }
   },
@@ -811,8 +757,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "stars": 15843,
-      "forks": 2521,
+      "stars": 16076,
+      "forks": 2556,
       "language": "HLSL",
       "createdDaysAgo": 6
     }
@@ -827,10 +773,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "stars": 6536,
-      "forks": 730,
+      "stars": 7996,
+      "forks": 853,
       "language": "C++",
-      "createdDaysAgo": 1
+      "createdDaysAgo": 2
     }
   },
   {
@@ -843,10 +789,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "stars": 6047,
-      "forks": 563,
+      "stars": 6210,
+      "forks": 577,
       "language": "JavaScript",
       "createdDaysAgo": 5
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "51bodila/all-uncensored-ai",
+    "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "published": "2026-12-10T16:25:28Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-11",
+    "meta": {
+      "stars": 4904,
+      "forks": 483,
+      "language": "Python",
+      "createdDaysAgo": 1
     }
   },
   {
@@ -859,8 +821,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "stars": 4283,
-      "forks": 636,
+      "stars": 4351,
+      "forks": 645,
       "language": "Python",
       "createdDaysAgo": 3
     }
@@ -875,10 +837,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "stars": 3126,
-      "forks": 713,
+      "stars": 3417,
+      "forks": 774,
       "language": "Python",
-      "createdDaysAgo": 1
+      "createdDaysAgo": 2
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "skuza-oss/vodka",
+    "summary": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+    "url": "https://github.com/skuza-oss/vodka",
+    "published": "2026-12-06T21:12:44Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-11",
+    "meta": {
+      "stars": 3377,
+      "forks": 324,
+      "language": "HLSL",
+      "createdDaysAgo": 5
     }
   },
   {
@@ -891,26 +869,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-11",
     "meta": {
-      "stars": 3105,
-      "forks": 1565,
+      "stars": 3372,
+      "forks": 1749,
       "language": "Python",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "51bodila/all-uncensored-ai",
-    "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "url": "https://github.com/51bodila/all-uncensored-ai",
-    "published": "2026-12-10T16:25:28Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-11",
-    "meta": {
-      "stars": 3078,
-      "forks": 306,
-      "language": "Python",
-      "createdDaysAgo": 0
+      "createdDaysAgo": 6
     }
   }
 ]
