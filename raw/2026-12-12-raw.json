@@ -1,5 +1,15 @@
 [
   {
+    "source": "少数派",
+    "title": "2026 全球主流 AI 大模型实测盘点",
+    "summary": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？ 查看全文",
+    "url": "https://sspai.com/post/120297",
+    "published": "Sat, 12 Dec 2026 14:40:34 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-12"
+  },
+  {
     "source": "创业邦",
     "title": "创始人退出野人先生前身关联公司",
     "summary": "天眼查App显示，近日，野人先生前身野人牧坊关联公司北京野人牧坊餐饮管理有限责任公司发生工商变更，原股东朱雪屏、野人先生创始人崔建维退出，新增赵英昌为全资股东。值得一提的是，此前，崔建维还卸任了野人先生另一家关联公司爱尚鲜果（北京）商业连锁有限公司的职务，并退出该公司股东行列。 北京野人牧坊餐饮管理有限责任公司成立于2016年6月，法定代表人为赵英昌，注册资本10万人民币，经营范围含餐饮管理、新鲜水果零售、外卖递送服务等。",
@@ -61,6 +71,46 @@
   },
   {
     "source": "钛媒体",
+    "title": "左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑",
+    "summary": "谁是具身智能中的“藤真”？",
+    "url": "https://www.tmtpost.com/8238148.html",
+    "published": "Sat, 12 Dec 2026 18:07:22 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-12"
+  },
+  {
+    "source": "钛媒体",
+    "title": "全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁",
+    "summary": "量子计算机还没来，AI先动手了。",
+    "url": "https://www.tmtpost.com/8238236.html",
+    "published": "Sat, 12 Dec 2026 18:06:56 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-12"
+  },
+  {
+    "source": "钛媒体",
+    "title": "从资本造梦到泡沫退潮，低空经济开始重新算账",
+    "summary": "对于这个行业而言，泡沫退去并不是想象力的终结，而是产业真正开始接受市场检验的起点。",
+    "url": "https://www.tmtpost.com/8238121.html",
+    "published": "Sat, 12 Dec 2026 16:28:13 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-12"
+  },
+  {
+    "source": "钛媒体",
+    "title": "中国人形机器人，会重演无人机的“大疆时刻”吗？",
+    "summary": "下个月，当中国厂商把最新款运到CES，按美国FCC新规，不仅在美商业销售被彻底叫停，连现场开机演示都面临极高合规风险。",
+    "url": "https://www.tmtpost.com/8238044.html",
+    "published": "Sat, 12 Dec 2026 13:31:37 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-12"
+  },
+  {
+    "source": "钛媒体",
     "title": "一份联合声明，砸掉2000亿美元：量子计算开始搅动资本市场",
     "summary": "量子计算的“iPhone时刻”还没到来。",
     "url": "https://www.tmtpost.com/8237660.html",
@@ -75,36 +125,6 @@
     "summary": "OpenAI拟2027年初IPO，将面对公开市场估值清算。",
     "url": "https://www.tmtpost.com/8237829.html",
     "published": "Sat, 12 Dec 2026 10:57:00 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-12"
-  },
-  {
-    "source": "钛媒体",
-    "title": "中国短剧出海，好莱坞才是最终BOSS？",
-    "summary": "当国内“去产能”打断旧循环，短剧的“大航海”则打开了一个新窗口。",
-    "url": "https://www.tmtpost.com/8237705.html",
-    "published": "Sat, 12 Dec 2026 10:07:36 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-12"
-  },
-  {
-    "source": "钛媒体",
-    "title": "通用大模型企业纷纷下场，具身大脑独角兽会被“团灭”吗？",
-    "summary": "通用大模型加速向物理世界渗透，具身大脑独角兽的技术溢价开始松动。千亿资本豪赌之下，一场关乎生存的行业洗牌即将上演。",
-    "url": "https://www.tmtpost.com/8237716.html",
-    "published": "Sat, 12 Dec 2026 10:00:44 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-12"
-  },
-  {
-    "source": "钛媒体",
-    "title": "赵长鹏资本版图大洗牌：机器人投资反超Web3，豪掷9亿美元投科技",
-    "summary": "超9亿美元投资，机器人站上C位。",
-    "url": "https://www.tmtpost.com/8237551.html",
-    "published": "Sat, 12 Dec 2026 09:55:16 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-12"
@@ -740,20 +760,6 @@
     "fetchedAt": "2026-12-12"
   },
   {
-    "source": "V2EX",
-    "title": "本站虽然是程序员论坛但程序员群体挺复杂的，很多时候都是鸡同鸭讲",
-    "summary": "刷帖这么久真的不吐不快了。 高学历、低学历； 高职级、低职级； 年轻、大龄； 技术爱好者、混口饭吃； 大厂、小厂、国企、外企、外包、创业、无业； 已婚、浪子、incel； 除了 AI 和 AI 焦虑这个火热话题以外，不同处境的程序员根本就聊不到一起去。 尤其是涉及存款，薪资，面试，工作机会这些话题，真的看累了，典型场景就是 op 焦虑自己存款少或是降薪，底下狂喷 op 凡尔赛的",
-    "url": "https://www.v2ex.com/t/1263929",
-    "published": 1796975497,
-    "lang": "zh",
-    "type": "community",
-    "fetchedAt": "2026-12-12",
-    "meta": {
-      "replies": 37,
-      "node": "互联网"
-    }
-  },
-  {
     "source": "GitHub新星",
     "title": "tiann/iDroid",
     "summary": "Open an app. You're in iOS.",
@@ -763,8 +769,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-12",
     "meta": {
-      "stars": 8409,
-      "forks": 893,
+      "stars": 9083,
+      "forks": 961,
       "language": "C++",
       "createdDaysAgo": 2
     }
@@ -779,10 +785,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-12",
     "meta": {
-      "stars": 6261,
-      "forks": 580,
+      "stars": 6350,
+      "forks": 590,
       "language": "JavaScript",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 6
     }
   },
   {
@@ -795,8 +801,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-12",
     "meta": {
-      "stars": 5158,
-      "forks": 505,
+      "stars": 5432,
+      "forks": 549,
       "language": "Python",
       "createdDaysAgo": 1
     }
@@ -811,10 +817,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-12",
     "meta": {
-      "stars": 4360,
-      "forks": 649,
+      "stars": 4388,
+      "forks": 653,
       "language": "Python",
-      "createdDaysAgo": 3
+      "createdDaysAgo": 4
     }
   },
   {
@@ -827,8 +833,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-12",
     "meta": {
-      "stars": 3776,
-      "forks": 372,
+      "stars": 4350,
+      "forks": 419,
       "language": "HLSL",
       "createdDaysAgo": 5
     }
@@ -843,8 +849,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-12",
     "meta": {
-      "stars": 3495,
-      "forks": 786,
+      "stars": 3576,
+      "forks": 805,
       "language": "Python",
       "createdDaysAgo": 2
     }
@@ -859,8 +865,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-12",
     "meta": {
-      "stars": 2680,
-      "forks": 292,
+      "stars": 2790,
+      "forks": 313,
       "language": "TypeScript",
       "createdDaysAgo": 2
     }
