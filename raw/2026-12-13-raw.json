@@ -71,6 +71,16 @@
   },
   {
     "source": "钛媒体",
+    "title": "【钛晨报】中国央行部署2027年五方面重点工作：降准降息、股债稳市在列；A股多只重要指数今日迎调整；拼多多创始人黄峥拟减持5.81亿元股份",
+    "summary": "MiniMax订阅上线DeepSeek Flash模型；华为徐直军：2026年昇腾发货量突破百万，未来5年有望取得10倍增长；“木头姐”连续减持英伟达；OpenAI连发12篇论文，再出黎曼猜想与abc猜想新证明；中国证监会严肃查处晶华微财务造假案件，上交所将依法启动退市程序；职工医保个账有望买商保产品。",
+    "url": "https://www.tmtpost.com/8238829.html",
+    "published": "Mon, 14 Dec 2026 07:20:00 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "钛媒体",
     "title": "澳门这场自动驾驶圆桌，三家公司谈的都是全球市场的规模化门槛",
     "summary": "人类司机一天开8小时，无人车理论上可以开24小时。",
     "url": "https://www.tmtpost.com/8237015.html",
@@ -85,16 +95,6 @@
     "summary": "存算一体，是技术路线分野的分水岭，更是打破“存储墙”的破局探索。",
     "url": "https://www.tmtpost.com/8238585.html",
     "published": "Sun, 13 Dec 2026 14:31:20 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-13"
-  },
-  {
-    "source": "钛媒体",
-    "title": "张忠谋：在潮汐退去前上岸",
-    "summary": "当新的风浪在外界涌起时，这位在潮水转向之前完成交棒的创始人，只是站在岸边，平静地看着这一切。",
-    "url": "https://www.tmtpost.com/8238575.html",
-    "published": "Sun, 13 Dec 2026 11:24:19 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-13"
@@ -411,6 +411,26 @@
   },
   {
     "source": "TechCrunch",
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "published": "Sun, 13 Dec 2026 21:51:05 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+    "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+    "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+    "published": "Sun, 13 Dec 2026 18:46:34 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "TechCrunch",
     "title": "Google may have paused its work with data labeling startup Mercor",
     "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
     "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
@@ -455,36 +475,6 @@
     "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
     "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
     "published": "Fri, 11 Dec 2026 16:10:27 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-13"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "published": "Fri, 11 Dec 2026 07:41:20 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-13"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-    "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
-    "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-    "published": "Fri, 11 Dec 2026 06:13:00 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-13"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "It shouldn’t be this easy to launch an online smear campaign",
-    "summary": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
-    "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
-    "published": "Thu, 10 Dec 2026 23:08:36 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-13"
@@ -710,17 +700,197 @@
     "fetchedAt": "2026-12-13"
   },
   {
-    "source": "V2EX",
-    "title": "[开源自荐] NexusMail：macOS 和 iOS 原生邮箱客户端，邮件验证码自动复制、一键填入，支持 Apple 原生消息通道（APNs）",
-    "summary": "大家好，自荐一下我做了几个月的 **NexusMail**，一款支持 iPhone、iPad 和 Mac 的原生邮箱客户端。目前正在 TestFlight 公测，免费、无广告。也给 Windows 和 Linux 用户准备了 Docker 自托管版本。 起因很简单：我平时用一个 Gmail，还有四五个备用邮箱（QQ、163、Outlook 等）。试了一圈邮箱客户端，总有些地方用起来不太舒服： * **网易邮箱大师**：有广告，还经常要重新登录。 * **Spark**：翻译功能要付费。 * **Outlook**：功能越来越多，日常收邮件反而显得有点重。 * **Thunde",
-    "url": "https://www.v2ex.com/t/1264164",
-    "published": 1797078848,
+    "source": "Hacker News",
+    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+    "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 260 # Comments: 119",
+    "url": "https://gravitylinux.org/blog/m4-release/",
+    "published": "Sun, 13 Dec 2026 19:39:58 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Chip Startup Etched at worth $40B after Raise",
+    "summary": "Article URL: https://www.wsj.com/pro/venture-capital/new-funding-round-led-by-khosla-ventures-would-value-chip-startup-etched-at-40-billion-b811d742 Comments URL: https://news.ycombinator.com/item?id=50880015 Points: 2 # Comments: 1",
+    "url": "https://www.wsj.com/pro/venture-capital/new-funding-round-led-by-khosla-ventures-would-value-chip-startup-etched-at-40-billion-b811d742",
+    "published": "Sun, 13 Dec 2026 19:20:54 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: ProofEarn – Startup revenue pulled from Stripe with a read-only key",
+    "summary": "Article URL: https://proofearn.com Comments URL: https://news.ycombinator.com/item?id=50877171 Points: 2 # Comments: 0",
+    "url": "https://proofearn.com",
+    "published": "Sun, 13 Dec 2026 15:00:24 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: I let an AI agent submit site to startup directories",
+    "summary": "Free CSV data and text prompt to submit to directories Comments URL: https://news.ycombinator.com/item?id=50875851 Points: 1 # Comments: 0",
+    "url": "https://atkachenko.com/tools/directories",
+    "published": "Sun, 13 Dec 2026 12:54:19 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Investigating the \"Fake It Till You Make It\" Startup [video]",
+    "summary": "Article URL: https://www.youtube.com/watch?v=oLSf0BqEix4 Comments URL: https://news.ycombinator.com/item?id=50872253 Points: 2 # Comments: 1",
+    "url": "https://www.youtube.com/watch?v=oLSf0BqEix4",
+    "published": "Sun, 13 Dec 2026 02:31:33 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Starship has arrived: Super Heavy booster in Florida before first launch",
+    "summary": "Article URL: https://www.floridatoday.com/picture-gallery/tech/science/space/2026/12/12/starship-is-here-spacex-starship-super-heavy-booster-arrives-in-florida/93206813007/ Comments URL: https://news.ycombinator.com/item?id=50871646 Points: 5 # Comments: 0",
+    "url": "https://www.floridatoday.com/picture-gallery/tech/science/space/2026/12/12/starship-is-here-spacex-starship-super-heavy-booster-arrives-in-florida/93206813007/",
+    "published": "Sun, 13 Dec 2026 00:52:34 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Senate passes funding bill that also gives Trump control over Copyright Office",
+    "summary": "Article URL: https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/ Comments URL: https://news.ycombinator.com/item?id=50870949 Points: 8 # Comments: 1",
+    "url": "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/",
+    "published": "Sat, 12 Dec 2026 23:20:18 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Commonwealth Fusion Systems aims for fusion reactor with $1B funding (2026-08)",
+    "summary": "Article URL: https://www.utilitydive.com/news/what-a-billion-dollar-funding-means-for-commonwealth-fusion-systems-and-its/828515/ Comments URL: https://news.ycombinator.com/item?id=50870568 Points: 1 # Comments: 0",
+    "url": "https://www.utilitydive.com/news/what-a-billion-dollar-funding-means-for-commonwealth-fusion-systems-and-its/828515/",
+    "published": "Sat, 12 Dec 2026 22:38:57 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
+    "summary": "Article URL: https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/ Comments URL: https://news.ycombinator.com/item?id=50861791 Points: 3 # Comments: 3",
+    "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+    "published": "Sat, 12 Dec 2026 01:56:15 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Lightweight Windows MCP Gateway .exe that cuts MCP startup bloat by 87%",
+    "summary": "Article URL: https://390670077942.gumroad.com/l/hhurks Comments URL: https://news.ycombinator.com/item?id=50859031 Points: 2 # Comments: 0",
+    "url": "https://390670077942.gumroad.com/l/hhurks",
+    "published": "Fri, 11 Dec 2026 20:50:56 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Funding shortage limits EPA efforts to boost water cybersecurity",
+    "summary": "Article URL: https://www.cybersecuritydive.com/news/epa-water-cybersecurity-grants-studies-iija-audit/877073/ Comments URL: https://news.ycombinator.com/item?id=50858399 Points: 2 # Comments: 0",
+    "url": "https://www.cybersecuritydive.com/news/epa-water-cybersecurity-grants-studies-iija-audit/877073/",
+    "published": "Fri, 11 Dec 2026 20:00:10 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Seoul stocks crash over 5% on AI funding fears, Fed rates",
+    "summary": "Article URL: https://www.upi.com/Top_News/World-News/2026/12/11/korea-KOSPI-Korea-Stock-Index-shares-crash-five-percent-AI/9431796979607/ Comments URL: https://news.ycombinator.com/item?id=50857987 Points: 10 # Comments: 0",
+    "url": "https://www.upi.com/Top_News/World-News/2026/12/11/korea-KOSPI-Korea-Stock-Index-shares-crash-five-percent-AI/9431796979607/",
+    "published": "Fri, 11 Dec 2026 19:32:27 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "The Big Problem with the Next Leg of AI Funding",
+    "summary": "Article URL: https://www.bloomberg.com/news/newsletters/2026-12-11/the-big-problem-with-the-next-leg-of-ai-funding Comments URL: https://news.ycombinator.com/item?id=50856992 Points: 3 # Comments: 0",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/the-big-problem-with-the-next-leg-of-ai-funding",
+    "published": "Fri, 11 Dec 2026 18:25:35 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "What do investors look for in a startup? (2008)",
+    "summary": "Article URL: https://brajeshwar.com/2008/what-do-investors-look-for-in-a-startup/ Comments URL: https://news.ycombinator.com/item?id=50854432 Points: 1 # Comments: 0",
+    "url": "https://brajeshwar.com/2008/what-do-investors-look-for-in-a-startup/",
+    "published": "Fri, 11 Dec 2026 15:30:58 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Pi Coding Harness Injecting Ad on Startup",
+    "summary": "Article URL: https://github.com/earendil-works/pi/releases/tag/v1.9.1 Comments URL: https://news.ycombinator.com/item?id=50853506 Points: 2 # Comments: 1",
+    "url": "https://github.com/earendil-works/pi/releases/tag/v1.9.1",
+    "published": "Fri, 11 Dec 2026 14:24:41 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Startup Review: Antseed – AI reselling as a service",
+    "summary": "Article URL: https://fullanalysis.substack.com/p/startup-review-antseed-ai-reselling Comments URL: https://news.ycombinator.com/item?id=50851076 Points: 1 # Comments: 0",
+    "url": "https://fullanalysis.substack.com/p/startup-review-antseed-ai-reselling",
+    "published": "Fri, 11 Dec 2026 10:28:27 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "An American Startup Wants to Send Humanoid Robots to Gaza. Experts Are Alarmed",
+    "summary": "Article URL: https://www.wired.me/story/an-american-startup-wants-to-send-humanoid-robots-to-gaza-experts-are-alarmed Comments URL: https://news.ycombinator.com/item?id=50848758 Points: 2 # Comments: 0",
+    "url": "https://www.wired.me/story/an-american-startup-wants-to-send-humanoid-robots-to-gaza-experts-are-alarmed",
+    "published": "Fri, 11 Dec 2026 04:56:57 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "Hacker News",
+    "title": "For Sale: Custom Space Program, Ready to Launch",
+    "summary": "Article URL: https://undark.org/2026/11/27/space-for-sale/ Comments URL: https://news.ycombinator.com/item?id=50846568 Points: 2 # Comments: 0",
+    "url": "https://undark.org/2026/11/27/space-for-sale/",
+    "published": "Fri, 11 Dec 2026 00:00:45 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-13"
+  },
+  {
+    "source": "微博",
+    "title": "#昇腾芯片发货突破百万#",
+    "summary": "新",
+    "url": "https://s.weibo.com/weibo?q=%23昇腾芯片发货突破百万%23",
+    "published": "2026-12-13",
     "lang": "zh",
-    "type": "community",
+    "type": "news",
     "fetchedAt": "2026-12-13",
     "meta": {
-      "replies": 20,
-      "node": "分享创造"
+      "hotValue": 101504,
+      "rank": 19
     }
   },
   {
@@ -733,10 +903,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-13",
     "meta": {
-      "stars": 10839,
-      "forks": 1163,
+      "stars": 11471,
+      "forks": 1244,
       "language": "C++",
-      "createdDaysAgo": 3
+      "createdDaysAgo": 4
     }
   },
   {
@@ -749,10 +919,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-13",
     "meta": {
-      "stars": 6023,
-      "forks": 616,
+      "stars": 6191,
+      "forks": 630,
       "language": "Python",
-      "createdDaysAgo": 2
+      "createdDaysAgo": 3
     }
   },
   {
@@ -765,8 +935,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-13",
     "meta": {
-      "stars": 4488,
-      "forks": 665,
+      "stars": 4509,
+      "forks": 670,
       "language": "Python",
       "createdDaysAgo": 5
     }
@@ -781,10 +951,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-13",
     "meta": {
-      "stars": 3699,
-      "forks": 829,
+      "stars": 3773,
+      "forks": 839,
       "language": "Python",
-      "createdDaysAgo": 3
+      "createdDaysAgo": 4
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "anshpay/simbox",
+    "summary": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+    "url": "https://github.com/anshpay/simbox",
+    "published": "2026-12-08T11:49:20Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-13",
+    "meta": {
+      "stars": 3123,
+      "forks": 297,
+      "language": "Python",
+      "createdDaysAgo": 5
     }
   }
 ]
