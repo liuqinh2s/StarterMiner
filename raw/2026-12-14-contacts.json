@@ -155,7 +155,7 @@
         "emails": [],
         "socials": {
           "twitter": "tinytechfox",
-          "linkedin": "toddembleton"
+          "linkedin": "justinhammon"
         },
         "careerPage": "https://buildhop.io/careers",
         "jobListings": []
@@ -1513,7 +1513,7 @@
         },
         "careerPage": "https://juliahub.com/careers",
         "jobListings": [
-          "Careers: Build the Future of Engineering AI | JuliaHub"
+          "Careers at JuliaHub: Julia, SciML &amp; Engineering AI Jobs"
         ]
       },
       "github": {},
@@ -1528,14 +1528,8 @@
       "fetchedAt": "2026-12-14",
       "website": {
         "website": "https://www.latitudemedia.com/news/span-to-launch-mini-ai-data-centers-for-distributed-at-home-compute/",
-        "emails": [
-          "info@latitudemedia.com",
-          "events@latitudemedia.com"
-        ],
-        "socials": {
-          "twitter": "_LatitudeMedia",
-          "linkedin": "latitude-media-inc"
-        },
+        "emails": [],
+        "socials": {},
         "careerPage": null,
         "jobListings": []
       },
