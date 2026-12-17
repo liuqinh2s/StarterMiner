@@ -70,31 +70,21 @@
     "fetchedAt": "2026-12-17"
   },
   {
-    "source": "创业邦",
-    "title": "中国商飞等在上海成立私募投资基金 出资额20亿",
-    "summary": "天眼查App显示，近日，商飞私募投资基金（上海）合伙企业（有限合伙）成立，执行事务合伙人为商飞私募基金管理（上海）有限责任公司，出资额20亿元人民币，经营范围为以私募基金从事股权投资、投资管理、资产管理等活动。合伙人信息显示，该基金由中国商飞旗下商飞资本有限公司、建信信托有限责任公司、国开科技创业投资有限责任公司、上海浦东引领区投资中心（有限合伙）、上海国盛（集团）有限公司、商飞私募基金管理（上海）有限责任公司共同出资。",
-    "url": "https://www.cyzone.cn/article/855173.html",
-    "published": "Thu, 26 Nov 2026 03:50:33 GMT",
+    "source": "钛媒体",
+    "title": "独家｜顺丰在具身智能圈当“捕手” 正让墨奇的机器人在华南仓测试",
+    "summary": "从星动纪元到自变量，再到墨奇智能，顺丰接触的是不同技术路线的具身智能公司。其角色正从机器人企业争取的物流场景客户，延伸为通过产业投资参与技术发展的产业资本。",
+    "url": "https://www.tmtpost.com/8244707.html",
+    "published": "Thu, 17 Dec 2026 17:42:35 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-17"
   },
   {
-    "source": "钛媒体",
-    "title": "1800亿美元创新药出海之后",
-    "summary": "出口转内销的故事又在开始了",
-    "url": "https://www.tmtpost.com/8243734.html",
-    "published": "Thu, 17 Dec 2026 11:22:11 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-17"
-  },
-  {
-    "source": "钛媒体",
-    "title": "Edge AI Daily 早报（12月17日）",
-    "summary": "谷歌发布Gemini Titanium网络安全模型，收紧Workspace代理接入并允许K-12关闭AI；四州检察长起诉OpenAI等，要求高风险AI训练发布前独立验证。英伟达遭出口管制传票与全链追踪，Anthropic约170亿美元购芯融资待验，股价49个交易日回撤50%。Meta Muse登陆眼镜与Windows，Anthropic与Arm推进物理AI接口，谷歌开放Android助手权限。",
-    "url": "https://www.tmtpost.com/8243938.html",
-    "published": "Thu, 17 Dec 2026 08:12:35 +0800",
+    "source": "爱范儿",
+    "title": "英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
+    "summary": "真·抢显卡 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "url": "https://www.ifanr.com/1702191?utm_source=rss&utm_medium=rss&utm_campaign",
+    "published": "Thu, 17 Dec 2026 06:16:15 +0000",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-17"
@@ -126,6 +116,16 @@
     "url": "https://www.ifanr.com/1701805?utm_source=rss&utm_medium=rss&utm_campaign",
     "published": "Wed, 16 Dec 2026 00:18:55 +0000",
     "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+    "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-17"
   },
@@ -205,6 +205,46 @@
     "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
     "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
     "published": "Wed, 16 Dec 2026 15:54:58 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "TechNode",
+    "title": "Tencent launches Hy Image 3.5 with 2K image generation at $0.03 per image",
+    "summary": "Tencent on Thursday launched Hy Image 3.5, its latest image generation model designed for AI agents and professional creative workflows, pricing 2K image generation at RMB 0.20 ($0.03) per image through its cloud API. The model supports text-to-image and image-to-image generation, accepts up to five reference images at a time, and retains context across multiple […]",
+    "url": "https://technode.com/2026/12/17/tencent-launches-hy-image-3-5-with-2k-image-generation-at-0-03-per-image/",
+    "published": "Thu, 17 Dec 2026 06:25:50 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "TechNode",
+    "title": "DeepSeek invests in embodied AI startup Grid Robotics",
+    "summary": "Recent corporate filings confirm that DeepSeek has invested in Beijing-based embodied AI startup Grid Robotics. The filings also list HongShan, Monolith Management, and humanoid robot maker LimX Dynamics as new shareholders. Founded in September 2026, Grid Robotics is developing a general-purpose AI system for robots that combines large language models with embodied intelligence. The startup […]",
+    "url": "https://technode.com/2026/12/17/deepseek-invests-in-embodied-ai-startup-grid-robotics/",
+    "published": "Thu, 17 Dec 2026 06:25:40 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "TechNode",
+    "title": "X Square unveils XRZero-G1 to train robots directly from human movements",
+    "summary": "Chinese robotics startup X Square Robot has unveiled XRZero-G1, a system that allows robots to learn new tasks from human demonstrations without requiring demonstrations on physical robots during task-specific post-training. The system uses a wearable headset and two handheld grippers to capture human movements, visual information, and tactile feedback. The collected data can then be […]",
+    "url": "https://technode.com/2026/12/17/x-square-unveils-xrzero-g1-to-train-robots-directly-from-human-movements/",
+    "published": "Thu, 17 Dec 2026 06:24:40 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "TechNode",
+    "title": "miHoYo co-founder’s AI game Whispers from the Star to shut down after 16 months",
+    "summary": "Anuttacon, the AI startup founded by miHoYo co-founder Cai Haoyu, will permanently shut down its debut game, Whispers from the Star, on December 24, citing changes in company policy. Players can apply for a full refund through February 23, 2027. Released in August 2025, the interactive sci-fi game lets players communicate in real time with […]",
+    "url": "https://technode.com/2026/12/17/mihoyo-co-founders-ai-game-whispers-from-the-star-to-shut-down-after-16-months/",
+    "published": "Thu, 17 Dec 2026 06:24:31 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-17"
@@ -380,26 +420,6 @@
     "fetchedAt": "2026-12-17"
   },
   {
-    "source": "TechNode",
-    "title": "Li Auto reportedly considers spinning off AI glasses business for independent fundraising",
-    "summary": "Li Auto is considering spinning off its AI glasses business and launching independent fundraising in early 2027, according to a Leiphone report cited by ITHome. Fan Haoyu would lead the business, which plans to expand beyond Li Auto’s vehicle owners to a broader consumer audience. The first-generation Livis glasses have reportedly shipped more than 100,000 […]",
-    "url": "https://technode.com/2026/12/09/li-auto-reportedly-considers-spinning-off-ai-glasses-business-for-independent-fundraising/",
-    "published": "Wed, 09 Dec 2026 04:07:17 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-17"
-  },
-  {
-    "source": "TechNode",
-    "title": "Beijing pilots driving-automation insurance covering Xiaomi, Li Auto and six other automakers",
-    "summary": "Beijing has launched a pilot commercial motor insurance product tailored to connected electric vehicles with driving-automation features. Its initial coverage includes 372 Level 2 passenger-car models from eight automakers, including Xiaomi, Li Auto, Nio and XPeng, alongside designated Level 3 and Level 4 vehicles. Fifteen insurers are participating. The policy updates existing EV insurance to […]",
-    "url": "https://technode.com/2026/12/09/beijing-pilots-driving-automation-insurance-covering-xiaomi-li-auto-and-six-other-automakers/",
-    "published": "Wed, 09 Dec 2026 04:04:35 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-17"
-  },
-  {
     "source": "The Verge",
     "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
     "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time […]",
@@ -430,17 +450,207 @@
     "fetchedAt": "2026-12-17"
   },
   {
+    "source": "Hacker News",
+    "title": "Show HN: My coding agents launch from tasks with full context (no signup)",
+    "summary": "No sign-up, on karea.app I started off setting up a Claude Code plugin that used my Macbook's Reminders app as a task manager, but with in-Claude UI. Worked for a few weeks, then I got tired of the bad UI and craved a richer experience that also helped me with my work tasks' context management. Each new session only had the codebase. I'd completely forgotten about the decisions from last week or the solutions we started and dropped. Which meant a constant explanation that drained me even with Wi",
+    "url": "https://karea.app",
+    "published": "Thu, 17 Dec 2026 09:59:01 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "The satellite launch market is broken, how might we fix it?",
+    "summary": "Article URL: https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/ Comments URL: https://news.ycombinator.com/item?id=50929736 Points: 2 # Comments: 0",
+    "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+    "published": "Thu, 17 Dec 2026 02:29:59 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "CC Launch: Aaron Swartz (25 years ago today) [video]",
+    "summary": "Article URL: https://www.youtube.com/watch?v=s28haUNGQbM Comments URL: https://news.ycombinator.com/item?id=50928083 Points: 1 # Comments: 0",
+    "url": "https://www.youtube.com/watch?v=s28haUNGQbM",
+    "published": "Wed, 16 Dec 2026 23:54:41 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Something Borrowed, Something 87K Files on a Startup CDN",
+    "summary": "Article URL: https://www.nonnobis.io/mostest Comments URL: https://news.ycombinator.com/item?id=50927284 Points: 6 # Comments: 0",
+    "url": "https://www.nonnobis.io/mostest",
+    "published": "Wed, 16 Dec 2026 22:34:17 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Reviews of your startup unlock when you write one for another founder",
+    "summary": "Hi HN, I'm Marc. I run Try My Startup, a site where founders post early startups and other founders review them. Sign-ups have been going fine, but hardly anyone reviews. Most people post their startup, wait for reviews to come in, and never write one. Of the 114 reviews on the site today, lots have been written by me, so that founders feel the site is valuable right away, without having to wait a few hours for a first review. So yesterday I made reviews locked. When someone reviews your startup",
+    "url": "https://trymystartup.com",
+    "published": "Wed, 16 Dec 2026 21:19:44 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Chinese Startup Builds AI Micro-Models for 2G Phones",
+    "summary": "Article URL: https://spectrum.ieee.org/tiny-ai-models-china-startup Comments URL: https://news.ycombinator.com/item?id=50922132 Points: 2 # Comments: 0",
+    "url": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
+    "published": "Wed, 16 Dec 2026 16:46:12 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "CryptPad's EOY funding campaign. Get 50% off new subscriptions. Code D3WQPQDE",
+    "summary": "Article URL: https://cryptpad.fr/accounts/ Comments URL: https://news.ycombinator.com/item?id=50921140 Points: 1 # Comments: 1",
+    "url": "https://cryptpad.fr/accounts/",
+    "published": "Wed, 16 Dec 2026 15:34:12 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "New BBC funding plan to include concessionary £150 licence",
+    "summary": "Article URL: https://www.bbc.com/news/live/cwe9kyk080eyt Comments URL: https://news.ycombinator.com/item?id=50919212 Points: 1 # Comments: 0",
+    "url": "https://www.bbc.com/news/live/cwe9kyk080eyt",
+    "published": "Wed, 16 Dec 2026 13:19:02 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "OpenReview Moves to Per-Submission Funding to Sustain and Strengthen Peer Review",
+    "summary": "Article URL: https://twitter.com/openreviewnet/status/2132897727738503568 Comments URL: https://news.ycombinator.com/item?id=50917566 Points: 3 # Comments: 1",
+    "url": "https://twitter.com/openreviewnet/status/2132897727738503568",
+    "published": "Wed, 16 Dec 2026 10:37:57 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "'Driverless' rental cars launch in Austin, but there's a twist",
+    "summary": "Article URL: https://www.kxan.com/news/local/austin/driverless-rental-cars-launch-in-austin-but-theres-a-twist/ Comments URL: https://news.ycombinator.com/item?id=50915409 Points: 1 # Comments: 0",
+    "url": "https://www.kxan.com/news/local/austin/driverless-rental-cars-launch-in-austin-but-theres-a-twist/",
+    "published": "Wed, 16 Dec 2026 05:43:45 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Microsoft rewrote Xbox app in Rust, 60% faster startup and 70% less memory",
+    "summary": "Article URL: https://labs.xbox.com/xbox-pc-app/ Comments URL: https://news.ycombinator.com/item?id=50912947 Points: 23 # Comments: 5",
+    "url": "https://labs.xbox.com/xbox-pc-app/",
+    "published": "Wed, 16 Dec 2026 00:26:51 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "I dropped Fable, Opus, and Sonnet into a startup's worst weeks.",
+    "summary": "Article URL: https://elyro.ai/blog/claude-fable-opus-sonnet-as-a-ceos-assistant Comments URL: https://news.ycombinator.com/item?id=50911665 Points: 1 # Comments: 0",
+    "url": "https://elyro.ai/blog/claude-fable-opus-sonnet-as-a-ceos-assistant",
+    "published": "Tue, 15 Dec 2026 22:21:45 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Mafix, the Seattle startup turning red-hot rocks into carbon-removing fertilizer",
+    "summary": "Article URL: https://www.geekwire.com/2026/a-look-inside-mafix-the-seattle-startup-turning-red-hot-rocks-into-a-carbon-removing-fertilizer/ Comments URL: https://news.ycombinator.com/item?id=50910625 Points: 2 # Comments: 1",
+    "url": "https://www.geekwire.com/2026/a-look-inside-mafix-the-seattle-startup-turning-red-hot-rocks-into-a-carbon-removing-fertilizer/",
+    "published": "Tue, 15 Dec 2026 20:57:39 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Northern Michigan startup lands $34M U.S. Space Force deal to move satellites",
+    "summary": "Article URL: https://www.mlive.com/news/2026/12/northern-michigan-startup-lands-34m-us-space-force-deal-to-move-satellites.html Comments URL: https://news.ycombinator.com/item?id=50910348 Points: 3 # Comments: 2",
+    "url": "https://www.mlive.com/news/2026/12/northern-michigan-startup-lands-34m-us-space-force-deal-to-move-satellites.html",
+    "published": "Tue, 15 Dec 2026 20:34:18 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: venturenews.fyi – Hacker News for funding rounds",
+    "summary": "Article URL: https://venturenews.fyi?=vnhn Comments URL: https://news.ycombinator.com/item?id=50906746 Points: 1 # Comments: 0",
+    "url": "https://venturenews.fyi?=vnhn",
+    "published": "Tue, 15 Dec 2026 16:17:23 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Prodigy: A app to find co-founder and see funding programs 4u",
+    "summary": "Article URL: https://tryprodigy.app Comments URL: https://news.ycombinator.com/item?id=50905316 Points: 1 # Comments: 0",
+    "url": "https://tryprodigy.app",
+    "published": "Tue, 15 Dec 2026 14:26:46 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Microsoft rewrites Xbox PC app in Rust, cutting startup time to 1.7 seconds",
+    "summary": "Article URL: https://www.tomshardware.com/software/windows/microsoft-rewrites-xbox-pc-app-in-rust-cutting-start-up-time-to-1-7-seconds-and-ram-usage-by-up-to-70-percent-experimental-preview-build-now-live-for-xbox-insiders-to-begin-testing Comments URL: https://news.ycombinator.com/item?id=50903993 Points: 2 # Comments: 0",
+    "url": "https://www.tomshardware.com/software/windows/microsoft-rewrites-xbox-pc-app-in-rust-cutting-start-up-time-to-1-7-seconds-and-ram-usage-by-up-to-70-percent-experimental-preview-build-now-live-for-xbox-insiders-to-begin-testing",
+    "published": "Tue, 15 Dec 2026 12:33:28 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Using a \"chaos loop\" to harden the Claude Docs launch",
+    "summary": "Article URL: https://claude.dev/blog/chaos-loop-claude-docs-launch/ Comments URL: https://news.ycombinator.com/item?id=50900138 Points: 1 # Comments: 0",
+    "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch/",
+    "published": "Tue, 15 Dec 2026 02:25:53 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Google suspends work with AI data labeling startup Mercor",
+    "summary": "Article URL: https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/ Comments URL: https://news.ycombinator.com/item?id=50897796 Points: 31 # Comments: 0",
+    "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+    "published": "Mon, 14 Dec 2026 21:58:06 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-17"
+  },
+  {
     "source": "V2EX",
-    "title": "家里给了 20 万创业，我抽点福利给 v 友",
-    "summary": "楼主今年大学毕业，毕业以后就一直在玩。家里条件还不错，没什么经济压力，本来想着先玩两个月，一不留神都快过年了。 想想总这样也不是个事，就跟家里商量了下，想自己搞点项目。给家里要了 20 万，让我先试试水。 经常在站里看到托管和一些代开 AI 的业务，自己也在高强度用 AI，所以想做一下这方面的尝试，家里在日本有些物业，平时也在收租，刚好有地方闲着，放机器倒是挺方便的。我就琢磨，能不能在那边拉一些家宽，买一批 Mac mini 放过去，我负责托管，租给有需要的人远程用。 家里收房租，我收电脑租金，四舍五入也算子承父业了。 先说抽啥，怕有人以为抽 20 万。 这次拿两",
-    "url": "https://www.v2ex.com/t/1265201",
-    "published": 1797407119,
+    "title": "美团外卖的抽成真的很高吗",
+    "summary": "外卖商家们抱怨抽成高，骑手的单价也低，美团应该也裁了那么多开发，怎么没见到抽成变低呢？ 我有个很不成熟的想法， 搞一个“去中心化”的外卖平台怎么样，当然这里的去中心化 不是真的去中心化，点外卖的过程肯定会需要第三方的介入维护双边利益。 其实我觉得有很多个点阻碍这个事情 第三方谁去当，谁去维护双边利益。 （zf 介入？） 服务器谁去出，总不会每个商家都搞一个公网 ip 把 怎么避免屠龙少年终成龙 (当然估计屠不了龙 别骂我太天真啊。 我只是从网上看到 一个视频， 顾客付 270，商家到手 210，骑手 7. 就在现在这种经济条件下 抽成这么高，骑手的利益还不能得",
+    "url": "https://www.v2ex.com/t/1265323",
+    "published": 1797439353,
     "lang": "zh",
     "type": "community",
     "fetchedAt": "2026-12-17",
     "meta": {
-      "replies": 273,
-      "node": "推广"
+      "replies": 48,
+      "node": "创业组队"
     }
   },
   {
@@ -453,8 +663,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-17",
     "meta": {
-      "stars": 19983,
-      "forks": 3592,
+      "stars": 22684,
+      "forks": 4084,
       "language": "Python",
       "createdDaysAgo": 2
     }
@@ -469,8 +679,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-17",
     "meta": {
-      "stars": 3311,
-      "forks": 477,
+      "stars": 4050,
+      "forks": 580,
       "language": "JavaScript",
       "createdDaysAgo": 2
     }
@@ -485,8 +695,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-17",
     "meta": {
-      "stars": 3218,
-      "forks": 246,
+      "stars": 3669,
+      "forks": 257,
       "language": "Python",
       "createdDaysAgo": 6
     }
@@ -501,25 +711,9 @@
     "type": "signal",
     "fetchedAt": "2026-12-17",
     "meta": {
-      "stars": 2279,
+      "stars": 2309,
       "forks": 31,
       "language": null,
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "petergpt/cpp-3d-styles",
-    "summary": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-    "url": "https://github.com/petergpt/cpp-3d-styles",
-    "published": "2026-12-11T16:31:45Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-17",
-    "meta": {
-      "stars": 2124,
-      "forks": 275,
-      "language": "C++",
       "createdDaysAgo": 5
     }
   }
