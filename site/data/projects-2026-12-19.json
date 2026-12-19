@@ -386,15 +386,8 @@
         "fetchedAt": "2026-12-19",
         "website": {
           "website": "https://deepseek.com",
-          "emails": [
-            "service@deepseek.com",
-            "security@deepseek.com"
-          ],
-          "socials": {
-            "twitter": "deepseek_ai",
-            "github": "deepseek-ai",
-            "wechat": "Tooltip"
-          },
+          "emails": [],
+          "socials": {},
           "careerPage": null,
           "jobListings": []
         },
@@ -468,7 +461,7 @@
           "emails": [],
           "socials": {
             "twitter": "tinytechfox",
-            "linkedin": "jkraus23"
+            "linkedin": "heisgroot"
           },
           "careerPage": "https://buildhop.io/careers",
           "jobListings": []
@@ -4128,7 +4121,7 @@
             "info@latitudemedia.com"
           ],
           "socials": {
-            "twitter": "_LatitudeMedia",
+            "twitter": "intent",
             "linkedin": "latitude-media-inc"
           },
           "careerPage": null,

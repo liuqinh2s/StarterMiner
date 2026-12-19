@@ -1,6 +1,16 @@
 [
   {
     "source": "少数派",
+    "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+    "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ... 查看全文",
+    "url": "https://sspai.com/post/121048",
+    "published": "Sat, 19 Dec 2026 21:00:00 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "少数派",
     "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
     "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
     "url": "https://sspai.com/prime/story/inside-release-notes-261218",
@@ -151,6 +161,16 @@
   },
   {
     "source": "TechCrunch",
+    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+    "summary": "NYC passed a separate ban on December 12.",
+    "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+    "published": "Sat, 19 Dec 2026 21:26:42 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "TechCrunch",
     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
@@ -195,16 +215,6 @@
     "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
     "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
     "published": "Thu, 17 Dec 2026 20:58:38 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-19"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-    "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "published": "Thu, 17 Dec 2026 18:29:37 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-19"
@@ -431,6 +441,16 @@
   },
   {
     "source": "The Verge",
+    "title": "Of course AI can’t make GTA VI",
+    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+    "published": "2026-12-19T09:00:00-05:00",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "The Verge",
     "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
     "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
     "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
@@ -460,32 +480,194 @@
     "fetchedAt": "2026-12-19"
   },
   {
-    "source": "微博",
-    "title": "#特朗普说芯片产自中国台湾#",
-    "summary": "",
-    "url": "https://s.weibo.com/weibo?q=%23特朗普说芯片产自中国台湾%23",
-    "published": "2026-12-19",
-    "lang": "zh",
+    "source": "Hacker News",
+    "title": "Show HN: Just Lock In – startup ideas from real complaints",
+    "summary": "Every week, Just Lock In reads the posts where people complain about the same problem over and over, and turns them into 20 startup ideas. Each idea shows the posts behind it, who's already building it (including YC companies), and a demand score. Comments URL: https://news.ycombinator.com/item?id=50968778 Points: 2 # Comments: 1",
+    "url": "https://justlock.in",
+    "published": "Sat, 19 Dec 2026 19:08:09 +0000",
+    "lang": "en",
     "type": "news",
-    "fetchedAt": "2026-12-19",
-    "meta": {
-      "hotValue": 266685,
-      "rank": 28
-    }
+    "fetchedAt": "2026-12-19"
   },
   {
-    "source": "V2EX",
-    "title": "agent 开发就跟最开始的提示词工程一样搞笑",
-    "summary": "RT,大模型发展这么快这种快餐职业真的能长久吗",
-    "url": "https://www.v2ex.com/t/1265837",
-    "published": 1797613198,
-    "lang": "zh",
-    "type": "community",
-    "fetchedAt": "2026-12-19",
-    "meta": {
-      "replies": 15,
-      "node": "程序员"
-    }
+    "source": "Hacker News",
+    "title": "Show HN: Total Submission – macOS app for funding applications and creative jobs",
+    "summary": "Article URL: https://github.com/dbspin/total-submission Comments URL: https://news.ycombinator.com/item?id=50963817 Points: 1 # Comments: 2",
+    "url": "https://github.com/dbspin/total-submission",
+    "published": "Sat, 19 Dec 2026 10:53:16 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Every Motorola 27 is unlocked, GrapheneOS installable at launch in early 2027",
+    "summary": "Article URL: https://grapheneos.social/@GrapheneOS/117809974755322940 Comments URL: https://news.ycombinator.com/item?id=50962793 Points: 8 # Comments: 1",
+    "url": "https://grapheneos.social/@GrapheneOS/117809974755322940",
+    "published": "Sat, 19 Dec 2026 08:02:43 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Janus battery-swap system for electric semi trucks gets government funding",
+    "summary": "Article URL: https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/ Comments URL: https://news.ycombinator.com/item?id=50957519 Points: 1 # Comments: 0",
+    "url": "https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/",
+    "published": "Fri, 18 Dec 2026 21:25:09 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Free launch-stack apps for agents (status, analytics, chat, docs)",
+    "summary": "Article URL: https://vortexzero.com/ Comments URL: https://news.ycombinator.com/item?id=50956211 Points: 1 # Comments: 0",
+    "url": "https://vortexzero.com/",
+    "published": "Fri, 18 Dec 2026 19:28:55 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Business valuation for a pre-revenue startup?",
+    "summary": "I have a pre-revenue startup with a working product and existing demand in the market but so far no revenue, how does one value my business? Which method is best in this case? - Asset? - income? - or market based? Comments URL: https://news.ycombinator.com/item?id=50955252 Points: 1 # Comments: 1",
+    "url": "https://news.ycombinator.com/item?id=50955252",
+    "published": "Fri, 18 Dec 2026 18:22:57 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "We gave an AI agent $200 and told it to market our launch",
+    "summary": "Article URL: https://stack-marketing-agent.sites.devstack.run/?src=hn Comments URL: https://news.ycombinator.com/item?id=50952615 Points: 1 # Comments: 1",
+    "url": "https://stack-marketing-agent.sites.devstack.run/?src=hn",
+    "published": "Fri, 18 Dec 2026 15:17:51 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+    "summary": "Article URL: https://valuationvertigo.com Comments URL: https://news.ycombinator.com/item?id=50949528 Points: 14 # Comments: 3",
+    "url": "https://valuationvertigo.com",
+    "published": "Fri, 18 Dec 2026 10:33:35 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Binance lays out post-quantum plan with wallet migration and $10M funding",
+    "summary": "Article URL: https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008 Comments URL: https://news.ycombinator.com/item?id=50946885 Points: 2 # Comments: 0",
+    "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+    "published": "Fri, 18 Dec 2026 04:15:21 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Danish police seize seven reindeer from van and launch search for owner",
+    "summary": "Article URL: https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner Comments URL: https://news.ycombinator.com/item?id=50945110 Points: 8 # Comments: 1",
+    "url": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
+    "published": "Fri, 18 Dec 2026 00:14:19 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Introduction to the Creative Commons Launch party – 25 years ago [video]",
+    "summary": "Article URL: https://www.youtube.com/watch?v=G9Ejt-ql9ZY&list=PLARBUG6oUxIc&index=1 Comments URL: https://news.ycombinator.com/item?id=50938362 Points: 1 # Comments: 1",
+    "url": "https://www.youtube.com/watch?v=G9Ejt-ql9ZY&list=PLARBUG6oUxIc&index=1",
+    "published": "Thu, 17 Dec 2026 16:34:09 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Databricks valued at $236B in strategic funding round",
+    "summary": "Article URL: https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50936960 Points: 1 # Comments: 0",
+    "url": "https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/",
+    "published": "Thu, 17 Dec 2026 15:13:47 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "ESA member states approve 1% of funding required for human spaceflight program",
+    "summary": "Article URL: https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/ Comments URL: https://news.ycombinator.com/item?id=50936237 Points: 5 # Comments: 1",
+    "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+    "published": "Thu, 17 Dec 2026 14:28:31 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "The satellite launch market is broken–how might we fix it?",
+    "summary": "Article URL: https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/ Comments URL: https://news.ycombinator.com/item?id=50934200 Points: 1 # Comments: 0",
+    "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+    "published": "Thu, 17 Dec 2026 11:27:25 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: My coding agents launch from tasks with full context (no signup)",
+    "summary": "No sign-up, on karea.app I started off setting up a Claude Code plugin that used my Macbook's Reminders app as a task manager, but with in-Claude UI. Worked for a few weeks, then I got tired of the bad UI and craved a richer experience that also helped me with my work tasks' context management. Each new session only had the codebase. I'd completely forgotten about the decisions from last week or the solutions we started and dropped. Which meant a constant explanation that drained me even with Wi",
+    "url": "https://karea.app",
+    "published": "Thu, 17 Dec 2026 09:59:01 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "CC Launch: Aaron Swartz (25 years ago today) [video]",
+    "summary": "Article URL: https://www.youtube.com/watch?v=s28haUNGQbM Comments URL: https://news.ycombinator.com/item?id=50928083 Points: 1 # Comments: 0",
+    "url": "https://www.youtube.com/watch?v=s28haUNGQbM",
+    "published": "Wed, 16 Dec 2026 23:54:41 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Something Borrowed, Something 87K Files on a Startup CDN",
+    "summary": "Article URL: https://www.nonnobis.io/mostest Comments URL: https://news.ycombinator.com/item?id=50927284 Points: 6 # Comments: 0",
+    "url": "https://www.nonnobis.io/mostest",
+    "published": "Wed, 16 Dec 2026 22:34:17 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Reviews of your startup unlock when you write one for another founder",
+    "summary": "Hi HN, I'm Marc. I run Try My Startup, a site where founders post early startups and other founders review them. Sign-ups have been going fine, but hardly anyone reviews. Most people post their startup, wait for reviews to come in, and never write one. Of the 114 reviews on the site today, lots have been written by me, so that founders feel the site is valuable right away, without having to wait a few hours for a first review. So yesterday I made reviews locked. When someone reviews your startup",
+    "url": "https://trymystartup.com",
+    "published": "Wed, 16 Dec 2026 21:19:44 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Chinese Startup Builds AI Micro-Models for 2G Phones",
+    "summary": "Article URL: https://spectrum.ieee.org/tiny-ai-models-china-startup Comments URL: https://news.ycombinator.com/item?id=50922132 Points: 2 # Comments: 0",
+    "url": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
+    "published": "Wed, 16 Dec 2026 16:46:12 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-19"
   },
   {
     "source": "GitHub新星",
@@ -497,8 +679,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-19",
     "meta": {
-      "stars": 32166,
-      "forks": 5541,
+      "stars": 33726,
+      "forks": 5759,
       "language": "Python",
       "createdDaysAgo": 4
     }
