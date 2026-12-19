@@ -71,30 +71,30 @@
   },
   {
     "source": "钛媒体",
-    "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
-    "summary": "何谓AI汽车，有了新的答案",
-    "url": "https://www.tmtpost.com/8246158.html",
-    "published": "Sat, 19 Dec 2026 11:18:48 +0800",
+    "title": "具身公司的城墙会被大模型“冲垮”吗？",
+    "summary": "具身智能提前开始“大逃杀”？",
+    "url": "https://www.tmtpost.com/8246190.html",
+    "published": "Sat, 19 Dec 2026 17:20:11 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-19"
   },
   {
     "source": "钛媒体",
-    "title": "视频大模型，一年跑进决赛圈",
-    "summary": "最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场",
-    "url": "https://www.tmtpost.com/8245860.html",
-    "published": "Fri, 18 Dec 2026 19:31:26 +0800",
+    "title": "人形机器人跑一场马拉松，能改进技术上千项",
+    "summary": "人形机器人跑一场马拉松，能改进技术上千项",
+    "url": "https://www.tmtpost.com/8246636.html",
+    "published": "Sat, 19 Dec 2026 15:55:38 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-19"
   },
   {
     "source": "钛媒体",
-    "title": "安踏与体育总局冬运中心续约；坦博尔正式登陆港交所；启承资本领投Bedsure母公司尚佰环球｜消研所周报",
-    "summary": "雅诗兰黛集团与上海市皮肤病医院联合创新实验室正式揭牌；THE NORTH FACE「新年开新路：北面羊年探索系列」活动于上海启幕。",
-    "url": "https://www.tmtpost.com/8245914.html",
-    "published": "Fri, 18 Dec 2026 18:27:11 +0800",
+    "title": "【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
+    "summary": "（12月14日~12月20日）千问办公“应用”上线，首批上架20款SaaS软件；Anthropic为数据中心出租方分担利息；Meta计划于2027年上半年推出其Muse助手的企业版",
+    "url": "https://www.tmtpost.com/8246516.html",
+    "published": "Sat, 19 Dec 2026 15:25:07 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-19"
@@ -460,6 +460,34 @@
     "fetchedAt": "2026-12-19"
   },
   {
+    "source": "微博",
+    "title": "#特朗普说芯片产自中国台湾#",
+    "summary": "",
+    "url": "https://s.weibo.com/weibo?q=%23特朗普说芯片产自中国台湾%23",
+    "published": "2026-12-19",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-19",
+    "meta": {
+      "hotValue": 266685,
+      "rank": 28
+    }
+  },
+  {
+    "source": "V2EX",
+    "title": "agent 开发就跟最开始的提示词工程一样搞笑",
+    "summary": "RT,大模型发展这么快这种快餐职业真的能长久吗",
+    "url": "https://www.v2ex.com/t/1265837",
+    "published": 1797613198,
+    "lang": "zh",
+    "type": "community",
+    "fetchedAt": "2026-12-19",
+    "meta": {
+      "replies": 15,
+      "node": "程序员"
+    }
+  },
+  {
     "source": "GitHub新星",
     "title": "walidboulanouar/freefall",
     "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
@@ -469,8 +497,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-19",
     "meta": {
-      "stars": 31116,
-      "forks": 5397,
+      "stars": 32166,
+      "forks": 5541,
       "language": "Python",
       "createdDaysAgo": 4
     }
