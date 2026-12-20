@@ -81,6 +81,16 @@
   },
   {
     "source": "钛媒体",
+    "title": "“不务正业”曾毓群：电池之外又造了一个千亿帝国",
+    "summary": "宁王啥都做：矿业、设备、材料、整车、AI算力、具身智能、核电......",
+    "url": "https://www.tmtpost.com/8246981.html",
+    "published": "Sun, 20 Dec 2026 14:23:33 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-20"
+  },
+  {
+    "source": "钛媒体",
     "title": "卖算力的地平线，开始反思算力崇拜了",
     "summary": "地平线宣布调整芯片算力标注口径，在反思行业过度营销的同时，余凯正试图寻找新的评价标准。",
     "url": "https://www.tmtpost.com/8246814.html",
@@ -95,16 +105,6 @@
     "summary": "美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。PJM警告数据中心接入限制，亚马逊推960兆瓦SMR核电。OpenAI安全汇报线回调，Codex研究决策增16倍、监督识别率不足，GPT-Live-1.2进入实时视频协作。谷歌AI摘要关闭权争议与Alphabet自由现金流转负。",
     "url": "https://www.tmtpost.com/8246828.html",
     "published": "Sun, 20 Dec 2026 09:11:10 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-20"
-  },
-  {
-    "source": "钛媒体",
-    "title": "具身公司的城墙会被大模型“冲垮”吗？",
-    "summary": "具身智能提前开始“大逃杀”？",
-    "url": "https://www.tmtpost.com/8246190.html",
-    "published": "Sat, 19 Dec 2026 17:20:11 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-20"
@@ -480,6 +480,34 @@
     "fetchedAt": "2026-12-20"
   },
   {
+    "source": "V2EX",
+    "title": "Anthropic 一出事，站里都静悄悄？",
+    "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明： - 他们早在 6 月就悄悄削弱了付费用户使用的 Claude，却没告诉任何人（“在用户毫不知情的情况下触发安全防护机制，是错误的选择”） - 自 Fable 5.2 以来，他们一直在故意降低面向公众",
+    "url": "https://www.v2ex.com/t/1266041",
+    "published": 1797745032,
+    "lang": "zh",
+    "type": "community",
+    "fetchedAt": "2026-12-20",
+    "meta": {
+      "replies": 52,
+      "node": "Claude"
+    }
+  },
+  {
+    "source": "V2EX",
+    "title": "90 年老登程序员，有个产品想法未经市场检验，各位是否可给建议听听看？",
+    "summary": "想法： 做一款 IM 原生 IM 常规哪种 a-b 一对一会话聊天，群聊。再接入企微搞个外挂之类的聚合到 IM 上，可以理解为一个客服可以聊 N 个企微账号，单聊、群聊、群发这种，当然企微常规功能都搞上。搞个 saas 产品，给位你们觉得这个想法会不会有用户买单？愿意倾听各位的见解。",
+    "url": "https://www.v2ex.com/t/1266045",
+    "published": 1797746916,
+    "lang": "zh",
+    "type": "community",
+    "fetchedAt": "2026-12-20",
+    "meta": {
+      "replies": 16,
+      "node": "奇思妙想"
+    }
+  },
+  {
     "source": "GitHub新星",
     "title": "walidboulanouar/freefall",
     "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
@@ -489,8 +517,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-20",
     "meta": {
-      "stars": 34162,
-      "forks": 5828,
+      "stars": 34955,
+      "forks": 5958,
       "language": "Python",
       "createdDaysAgo": 5
     }
