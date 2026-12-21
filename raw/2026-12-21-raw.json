@@ -140,41 +140,21 @@
     "fetchedAt": "2026-12-21"
   },
   {
-    "source": "爱范儿",
-    "title": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
-    "summary": "· 《GTA VI》成为美国历史上首发规模最大的游戏 · 保时捷 CEO：911 永远不会推出纯电版 · 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "url": "https://www.ifanr.com/1702325?utm_source=rss&utm_medium=rss&utm_campaign",
-    "published": "Fri, 18 Dec 2026 00:30:11 +0000",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-21"
-  },
-  {
     "source": "TechCrunch",
-    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
-    "summary": "NYC passed a separate ban on December 12.",
-    "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-    "published": "Sat, 19 Dec 2026 21:26:42 +0000",
+    "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+    "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+    "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+    "published": "Mon, 21 Dec 2026 21:41:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-21"
   },
   {
     "source": "TechCrunch",
-    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "published": "Fri, 18 Dec 2026 22:19:44 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-21"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-    "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-    "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-    "published": "Fri, 18 Dec 2026 19:29:10 +0000",
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "published": "Mon, 21 Dec 2026 17:00:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-21"
@@ -421,26 +401,13 @@
   },
   {
     "source": "The Verge",
-    "title": "Of course AI can’t make GTA VI",
-    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
-    "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "published": "2026-12-19T09:00:00-05:00",
+    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
+    "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "published": "2026-12-21T16:42:20-05:00",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-21"
-  },
-  {
-    "source": "B站",
-    "title": "美国管制AI芯片出口有何影响",
-    "summary": "",
-    "url": "https://search.bilibili.com/all?keyword=美国管制AI芯片出口有何影响",
-    "published": "2026-12-21",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-21",
-    "meta": {
-      "hotValue": 288083
-    }
   },
   {
     "source": "V2EX",
@@ -452,7 +419,7 @@
     "type": "community",
     "fetchedAt": "2026-12-21",
     "meta": {
-      "replies": 77,
+      "replies": 98,
       "node": "分享创造"
     }
   },
@@ -466,8 +433,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-21",
     "meta": {
-      "stars": 37443,
-      "forks": 6316,
+      "stars": 38476,
+      "forks": 6484,
       "language": "Python",
       "createdDaysAgo": 6
     }
