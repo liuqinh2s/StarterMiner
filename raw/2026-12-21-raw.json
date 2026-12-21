@@ -31,6 +31,16 @@
   },
   {
     "source": "创业邦",
+    "title": "珠海科技产业集团增资71亿",
+    "summary": "天眼查App显示，近日，珠海科技产业集团有限公司发生工商变更，新增珠海市人民政府国有资产监督管理委员会为股东，同时，注册资本由500亿元人民币增至约571.03亿元人民币，增幅约14.21%。 该公司成立于2025年5月，法定代表人为郭瑾，经营范围含自有资金投资的资产管理服务、新兴能源技术研发、集成电路芯片设计及服务、半导体器件专用设备制造、人工智能硬件销售等。 股权穿透图显示，该公司现由珠海华发集团有限公司、珠海格力集团有限公司、珠海市国资委分别持股约52.54%、46.84%、0.62%。",
+    "url": "https://www.cyzone.cn/article/857961.html",
+    "published": "Mon, 21 Dec 2026 07:36:01 GMT",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-21"
+  },
+  {
+    "source": "创业邦",
     "title": "兰州蓝星纤维再招重整投资人",
     "summary": "12月12日，兰州蓝星纤维有限公司管理人发布第二轮公开招募重整投资人公告，报名截止2026年12月26日18时。公告称，首轮招募10月22日启动、11月23日18时截止，其间虽有部分意向投资人报名并洽谈，但截至截止日，未有同时符合规定条件并足额缴纳保证金的合格意向投资人。 按首轮公告，保证金2000万元须在报名时缴纳，未缴纳的报名材料不予审查，尽职调查须经初审合格后开展；资格条件含“承诺依法妥善安置债务人职工”。 天眼查App显示，该公司注册资本8.625亿元、已实缴，2025年年报参保人数208人，由蓝星纤维（北京）有限公司100%持股。公告披露，公司自2023年12月起停产，持续经营假设下总资产评估值4.25亿元，2000万元保证金约为注册资本的2.3%、评估值的4.7%。 按公告，资格条件与保证金须同时满足，两项均在尽职调查之前；公告未披露首轮报名方数量及其未满足的具体条件。",
     "url": "https://www.cyzone.cn/article/857191.html",
@@ -91,40 +101,20 @@
   },
   {
     "source": "钛媒体",
-    "title": "通用大模型吞噬一切，这次轮到世界模型了",
-    "summary": "每一个处在产业黄昏的人，都曾相信自己不可替代。",
-    "url": "https://www.tmtpost.com/8247606.html",
-    "published": "Mon, 21 Dec 2026 10:44:37 +0800",
+    "title": "低价大模型，正在吃掉批量任务市场",
+    "summary": "不再比拼 “最强”：低价长上下文模型重塑企业 AI 采购逻辑。",
+    "url": "https://www.tmtpost.com/8247605.html",
+    "published": "Mon, 21 Dec 2026 18:27:11 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-21"
   },
   {
     "source": "钛媒体",
-    "title": "火箭公司买卫星公司，卫星公司买火箭公司",
-    "summary": "商业航天的尽头，都是SpaceX吗?",
-    "url": "https://www.tmtpost.com/8247349.html",
-    "published": "Mon, 21 Dec 2026 09:39:00 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-21"
-  },
-  {
-    "source": "钛媒体",
-    "title": "具身寒冬“画饼”指南",
-    "summary": "大模型来了，旧故事失灵了。",
-    "url": "https://www.tmtpost.com/8247348.html",
-    "published": "Mon, 21 Dec 2026 09:29:12 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-21"
-  },
-  {
-    "source": "钛媒体",
-    "title": "Edge AI Daily 早报（12月21日）",
-    "summary": "美国参议院推进芯片出口管制并纳入AI Overwatch等法案文本，英伟达面临结构性政策风险；Anthropic限制外部预训练研究与英伟达开源立场冲突，MITNC许可证将Anthropic排除，开源边界重写；谷歌重做Gemini模型入口，苹果为Siri补智能体大脑并延续产品核心战略；OpenAI智能体决策量激增而人类监督准确率仅51%，GPT-6.3 Astra安全边界退步，BSD证明仍待验证；印度拟限制儿童算法推荐，微软收紧驱动签名。",
-    "url": "https://www.tmtpost.com/8247253.html",
-    "published": "Mon, 21 Dec 2026 08:34:47 +0800",
+    "title": "2027，中国互联网巨头集体二次创业",
+    "summary": "2027年，资本市场会为哪一种创业买单？",
+    "url": "https://www.tmtpost.com/8247882.html",
+    "published": "Mon, 21 Dec 2026 18:18:32 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-21"
@@ -160,26 +150,6 @@
     "fetchedAt": "2026-12-21"
   },
   {
-    "source": "爱范儿",
-    "title": "英伟达芯片一年被偷两次，13 亿大劫案比《GTA》还魔幻",
-    "summary": "真·抢显卡 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "url": "https://www.ifanr.com/1702191?utm_source=rss&utm_medium=rss&utm_campaign",
-    "published": "Thu, 17 Dec 2026 06:16:15 +0000",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-21"
-  },
-  {
-    "source": "爱范儿",
-    "title": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
-    "summary": "拆掉「数据围墙」，具身智能才算走出手工作坊 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "url": "https://www.ifanr.com/1702040?utm_source=rss&utm_medium=rss&utm_campaign",
-    "published": "Thu, 17 Dec 2026 03:00:46 +0000",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-21"
-  },
-  {
     "source": "TechCrunch",
     "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
     "summary": "NYC passed a separate ban on December 12.",
@@ -205,6 +175,56 @@
     "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
     "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
     "published": "Fri, 18 Dec 2026 19:29:10 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-21"
+  },
+  {
+    "source": "TechNode",
+    "title": "BYD’s Denza Z electric supercar to launch in China this month after setting Nürburgring record",
+    "summary": "BYD’s premium brand Denza will launch its Z electric supercar in China by the end of December, following a record-breaking lap at Germany’s Nürburgring Nordschleife. The car is available for pre-order in three variants, priced between RMB 680,000 and RMB 1.18 million (around $97,000 to $169,000). The track-focused Denza Z Racing completed the circuit in […]",
+    "url": "https://technode.com/2026/12/21/byds-denza-z-electric-supercar-to-launch-in-china-this-month-after-setting-nurburgring-record/",
+    "published": "Mon, 21 Dec 2026 07:51:33 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-21"
+  },
+  {
+    "source": "TechNode",
+    "title": "Moonshot AI reportedly begins testing Kimi K3.2 Flash with 1 million-token context window",
+    "summary": "Moonshot AI has reportedly begun testing Kimi K3.2 Flash, its first Flash-series AI model, with a small group of early users, according to information shared by tech tipster @lyraxana on X. The model is said to retain a 1 million-token context window while supporting image and video processing alongside reasoning capabilities. The tipster previously claimed […]",
+    "url": "https://technode.com/2026/12/21/moonshot-ai-reportedly-begins-testing-kimi-k3-2-flash-with-1-million-token-context-window/",
+    "published": "Mon, 21 Dec 2026 07:51:17 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-21"
+  },
+  {
+    "source": "TechNode",
+    "title": "DeepSeek reveals it processes over 100 trillion tokens daily in new research paper",
+    "summary": "DeepSeek processes more than 100 trillion tokens a day and stores roughly one exbibyte (1.15 million terabytes) of data across its computing infrastructure, according to a newly published technical paper detailing its distributed file system, 3FS. The Chinese AI startup said over 10% of its inference requests involve contexts exceeding 150,000 tokens. To handle increasingly […]",
+    "url": "https://technode.com/2026/12/21/deepseek-reveals-it-processes-over-100-trillion-tokens-daily-in-new-research-paper/",
+    "published": "Mon, 21 Dec 2026 07:50:34 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-21"
+  },
+  {
+    "source": "TechNode",
+    "title": "Huayi Quantum raises hundreds of millions of yuan for trapped-ion quantum computers",
+    "summary": "Beijing-based quantum computing startup Huayi Quantum has raised hundreds of millions of yuan in a Series B funding round jointly led by Shenzhen Capital Group and Huakong Fund, the company announced Monday. The round attracted investors including IDG Capital, CDH Investments, and TCL Venture Capital, while existing backers including Legend Capital also participated. Huayi Quantum […]",
+    "url": "https://technode.com/2026/12/21/huayi-quantum-raises-hundreds-of-millions-of-yuan-for-trapped-ion-quantum-computers/",
+    "published": "Mon, 21 Dec 2026 07:49:53 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-21"
+  },
+  {
+    "source": "TechNode",
+    "title": "DingTalk founder Chen Hang sets up two AI companies after stepping down as CEO",
+    "summary": "Chen Hang, founder of Alibaba’s workplace collaboration platform DingTalk, has established two new companies in Hangzhou, six months after stepping down as DingTalk’s CEO. The two companies, both operating under the Chinese name Shuicu Fenzi, were registered on October 16 and December 16 in Hangzhou’s Yuhang district. Corporate records list Chen as their controlling shareholder […]",
+    "url": "https://technode.com/2026/12/21/dingtalk-founder-chen-hang-sets-up-two-ai-companies-after-stepping-down-as-ceo/",
+    "published": "Mon, 21 Dec 2026 07:49:11 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-21"
@@ -400,36 +420,6 @@
     "fetchedAt": "2026-12-21"
   },
   {
-    "source": "TechNode",
-    "title": "Xiaomi launches Xiaomi 18 with dual 200MP Leica cameras, starting at RMB 5,499",
-    "summary": "Xiaomi launched its Xiaomi 18 smartphone in China on Thursday, bringing dual 200-megapixel Leica cameras and a 7,250mAh battery to its compact flagship. Sales began the same day, with prices starting at RMB 5,499 for 12GB of RAM and 256GB of storage. The camera system pairs a 200MP main sensor with a 200MP periscope telephoto […]",
-    "url": "https://technode.com/2026/12/11/xiaomi-launches-xiaomi-18-with-dual-200mp-leica-cameras-starting-at-rmb-5499/",
-    "published": "Fri, 11 Dec 2026 08:01:07 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-21"
-  },
-  {
-    "source": "TechNode",
-    "title": "Xiaomi launches AI Glasses Pro with 50MP camera, 4K video and eye tracking",
-    "summary": "Following smartphones, could AI glasses become the next major personal smart device? From photography and voice interaction to payments and health monitoring, manufacturers are adding more features to these lightweight devices in an effort to make them part of everyday life. On Thursday, Xiaomi unveiled the Xiaomi AI Glasses Pro, its second-generation AI glasses. Priced […]",
-    "url": "https://technode.com/2026/12/11/xiaomi-launches-ai-glasses-pro-with-50mp-camera-4k-video-and-eye-tracking/",
-    "published": "Fri, 11 Dec 2026 03:10:49 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-21"
-  },
-  {
-    "source": "TechNode",
-    "title": "DeepSeek reportedly targets $250 billion valuation in IPO planned for mid-2027",
-    "summary": "DeepSeek is seeking a valuation of around $250 billion for a planned Shanghai IPO and aims to submit its application by February 6, Reuters reported Thursday, citing people familiar with the matter. The Hangzhou-based AI developer could debut on Shanghai’s technology-focused STAR Market around mid-2027. The valuation and timetable remain under discussion, and DeepSeek did […]",
-    "url": "https://technode.com/2026/12/11/deepseek-reportedly-targets-250-billion-valuation-in-ipo-planned-for-mid-2027/",
-    "published": "Fri, 11 Dec 2026 02:55:26 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-21"
-  },
-  {
     "source": "The Verge",
     "title": "Of course AI can’t make GTA VI",
     "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
@@ -440,17 +430,30 @@
     "fetchedAt": "2026-12-21"
   },
   {
+    "source": "B站",
+    "title": "美国管制AI芯片出口有何影响",
+    "summary": "",
+    "url": "https://search.bilibili.com/all?keyword=美国管制AI芯片出口有何影响",
+    "published": "2026-12-21",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-21",
+    "meta": {
+      "hotValue": 288083
+    }
+  },
+  {
     "source": "V2EX",
-    "title": "Anthropic 一出事，站里都静悄悄？",
-    "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明： - 他们早在 6 月就悄悄削弱了付费用户使用的 Claude，却没告诉任何人（“在用户毫不知情的情况下触发安全防护机制，是错误的选择”） - 自 Fable 5.2 以来，他们一直在故意降低面向公众",
-    "url": "https://www.v2ex.com/t/1266041",
-    "published": 1797745032,
+    "title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
+    "summary": "**在线试写：[https://betterblueblue.github.io/blue-editor/](https://betterblueblue.github.io/blue-editor/)** 刚把官网做完，纯静态页面，托管在 GitHub Pages 上。不用下载，打开首页就能直接写点东西，试试一键排版、左右分屏，切换青瓷、笺纸、刊物、深靛、玄石、松烟 6 套皮肤。也可以看看文章在 375px 宽的公众号手机预览里长什么样，或者选段文字生成一张金句卡片。 觉得合适再下载，网站会自动识别你的系统。 --- 之前在 V 站一个讨论 Typora 的帖子里，随",
+    "url": "https://www.v2ex.com/t/1266141",
+    "published": 1797811850,
     "lang": "zh",
     "type": "community",
     "fetchedAt": "2026-12-21",
     "meta": {
       "replies": 77,
-      "node": "Claude"
+      "node": "分享创造"
     }
   },
   {
@@ -463,8 +466,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-21",
     "meta": {
-      "stars": 36596,
-      "forks": 6215,
+      "stars": 37443,
+      "forks": 6316,
       "language": "Python",
       "createdDaysAgo": 6
     }
