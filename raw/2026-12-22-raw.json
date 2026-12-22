@@ -1,6 +1,16 @@
 [
   {
     "source": "少数派",
+    "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+    "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
+    "url": "https://sspai.com/post/120416",
+    "published": "Tue, 22 Dec 2026 14:31:23 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "少数派",
     "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
     "summary": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账号换区施加频率限制 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
     "url": "https://sspai.com/post/121121",
@@ -91,10 +101,40 @@
   },
   {
     "source": "钛媒体",
-    "title": "【钛晨报】国家发改委加力“四稳”：郑栅洁与5家民企面对面；中国建立新药首发价格形成机制，新规将于明年1月1日起实施；美股2027年休市安排出炉",
-    "summary": "台积电拟开辟存储芯片代工新模式，布局3D DRAM与3D SRAM；OpenAI与Anthropic拟向企业出售未公开前沿AI模型访问权限，部分交易或达数亿美元；OpenAI被曝正为三星Galaxy手机开发“Hey ChatGPT”语音唤醒，拟打通5款原生应用；欧盟将审查英伟达130亿美元收购Hugging Face交易；证监会刘铁斌：构建行业人工智能应用健康生态，依法严打利用AI非法荐股等行为；12306辟谣积分年底清零",
-    "url": "https://www.tmtpost.com/8248578.html",
-    "published": "Tue, 22 Dec 2026 07:20:00 +0800",
+    "title": "雷军赶上AI大模型的末班车",
+    "summary": "罗福莉的模型，雷军的家底。",
+    "url": "https://www.tmtpost.com/8248849.html",
+    "published": "Tue, 22 Dec 2026 18:40:19 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "钛媒体",
+    "title": "刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万",
+    "summary": "AI从零设计RISC-V CPU！",
+    "url": "https://www.tmtpost.com/8248846.html",
+    "published": "Tue, 22 Dec 2026 18:40:16 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "钛媒体",
+    "title": "排队、拓店、融资之后，新鲜零食迎来长期考题",
+    "summary": "新在哪儿？难在哪儿？",
+    "url": "https://www.tmtpost.com/8249258.html",
+    "published": "Tue, 22 Dec 2026 18:40:01 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "爱范儿",
+    "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
+    "summary": "去掉减速器，让力变透明。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "url": "https://www.ifanr.com/1703599?utm_source=rss&utm_medium=rss&utm_campaign",
+    "published": "Tue, 22 Dec 2026 05:08:47 +0000",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-22"
@@ -120,16 +160,6 @@
     "fetchedAt": "2026-12-22"
   },
   {
-    "source": "爱范儿",
-    "title": "地平线公布新一代旗舰智驾芯片征程 7P，下一代 HSD 冲击千公里一次接管",
-    "summary": "地平线并不只想做汽车智驾。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "url": "https://www.ifanr.com/1702630?utm_source=rss&utm_medium=rss&utm_campaign",
-    "published": "Fri, 18 Dec 2026 13:57:09 +0000",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
     "source": "TechCrunch",
     "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
     "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
@@ -145,6 +175,66 @@
     "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
     "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
     "published": "Mon, 21 Dec 2026 17:00:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "TechNode",
+    "title": "Former Xiaomi executive Wang Teng’s sleep tech startup ISHO to make global debut at CES 2027",
+    "summary": "ISHO, the sleep technology startup founded by former Xiaomi executive Wang Teng, will make its international debut at CES 2027 in Las Vegas in January, marking its first step into overseas markets. The company launched its first products in China on October 29, including the ISHO Ring smart ring, the iFlow AI-powered temperature control system, […]",
+    "url": "https://technode.com/2026/12/22/former-xiaomi-executive-wang-tengs-sleep-tech-startup-isho-to-make-global-debut-at-ces-2027/",
+    "published": "Tue, 22 Dec 2026 06:51:55 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "TechNode",
+    "title": "Tencent opens Hy4.1 Flash beta, claiming better performance at one-twelfth the cost of Hy4",
+    "summary": "Tencent has opened applications for public beta testing of Hy4.1 Flash, a lightweight AI model that the company says slightly outperforms its flagship Hy4 on everyday office tasks at one-twelfth the cost. The latest addition to Tencent’s Hunyuan model family also delivers significant improvements over its predecessor, Hy4 Flash, on workplace productivity tasks, according to […]",
+    "url": "https://technode.com/2026/12/22/tencent-opens-hy4-1-flash-beta-claiming-better-performance-at-one-twelfth-the-cost-of-hy4/",
+    "published": "Tue, 22 Dec 2026 06:51:37 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "TechNode",
+    "title": "Dreame reportedly in funding talks with JD.com as robot vacuum shipments plunge",
+    "summary": "Chinese home appliance maker Dreame is in talks with e-commerce giant JD.com over a potential investment, Yicai reported Tuesday, citing multiple people familiar with the matter. JD.com is still weighing the investment, while Dreame previously confirmed to the publication that it was pursuing financing. The talks come as Dreame faces mounting financial pressure. Its robot […]",
+    "url": "https://technode.com/2026/12/22/dreame-reportedly-in-funding-talks-with-jd-com-as-robot-vacuum-shipments-plunge/",
+    "published": "Tue, 22 Dec 2026 06:50:38 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "TechNode",
+    "title": "Xiaohongshu to launch crowdfunding platform for hardware startups and indie games in January",
+    "summary": "Chinese lifestyle platform Xiaohongshu, also known as RedNote, plans to launch a crowdfunding service in January 2027, initially targeting consumer technology hardware, independent games, entertainment merchandise, and home design products, Sina Tech reported Tuesday. The platform will integrate crowdfunding campaigns directly into its social media posts, allowing users to access project details while browsing their […]",
+    "url": "https://technode.com/2026/12/22/xiaohongshu-to-launch-crowdfunding-platform-for-hardware-startups-and-indie-games-in-january/",
+    "published": "Tue, 22 Dec 2026 06:49:57 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "TechNode",
+    "title": "Moonshot AI launches Kimi K3.2 Flash with support for Huawei and Alibaba chips",
+    "summary": "Moonshot AI on Tuesday released Kimi K3.2 Flash, its first Flash-series model, with native image and video processing capabilities and a 1 million-token context window. The Chinese AI startup plans to release the model weights and offer API access in the coming weeks. The model has been optimized for inference on Chinese AI chips, including […]",
+    "url": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/",
+    "published": "Tue, 22 Dec 2026 06:49:23 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "TechNode",
+    "title": "China Mobile places $3.9 billion order for 52,000 AI chips, all from Huawei’s Ascend ecosystem",
+    "summary": "China’s domestic AI computing market has landed another major deal. On Monday, China Mobile’s second-batch centralized procurement of next-generation AI supernode equipment for 2026–2027 moved a step closer to completion. The procurement covers 52,160 AI accelerator cards, with a total value of around RMB 26.656 billion ($3.9 billion), excluding tax. All seven shortlisted suppliers are […]",
+    "url": "https://technode.com/2026/12/22/china-mobile-places-3-9-billion-order-for-52000-ai-chips-all-from-huaweis-ascend-ecosystem/",
+    "published": "Tue, 22 Dec 2026 06:20:12 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-22"
@@ -370,26 +460,6 @@
     "fetchedAt": "2026-12-22"
   },
   {
-    "source": "TechNode",
-    "title": "DJI expands into smart irrigation alongside new T120 agricultural drone",
-    "summary": "DJI Agriculture launched its T120 agricultural drone, a replenishment station and an SV smart irrigation system on Thursday. The station and irrigation equipment mark two new product categories for the business, extending its lineup beyond drones into ground-based farm operations. The T120 supports spraying, spreading and cargo transport, with an 87kg spraying capacity, a 150-liter […]",
-    "url": "https://technode.com/2026/12/11/dji-expands-into-smart-irrigation-alongside-new-t120-agricultural-drone/",
-    "published": "Fri, 11 Dec 2026 08:02:50 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "TechNode",
-    "title": "Huawei launches Pura X Max overseas, with Singapore sales starting in January",
-    "summary": "Huawei introduced its Pura X Max foldable to international markets at an Istanbul launch event on Thursday. In Singapore, the model with 12GB of RAM and 512GB of storage costs S$2,398, with preorders opening December 24 and retail sales beginning January 9, 2027. First released in China in April, the phone uses a wider design […]",
-    "url": "https://technode.com/2026/12/11/huawei-launches-pura-x-max-overseas-with-singapore-sales-starting-in-january/",
-    "published": "Fri, 11 Dec 2026 08:01:59 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
     "source": "The Verge",
     "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
     "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
@@ -398,6 +468,220 @@
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Amazon Teams Up with AI Personal Assistant Startup Instinct",
+    "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct Comments URL: https://news.ycombinator.com/item?id=50990999 Points: 2 # Comments: 0",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct",
+    "published": "Mon, 21 Dec 2026 14:23:21 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Startup.eu Names Legora's CEO European Founder of 2026",
+    "summary": "Article URL: https://www.startup.eu/blog/post/european-founder-of-2026 Comments URL: https://news.ycombinator.com/item?id=50988973 Points: 2 # Comments: 0",
+    "url": "https://www.startup.eu/blog/post/european-founder-of-2026",
+    "published": "Mon, 21 Dec 2026 11:14:31 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Quantum startup QuamCore raises $34M",
+    "summary": "Article URL: https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph Comments URL: https://news.ycombinator.com/item?id=50984336 Points: 3 # Comments: 0",
+    "url": "https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph",
+    "published": "Mon, 21 Dec 2026 02:11:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Ways to come up with startup ideas (Musk, Thiel, PG)",
+    "summary": "Article URL: https://twitter.com/brian_armstrong/status/2134411471450779679 Comments URL: https://news.ycombinator.com/item?id=50976491 Points: 1 # Comments: 1",
+    "url": "https://twitter.com/brian_armstrong/status/2134411471450779679",
+    "published": "Sun, 20 Dec 2026 13:06:51 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Oscar 1 Rode a Spy Satellite Launch into Orbit",
+    "summary": "Article URL: https://keeptrack.space/today-in-space-history/oscar-1-1961 Comments URL: https://news.ycombinator.com/item?id=50974583 Points: 1 # Comments: 0",
+    "url": "https://keeptrack.space/today-in-space-history/oscar-1-1961",
+    "published": "Sun, 20 Dec 2026 08:14:23 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Palo Alto Networks to acquire cyber startup Clutch Security in $500M deal",
+    "summary": "Article URL: https://www.calcalistech.com/ctechnews/article/46krmv61s Comments URL: https://news.ycombinator.com/item?id=50974562 Points: 1 # Comments: 1",
+    "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s",
+    "published": "Sun, 20 Dec 2026 08:11:05 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "16 Movies and TV series every startup founder should watch",
+    "summary": "Article URL: https://the-startup.com/posts/16-movies-and-tv-series-every-startup-founder-should-watch Comments URL: https://news.ycombinator.com/item?id=50974558 Points: 1 # Comments: 0",
+    "url": "https://the-startup.com/posts/16-movies-and-tv-series-every-startup-founder-should-watch",
+    "published": "Sun, 20 Dec 2026 08:10:10 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Mod to work with AI startup to seek battlefield lessons from Ukraine",
+    "summary": "Article URL: https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc Comments URL: https://news.ycombinator.com/item?id=50973921 Points: 2 # Comments: 1",
+    "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc",
+    "published": "Sun, 20 Dec 2026 06:08:36 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Just Lock In – startup ideas from real complaints",
+    "summary": "Every week, Just Lock In reads the posts where people complain about the same problem over and over, and turns them into 20 startup ideas. Each idea shows the posts behind it, who's already building it (including YC companies), and a demand score. Comments URL: https://news.ycombinator.com/item?id=50968778 Points: 2 # Comments: 1",
+    "url": "https://justlock.in",
+    "published": "Sat, 19 Dec 2026 19:08:09 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Total Submission – macOS app for funding applications and creative jobs",
+    "summary": "Article URL: https://github.com/dbspin/total-submission Comments URL: https://news.ycombinator.com/item?id=50963817 Points: 1 # Comments: 2",
+    "url": "https://github.com/dbspin/total-submission",
+    "published": "Sat, 19 Dec 2026 10:53:16 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Every Motorola 27 is unlocked, GrapheneOS installable at launch in early 2027",
+    "summary": "Article URL: https://grapheneos.social/@GrapheneOS/117809974755322940 Comments URL: https://news.ycombinator.com/item?id=50962793 Points: 9 # Comments: 1",
+    "url": "https://grapheneos.social/@GrapheneOS/117809974755322940",
+    "published": "Sat, 19 Dec 2026 08:02:43 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Janus battery-swap system for electric semi trucks gets government funding",
+    "summary": "Article URL: https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/ Comments URL: https://news.ycombinator.com/item?id=50957519 Points: 1 # Comments: 0",
+    "url": "https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/",
+    "published": "Fri, 18 Dec 2026 21:25:09 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Free launch-stack apps for agents (status, analytics, chat, docs)",
+    "summary": "Article URL: https://vortexzero.com/ Comments URL: https://news.ycombinator.com/item?id=50956211 Points: 1 # Comments: 0",
+    "url": "https://vortexzero.com/",
+    "published": "Fri, 18 Dec 2026 19:28:55 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Business valuation for a pre-revenue startup?",
+    "summary": "I have a pre-revenue startup with a working product and existing demand in the market but so far no revenue, how does one value my business? Which method is best in this case? - Asset? - income? - or market based? Comments URL: https://news.ycombinator.com/item?id=50955252 Points: 1 # Comments: 1",
+    "url": "https://news.ycombinator.com/item?id=50955252",
+    "published": "Fri, 18 Dec 2026 18:22:57 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "We gave an AI agent $200 and told it to market our launch",
+    "summary": "Article URL: https://stack-marketing-agent.sites.devstack.run/?src=hn Comments URL: https://news.ycombinator.com/item?id=50952615 Points: 1 # Comments: 1",
+    "url": "https://stack-marketing-agent.sites.devstack.run/?src=hn",
+    "published": "Fri, 18 Dec 2026 15:17:51 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+    "summary": "Article URL: https://valuationvertigo.com Comments URL: https://news.ycombinator.com/item?id=50949528 Points: 15 # Comments: 3",
+    "url": "https://valuationvertigo.com",
+    "published": "Fri, 18 Dec 2026 10:33:35 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Binance lays out post-quantum plan with wallet migration and $10M funding",
+    "summary": "Article URL: https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008 Comments URL: https://news.ycombinator.com/item?id=50946885 Points: 2 # Comments: 0",
+    "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+    "published": "Fri, 18 Dec 2026 04:15:21 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Danish police seize seven reindeer from van and launch search for owner",
+    "summary": "Article URL: https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner Comments URL: https://news.ycombinator.com/item?id=50945110 Points: 8 # Comments: 1",
+    "url": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
+    "published": "Fri, 18 Dec 2026 00:14:19 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Introduction to the Creative Commons Launch party – 25 years ago [video]",
+    "summary": "Article URL: https://www.youtube.com/watch?v=G9Ejt-ql9ZY&list=PLARBUG6oUxIc&index=1 Comments URL: https://news.ycombinator.com/item?id=50938362 Points: 1 # Comments: 1",
+    "url": "https://www.youtube.com/watch?v=G9Ejt-ql9ZY&list=PLARBUG6oUxIc&index=1",
+    "published": "Thu, 17 Dec 2026 16:34:09 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Databricks valued at $236B in strategic funding round",
+    "summary": "Article URL: https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50936960 Points: 1 # Comments: 0",
+    "url": "https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/",
+    "published": "Thu, 17 Dec 2026 15:13:47 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "微博",
+    "title": "#新能源汽车#",
+    "summary": "",
+    "url": "https://s.weibo.com/weibo?q=%23新能源汽车%23",
+    "published": "2026-12-22",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-22",
+    "meta": {
+      "hotValue": 909050,
+      "rank": 1
+    }
   },
   {
     "source": "V2EX",
@@ -409,22 +693,8 @@
     "type": "community",
     "fetchedAt": "2026-12-22",
     "meta": {
-      "replies": 82,
+      "replies": 119,
       "node": "程序员"
-    }
-  },
-  {
-    "source": "V2EX",
-    "title": "闲鱼买 AirPods Pro 3 遇假，感叹现在的造假水平之高。",
-    "summary": "除了东西是假的，其它全是真的，包括序列号。 ## 一、前言 我的 AirPods Pro2 让我不小心放洗衣机给洗了。还响，但没有质感了。所以打算换一个新的 pro3。 ## 二、闲鱼找货 现在闲鱼 pro3 价格大多在 1250 - 1110，找了半天，最终选定了一个 ￥1115 全新未拆封的。 包装序列号是 G5PXL4Q36J，11 月 27 日 激活的，我也查官网了，确实是这个日期，保修到 27 年 11 月。 这也是我判断它是否为真的重要判断依据。 平时，我自己也经常在闲鱼买卖东西，结果这次翻了，/苦笑 ## 三、货到验货 今天早上到的，",
-    "url": "https://www.v2ex.com/t/1266287",
-    "published": 1797832589,
-    "lang": "zh",
-    "type": "community",
-    "fetchedAt": "2026-12-22",
-    "meta": {
-      "replies": 67,
-      "node": "分享发现"
     }
   }
 ]
