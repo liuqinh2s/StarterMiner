@@ -101,6 +101,16 @@
   },
   {
     "source": "钛媒体",
+    "title": "中国智能硬件出海，如何从15万条评价里找到新生意？｜出海爆品先知",
+    "summary": "15万条亚马逊用户评价里，只有3条提到水面清洁。泳池机器人厂商为什么花了100多天验证这个需求？",
+    "url": "https://www.tmtpost.com/8249679.html",
+    "published": "Tue, 22 Dec 2026 20:32:25 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "钛媒体",
     "title": "雷军赶上AI大模型的末班车",
     "summary": "罗福莉的模型，雷军的家底。",
     "url": "https://www.tmtpost.com/8248849.html",
@@ -156,6 +166,16 @@
     "url": "https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign",
     "published": "Mon, 21 Dec 2026 00:39:48 +0000",
     "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-22"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "published": "Tue, 22 Dec 2026 21:13:30 +0000",
+    "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-22"
   },
@@ -460,227 +480,31 @@
     "fetchedAt": "2026-12-22"
   },
   {
-    "source": "The Verge",
-    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-    "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 […]",
-    "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-    "published": "2026-12-21T16:42:20-05:00",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Amazon Teams Up with AI Personal Assistant Startup Instinct",
-    "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct Comments URL: https://news.ycombinator.com/item?id=50990999 Points: 2 # Comments: 0",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct",
-    "published": "Mon, 21 Dec 2026 14:23:21 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Startup.eu Names Legora's CEO European Founder of 2026",
-    "summary": "Article URL: https://www.startup.eu/blog/post/european-founder-of-2026 Comments URL: https://news.ycombinator.com/item?id=50988973 Points: 2 # Comments: 0",
-    "url": "https://www.startup.eu/blog/post/european-founder-of-2026",
-    "published": "Mon, 21 Dec 2026 11:14:31 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Quantum startup QuamCore raises $34M",
-    "summary": "Article URL: https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph Comments URL: https://news.ycombinator.com/item?id=50984336 Points: 3 # Comments: 0",
-    "url": "https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph",
-    "published": "Mon, 21 Dec 2026 02:11:00 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Ways to come up with startup ideas (Musk, Thiel, PG)",
-    "summary": "Article URL: https://twitter.com/brian_armstrong/status/2134411471450779679 Comments URL: https://news.ycombinator.com/item?id=50976491 Points: 1 # Comments: 1",
-    "url": "https://twitter.com/brian_armstrong/status/2134411471450779679",
-    "published": "Sun, 20 Dec 2026 13:06:51 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Oscar 1 Rode a Spy Satellite Launch into Orbit",
-    "summary": "Article URL: https://keeptrack.space/today-in-space-history/oscar-1-1961 Comments URL: https://news.ycombinator.com/item?id=50974583 Points: 1 # Comments: 0",
-    "url": "https://keeptrack.space/today-in-space-history/oscar-1-1961",
-    "published": "Sun, 20 Dec 2026 08:14:23 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Palo Alto Networks to acquire cyber startup Clutch Security in $500M deal",
-    "summary": "Article URL: https://www.calcalistech.com/ctechnews/article/46krmv61s Comments URL: https://news.ycombinator.com/item?id=50974562 Points: 1 # Comments: 1",
-    "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s",
-    "published": "Sun, 20 Dec 2026 08:11:05 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "16 Movies and TV series every startup founder should watch",
-    "summary": "Article URL: https://the-startup.com/posts/16-movies-and-tv-series-every-startup-founder-should-watch Comments URL: https://news.ycombinator.com/item?id=50974558 Points: 1 # Comments: 0",
-    "url": "https://the-startup.com/posts/16-movies-and-tv-series-every-startup-founder-should-watch",
-    "published": "Sun, 20 Dec 2026 08:10:10 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Mod to work with AI startup to seek battlefield lessons from Ukraine",
-    "summary": "Article URL: https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc Comments URL: https://news.ycombinator.com/item?id=50973921 Points: 2 # Comments: 1",
-    "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc",
-    "published": "Sun, 20 Dec 2026 06:08:36 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Show HN: Just Lock In – startup ideas from real complaints",
-    "summary": "Every week, Just Lock In reads the posts where people complain about the same problem over and over, and turns them into 20 startup ideas. Each idea shows the posts behind it, who's already building it (including YC companies), and a demand score. Comments URL: https://news.ycombinator.com/item?id=50968778 Points: 2 # Comments: 1",
-    "url": "https://justlock.in",
-    "published": "Sat, 19 Dec 2026 19:08:09 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Show HN: Total Submission – macOS app for funding applications and creative jobs",
-    "summary": "Article URL: https://github.com/dbspin/total-submission Comments URL: https://news.ycombinator.com/item?id=50963817 Points: 1 # Comments: 2",
-    "url": "https://github.com/dbspin/total-submission",
-    "published": "Sat, 19 Dec 2026 10:53:16 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Every Motorola 27 is unlocked, GrapheneOS installable at launch in early 2027",
-    "summary": "Article URL: https://grapheneos.social/@GrapheneOS/117809974755322940 Comments URL: https://news.ycombinator.com/item?id=50962793 Points: 9 # Comments: 1",
-    "url": "https://grapheneos.social/@GrapheneOS/117809974755322940",
-    "published": "Sat, 19 Dec 2026 08:02:43 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Janus battery-swap system for electric semi trucks gets government funding",
-    "summary": "Article URL: https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/ Comments URL: https://news.ycombinator.com/item?id=50957519 Points: 1 # Comments: 0",
-    "url": "https://electrek.co/2026/12/18/janus-battery-swap-system-for-electric-semi-trucks-gets-government-funding/",
-    "published": "Fri, 18 Dec 2026 21:25:09 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Show HN: Free launch-stack apps for agents (status, analytics, chat, docs)",
-    "summary": "Article URL: https://vortexzero.com/ Comments URL: https://news.ycombinator.com/item?id=50956211 Points: 1 # Comments: 0",
-    "url": "https://vortexzero.com/",
-    "published": "Fri, 18 Dec 2026 19:28:55 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Business valuation for a pre-revenue startup?",
-    "summary": "I have a pre-revenue startup with a working product and existing demand in the market but so far no revenue, how does one value my business? Which method is best in this case? - Asset? - income? - or market based? Comments URL: https://news.ycombinator.com/item?id=50955252 Points: 1 # Comments: 1",
-    "url": "https://news.ycombinator.com/item?id=50955252",
-    "published": "Fri, 18 Dec 2026 18:22:57 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "We gave an AI agent $200 and told it to market our launch",
-    "summary": "Article URL: https://stack-marketing-agent.sites.devstack.run/?src=hn Comments URL: https://news.ycombinator.com/item?id=50952615 Points: 1 # Comments: 1",
-    "url": "https://stack-marketing-agent.sites.devstack.run/?src=hn",
-    "published": "Fri, 18 Dec 2026 15:17:51 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
-    "summary": "Article URL: https://valuationvertigo.com Comments URL: https://news.ycombinator.com/item?id=50949528 Points: 15 # Comments: 3",
-    "url": "https://valuationvertigo.com",
-    "published": "Fri, 18 Dec 2026 10:33:35 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Binance lays out post-quantum plan with wallet migration and $10M funding",
-    "summary": "Article URL: https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008 Comments URL: https://news.ycombinator.com/item?id=50946885 Points: 2 # Comments: 0",
-    "url": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
-    "published": "Fri, 18 Dec 2026 04:15:21 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Danish police seize seven reindeer from van and launch search for owner",
-    "summary": "Article URL: https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner Comments URL: https://news.ycombinator.com/item?id=50945110 Points: 8 # Comments: 1",
-    "url": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
-    "published": "Fri, 18 Dec 2026 00:14:19 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Introduction to the Creative Commons Launch party – 25 years ago [video]",
-    "summary": "Article URL: https://www.youtube.com/watch?v=G9Ejt-ql9ZY&list=PLARBUG6oUxIc&index=1 Comments URL: https://news.ycombinator.com/item?id=50938362 Points: 1 # Comments: 1",
-    "url": "https://www.youtube.com/watch?v=G9Ejt-ql9ZY&list=PLARBUG6oUxIc&index=1",
-    "published": "Thu, 17 Dec 2026 16:34:09 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
-    "source": "Hacker News",
-    "title": "Databricks valued at $236B in strategic funding round",
-    "summary": "Article URL: https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50936960 Points: 1 # Comments: 0",
-    "url": "https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/",
-    "published": "Thu, 17 Dec 2026 15:13:47 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-22"
-  },
-  {
     "source": "微博",
-    "title": "#新能源汽车#",
+    "title": "#美国芯片管制遭盟友抵制#",
     "summary": "",
-    "url": "https://s.weibo.com/weibo?q=%23新能源汽车%23",
+    "url": "https://s.weibo.com/weibo?q=%23美国芯片管制遭盟友抵制%23",
     "published": "2026-12-22",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-22",
     "meta": {
-      "hotValue": 909050,
-      "rank": 1
+      "hotValue": 205170,
+      "rank": 4
+    }
+  },
+  {
+    "source": "微博",
+    "title": "#30岁独生女创业失败考编也没进#",
+    "summary": "",
+    "url": "https://s.weibo.com/weibo?q=%2330岁独生女创业失败考编也没进%23",
+    "published": "2026-12-22",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-22",
+    "meta": {
+      "hotValue": 91019,
+      "rank": 20
     }
   },
   {
@@ -693,7 +517,7 @@
     "type": "community",
     "fetchedAt": "2026-12-22",
     "meta": {
-      "replies": 119,
+      "replies": 142,
       "node": "程序员"
     }
   }
