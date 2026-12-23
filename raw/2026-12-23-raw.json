@@ -200,16 +200,6 @@
     "fetchedAt": "2026-12-23"
   },
   {
-    "source": "TechCrunch",
-    "title": "Earendil releases Pi Roam, an open source agentic operating system",
-    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-    "published": "Mon, 21 Dec 2026 17:00:00 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-23"
-  },
-  {
     "source": "TechNode",
     "title": "Tencent launches Hy World 3 to turn images into editable 3D worlds",
     "summary": "Tencent introduced Hy World 3 on Tuesday, a new AI world model that generates explorable and editable 3D environments from text prompts, individual images, multiple reference images or panoramic photographs. The model can use AI agents to break scenes into individual components and replace 3D assets. In one demonstration, Tencent showed how users could move […]",
@@ -480,6 +470,244 @@
     "fetchedAt": "2026-12-23"
   },
   {
+    "source": "The Verge",
+    "title": "Friend’s AI pendant is now $999 per month",
+    "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+    "published": "2026-12-23T09:03:21-05:00",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Which business valuation method for pre-revenue startup?",
+    "summary": "Hi, I have a pre revenue startup but I am unable to calculate the right valuation for my startup. I have got an Angel investor who wants to invest in my business but I require the current company valuation for it. According to any valuation expert here on HN, which valuation method is the best in my case? Comments URL: https://news.ycombinator.com/item?id=51026369 Points: 1 # Comments: 0",
+    "url": "https://news.ycombinator.com/item?id=51026369",
+    "published": "Wed, 23 Dec 2026 17:50:04 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "VibeCheck – Pre-launch ship check for vibe-coded web apps",
+    "summary": "Article URL: https://vibecheck.apps.grok.bot Comments URL: https://news.ycombinator.com/item?id=51019224 Points: 6 # Comments: 0",
+    "url": "https://vibecheck.apps.grok.bot",
+    "published": "Wed, 23 Dec 2026 06:35:02 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Launch: Yeshunt.com – For Job Hunters (free)",
+    "summary": "Article URL: https://yeshunt.com/ Comments URL: https://news.ycombinator.com/item?id=51019181 Points: 1 # Comments: 1",
+    "url": "https://yeshunt.com/",
+    "published": "Wed, 23 Dec 2026 06:28:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Launch platform – Free listing – backlink",
+    "summary": "Article URL: https://shipdesk.dev Comments URL: https://news.ycombinator.com/item?id=51016299 Points: 1 # Comments: 0",
+    "url": "https://shipdesk.dev",
+    "published": "Wed, 23 Dec 2026 00:19:35 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Congress Passes Funding to Help Protect Against SNAP Theft",
+    "summary": "Article URL: https://www.propublica.org/article/congress-funding-snap-benefits-theft Comments URL: https://news.ycombinator.com/item?id=51016094 Points: 6 # Comments: 1",
+    "url": "https://www.propublica.org/article/congress-funding-snap-benefits-theft",
+    "published": "Wed, 23 Dec 2026 00:02:09 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: SkillRabbit – know what startup ideas to kill this Xmas",
+    "summary": "Hi HN, I'm Jenna. I co-founded Shipamax (YC W17). We sold the company Nov 22 and I left my job in July and have been trying out different business ideas since around Sept. As I’ve been ideating, I wanted a framework to help me cut through some of my own bias. It’s really easy to get carried away building - especially nowadays. I started building skills for myself as I went along and have now published them on an MCP server. SkillRabbit connects to Claude and currently has 17 skills, covering eve",
+    "url": "https://skillrabbit.ai/",
+    "published": "Tue, 22 Dec 2026 20:58:26 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "SpaceX catches Starship spacecraft safely at launch tower",
+    "summary": "Article URL: https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt Comments URL: https://news.ycombinator.com/item?id=51012204 Points: 10 # Comments: 4",
+    "url": "https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt",
+    "published": "Tue, 22 Dec 2026 19:49:23 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Krillion for Startup Ppl",
+    "summary": "Article URL: https://www.harmillion.io/ Comments URL: https://news.ycombinator.com/item?id=51009074 Points: 3 # Comments: 8",
+    "url": "https://www.harmillion.io/",
+    "published": "Tue, 22 Dec 2026 16:27:30 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Congress is no longer reaffirming the Space Launch System",
+    "summary": "Article URL: https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/ Comments URL: https://news.ycombinator.com/item?id=51008189 Points: 1 # Comments: 0",
+    "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+    "published": "Tue, 22 Dec 2026 15:33:24 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "I don't launch agents, I work with them",
+    "summary": "Article URL: https://blog.lemmons.net/posts/i-dont-launch-agents/ Comments URL: https://news.ycombinator.com/item?id=51006386 Points: 3 # Comments: 2",
+    "url": "https://blog.lemmons.net/posts/i-dont-launch-agents/",
+    "published": "Tue, 22 Dec 2026 13:31:40 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Gtm_skills – A 6-agent workflow to launch your Product",
+    "summary": "Article URL: https://github.com/phaneendra2429/gtm_skills Comments URL: https://news.ycombinator.com/item?id=51006172 Points: 1 # Comments: 0",
+    "url": "https://github.com/phaneendra2429/gtm_skills",
+    "published": "Tue, 22 Dec 2026 13:14:58 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Amazon Teams Up with AI Personal Assistant Startup Instinct",
+    "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct Comments URL: https://news.ycombinator.com/item?id=50990999 Points: 2 # Comments: 0",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct",
+    "published": "Mon, 21 Dec 2026 14:23:21 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Startup.eu Names Legora's CEO European Founder of 2026",
+    "summary": "Article URL: https://www.startup.eu/blog/post/european-founder-of-2026 Comments URL: https://news.ycombinator.com/item?id=50988973 Points: 2 # Comments: 0",
+    "url": "https://www.startup.eu/blog/post/european-founder-of-2026",
+    "published": "Mon, 21 Dec 2026 11:14:31 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Quantum startup QuamCore raises $34M",
+    "summary": "Article URL: https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph Comments URL: https://news.ycombinator.com/item?id=50984336 Points: 3 # Comments: 0",
+    "url": "https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph",
+    "published": "Mon, 21 Dec 2026 02:11:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Ways to come up with startup ideas (Musk, Thiel, PG)",
+    "summary": "Article URL: https://twitter.com/brian_armstrong/status/2134411471450779679 Comments URL: https://news.ycombinator.com/item?id=50976491 Points: 1 # Comments: 1",
+    "url": "https://twitter.com/brian_armstrong/status/2134411471450779679",
+    "published": "Sun, 20 Dec 2026 13:06:51 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Oscar 1 Rode a Spy Satellite Launch into Orbit",
+    "summary": "Article URL: https://keeptrack.space/today-in-space-history/oscar-1-1961 Comments URL: https://news.ycombinator.com/item?id=50974583 Points: 1 # Comments: 0",
+    "url": "https://keeptrack.space/today-in-space-history/oscar-1-1961",
+    "published": "Sun, 20 Dec 2026 08:14:23 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Palo Alto Networks to acquire cyber startup Clutch Security in $500M deal",
+    "summary": "Article URL: https://www.calcalistech.com/ctechnews/article/46krmv61s Comments URL: https://news.ycombinator.com/item?id=50974562 Points: 1 # Comments: 1",
+    "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s",
+    "published": "Sun, 20 Dec 2026 08:11:05 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "16 Movies and TV series every startup founder should watch",
+    "summary": "Article URL: https://the-startup.com/posts/16-movies-and-tv-series-every-startup-founder-should-watch Comments URL: https://news.ycombinator.com/item?id=50974558 Points: 1 # Comments: 0",
+    "url": "https://the-startup.com/posts/16-movies-and-tv-series-every-startup-founder-should-watch",
+    "published": "Sun, 20 Dec 2026 08:10:10 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Mod to work with AI startup to seek battlefield lessons from Ukraine",
+    "summary": "Article URL: https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc Comments URL: https://news.ycombinator.com/item?id=50973921 Points: 2 # Comments: 1",
+    "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc",
+    "published": "Sun, 20 Dec 2026 06:08:36 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Just Lock In – startup ideas from real complaints",
+    "summary": "Every week, Just Lock In reads the posts where people complain about the same problem over and over, and turns them into 20 startup ideas. Each idea shows the posts behind it, who's already building it (including YC companies), and a demand score. Comments URL: https://news.ycombinator.com/item?id=50968778 Points: 2 # Comments: 1",
+    "url": "https://justlock.in",
+    "published": "Sat, 19 Dec 2026 19:08:09 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-23"
+  },
+  {
+    "source": "微博",
+    "title": "#A股 芯片#",
+    "summary": "",
+    "url": "https://s.weibo.com/weibo?q=%23A股 芯片%23",
+    "published": "2026-12-23",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-23",
+    "meta": {
+      "hotValue": 133896,
+      "rank": 12
+    }
+  },
+  {
+    "source": "微博",
+    "title": "#俞浩融资求援信#",
+    "summary": "新",
+    "url": "https://s.weibo.com/weibo?q=%23俞浩融资求援信%23",
+    "published": "2026-12-23",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-23",
+    "meta": {
+      "hotValue": 49712,
+      "rank": 46
+    }
+  },
+  {
     "source": "V2EX",
     "title": "做了个换发型换五官的 app 上架后曝光量为 0",
     "summary": "### 1 实现效果 3 年前的想法，最近终于做出来了，看了几十篇论文，改了几十稿，最后还是借助强大的 Gemini neno 完整实现了并且上架了，但是感觉有点落寞，费了天大的劲，醒来已是黄昏。我将分享一些经历，可以作为各位大佬踏上这条路的行动参考。 效果图 ![发型图](https://file.market.xiaomi.com/thumbnail/jpeg/l395/AppStore/03b245a978e1540f3939d43287b976e3acc802af9) ![眉毛图](https://file.market.xiaomi.com/thumbnail/j",
@@ -489,36 +717,8 @@
     "type": "community",
     "fetchedAt": "2026-12-23",
     "meta": {
-      "replies": 98,
+      "replies": 101,
       "node": "分享创造"
-    }
-  },
-  {
-    "source": "V2EX",
-    "title": "[XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!",
-    "summary": "各位 V 友好，这次给新老用户都安排了一点体验额度 🆕 新人免费领 ￥6 活动期间注册 XLLM，在本帖回复你的站内用户名/uid，核对后发放 ￥6 API 体验额度 每人限领一次，不需要充值，也不用加 QQ 可以先用 deepseek、Glm 的无审查模型跑一笔小任务，查看实际破甲效果 所有模型都是自部署模型,移除了审查和拒绝变量 🧓 老用户反馈再领 ￥6 12 月 24 日前已经注册并使用过 XLLM 的老用户，可以分享一次真实体验 可以聊聊平时使用的模型、解决过的问题，以及哪里好用或不顺手。好评、吐槽和建议都欢迎 按符合条件的回帖顺序",
-    "url": "https://www.v2ex.com/t/1266774",
-    "published": 1797946757,
-    "lang": "zh",
-    "type": "community",
-    "fetchedAt": "2026-12-23",
-    "meta": {
-      "replies": 91,
-      "node": "推广"
-    }
-  },
-  {
-    "source": "V2EX",
-    "title": "协会喊话：别再抱幻想！美 MATCH 法案落地，国产芯片能否突破？",
-    "summary": "中国半导体行业协会发声明，呼吁同仁不要再抱任何幻想，外部挑战越大越要坚定信心、团结协同；美国出台《出口管制现代化法案》（Export Controls Modernization Act）施压，**MATCH**法案。 我们的算力相差太多了。 结合当前设备、制程与生态现状，国产半导体能不能突破限制、真正的自主可控？",
-    "url": "https://www.v2ex.com/t/1266916",
-    "published": 1797999343,
-    "lang": "zh",
-    "type": "community",
-    "fetchedAt": "2026-12-23",
-    "meta": {
-      "replies": 70,
-      "node": "程序员"
     }
   }
 ]
