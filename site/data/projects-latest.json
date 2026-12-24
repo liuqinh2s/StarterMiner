@@ -465,10 +465,12 @@
         "fetchedAt": "2026-12-24",
         "website": {
           "website": "https://buildhop.io",
-          "emails": [],
+          "emails": [
+            "muhammad.khalid@voiceagent.chat"
+          ],
           "socials": {
             "twitter": "tinytechfox",
-            "linkedin": "breck7"
+            "linkedin": "schmitzdan"
           },
           "careerPage": "https://buildhop.io/careers",
           "jobListings": []
@@ -4128,7 +4130,7 @@
             "info@latitudemedia.com"
           ],
           "socials": {
-            "twitter": "_LatitudeMedia",
+            "twitter": "intent",
             "linkedin": "latitude-media-inc"
           },
           "careerPage": null,
