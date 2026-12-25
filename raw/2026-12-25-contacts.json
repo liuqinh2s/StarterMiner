@@ -155,7 +155,7 @@
         "emails": [],
         "socials": {
           "twitter": "tinytechfox",
-          "linkedin": "marcin-dudek-4992a297"
+          "linkedin": "james-mckay-ven"
         },
         "careerPage": "https://buildhop.io/careers",
         "jobListings": []
@@ -1448,14 +1448,8 @@
       "fetchedAt": "2026-12-25",
       "website": {
         "website": "https://www.latitudemedia.com/news/span-to-launch-mini-ai-data-centers-for-distributed-at-home-compute/",
-        "emails": [
-          "info@latitudemedia.com",
-          "events@latitudemedia.com"
-        ],
-        "socials": {
-          "twitter": "intent",
-          "linkedin": "latitude-media-inc"
-        },
+        "emails": [],
+        "socials": {},
         "careerPage": null,
         "jobListings": []
       },
@@ -1703,26 +1697,7 @@
         },
         "careerPage": "https://link-ai.cc/careers",
         "jobListings": [
-          "开发文档 ↗",
-          "看开发文档 ↗",
-          "设计原则：①倍率严格升序 ②每个模型至少 2 个不同上游（容灾）",
-          "async function loadBaseData(skipPublic) {",
-          "let initialBaseData = Promise.resolve();",
-          "initialBaseData,",
-          "const rowsData = all.slice(keyPage * keyPageSize, keyPage * keyPageSize + keyPageSize);",
-          "const rows = rowsData.map(t => {",
-          "initialBaseData = loadBaseData(true);",
-          "if (rk === 'keys' || rk === 'pricing') await initialBaseData;",
-          "控制台 · LinkAI",
-          "LinkAI",
-          "if (!r.ok) throw Error(window.LINKAI_SANITIZE_ERROR",
-          "['all', '全部'], ['openai', 'OpenAI'], ['claude', 'Claude'], ['gemini', 'Gemini'],",
-          "const AUTO_CHAIN = [",
-          "const groups = (g === 'auto') ? AUTO_CHAIN : (g ? [g] : null);",
-          "全场景通用OpenAI 兼容接口",
-          "支持 OpenAI 兼容的客户端可填写此地址。可调用的模型取决于密钥设置和模型限制。",
-          "const label = (t && t.name) ? 'LinkAI-' + t.name : 'LinkAI';",
-          "const H = window.LINKAI_HUMANIZE_ERROR;"
+          "LinkAI · 一手源头 AI 算力网关"
         ]
       },
       "github": {},

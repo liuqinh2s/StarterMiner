@@ -1,45 +1,5 @@
 [
   {
-    "source": "虎嗅",
-    "title": "收益率是银行存款的5倍，千亿资金抢购新能源资产",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4917033.html?f=rss",
-    "published": "Fri, 25 Dec 2026 18:47:42 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-25"
-  },
-  {
-    "source": "虎嗅",
-    "title": "苏度科技估值超35亿美元：资本在赌机器人技能的复利",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4916986.html?f=rss",
-    "published": "Fri, 25 Dec 2026 17:09:55 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-25"
-  },
-  {
-    "source": "虎嗅",
-    "title": "一边融资超30亿，一边裁员：元戎启行会成为下一个毫末吗？",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4916968.html?f=rss",
-    "published": "Fri, 25 Dec 2026 17:00:38 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-25"
-  },
-  {
-    "source": "虎嗅",
-    "title": "国产硅光芯片178天闪电上市，中一签开盘赚超11万",
-    "summary": "技术是诞生在AI之前，还是为AI所生",
-    "url": "https://www.huxiu.com/article/4916964.html?f=rss",
-    "published": "Fri, 25 Dec 2026 16:24:46 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-25"
-  },
-  {
     "source": "创业邦",
     "title": "建元信托接手威马汽车旗下苏州零部件公司",
     "summary": "天眼查App显示，近日，威马新能源汽车零部件（苏州）有限公司发生工商变更，原股东苏州威马智慧出行科技有限公司退出，新增建元信托旗下上海威驭信管企业管理有限公司为全资股东。值得一提的是，此前，上海威驭信管企业管理有限公司已接手威马融资租赁（天津）有限公司、威马新能源汽车销售（深圳）有限公司、晖马合远新能源汽车销售（厦门）有限公司。 该公司成立于2019年12月，法定代表人为周晨，注册资本1亿人民币，经营范围包括汽车及零配件、汽车制造设备、汽车办公自动化设备及配件、计算机、软件及辅助设备的销售等。",
@@ -130,26 +90,6 @@
     "fetchedAt": "2026-12-25"
   },
   {
-    "source": "钛媒体",
-    "title": "英矽智能停用头部大模型背后，AI制药到了真实临界点",
-    "summary": "英矽智能停用头部大模型背后，AI制药到了真实临界点",
-    "url": "https://www.tmtpost.com/8252739.html",
-    "published": "Fri, 25 Dec 2026 17:51:15 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-25"
-  },
-  {
-    "source": "钛媒体",
-    "title": "英集芯6.48亿控股亿芯源“追光”：外部股东原价退场，创始团队签下四年严苛对赌",
-    "summary": "二度出手芯片并购，加杠杆押注光通信新曲线。",
-    "url": "https://www.tmtpost.com/8253113.html",
-    "published": "Fri, 25 Dec 2026 17:21:34 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-25"
-  },
-  {
     "source": "爱范儿",
     "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
     "summary": "中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -195,6 +135,16 @@
     "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
     "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
     "published": "Tue, 22 Dec 2026 21:13:30 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "TechNode",
+    "title": "DJI teases new wearable Osmo device for January 7 launch",
+    "summary": "DJI has teased a new addition to its Osmo product lineup, with promotional material suggesting a wearable camera designed for hands-free filming. The product is scheduled to debut on January 7, coinciding with CES 2027 in Las Vegas. A teaser released Thursday shows a compact device bearing the Osmo branding and available in multiple colors. […]",
+    "url": "https://technode.com/2026/12/26/dji-teases-new-wearable-osmo-device-for-january-7-launch/",
+    "published": "Fri, 25 Dec 2026 16:06:58 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-25"
@@ -390,31 +340,11 @@
     "fetchedAt": "2026-12-25"
   },
   {
-    "source": "TechNode",
-    "title": "DeepSeek invests in embodied AI startup Grid Robotics",
-    "summary": "Recent corporate filings confirm that DeepSeek has invested in Beijing-based embodied AI startup Grid Robotics. The filings also list HongShan, Monolith Management, and humanoid robot maker LimX Dynamics as new shareholders. Founded in September 2026, Grid Robotics is developing a general-purpose AI system for robots that combines large language models with embodied intelligence. The startup […]",
-    "url": "https://technode.com/2026/12/17/deepseek-invests-in-embodied-ai-startup-grid-robotics/",
-    "published": "Thu, 17 Dec 2026 06:25:40 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-25"
-  },
-  {
-    "source": "TechNode",
-    "title": "X Square unveils XRZero-G1 to train robots directly from human movements",
-    "summary": "Chinese robotics startup X Square Robot has unveiled XRZero-G1, a system that allows robots to learn new tasks from human demonstrations without requiring demonstrations on physical robots during task-specific post-training. The system uses a wearable headset and two handheld grippers to capture human movements, visual information, and tactile feedback. The collected data can then be […]",
-    "url": "https://technode.com/2026/12/17/x-square-unveils-xrzero-g1-to-train-robots-directly-from-human-movements/",
-    "published": "Thu, 17 Dec 2026 06:24:40 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-25"
-  },
-  {
-    "source": "TechNode",
-    "title": "miHoYo co-founder’s AI game Whispers from the Star to shut down after 16 months",
-    "summary": "Anuttacon, the AI startup founded by miHoYo co-founder Cai Haoyu, will permanently shut down its debut game, Whispers from the Star, on December 24, citing changes in company policy. Players can apply for a full refund through February 23, 2027. Released in August 2025, the interactive sci-fi game lets players communicate in real time with […]",
-    "url": "https://technode.com/2026/12/17/mihoyo-co-founders-ai-game-whispers-from-the-star-to-shut-down-after-16-months/",
-    "published": "Thu, 17 Dec 2026 06:24:31 +0000",
+    "source": "The Verge",
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "published": "2026-12-25T07:00:00-05:00",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-25"
@@ -430,30 +360,216 @@
     "fetchedAt": "2026-12-25"
   },
   {
-    "source": "微博",
-    "title": "#中方回应特朗普将限制芯片出口#",
-    "summary": "新",
-    "url": "https://s.weibo.com/weibo?q=%23中方回应特朗普将限制芯片出口%23",
-    "published": "2026-12-25",
-    "lang": "zh",
+    "source": "Hacker News",
+    "title": "Safe Superintelligence is laying the groundwork for a commercial launch",
+    "summary": "Article URL: https://www.calcalistech.com/ctechnews/article/j6x196lwk Comments URL: https://news.ycombinator.com/item?id=51054555 Points: 3 # Comments: 2",
+    "url": "https://www.calcalistech.com/ctechnews/article/j6x196lwk",
+    "published": "Fri, 25 Dec 2026 22:19:52 +0000",
+    "lang": "en",
     "type": "news",
-    "fetchedAt": "2026-12-25",
-    "meta": {
-      "hotValue": 952812,
-      "rank": 8
-    }
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Should I keep building my startup? I honestly need an advice",
+    "summary": "Article URL: https://novavoice.app/ Comments URL: https://news.ycombinator.com/item?id=51044580 Points: 2 # Comments: 18",
+    "url": "https://novavoice.app/",
+    "published": "Fri, 25 Dec 2026 00:19:01 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "NASA's plans to launch hopping drones to the moon",
+    "summary": "Article URL: https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/ Comments URL: https://news.ycombinator.com/item?id=51037679 Points: 3 # Comments: 0",
+    "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+    "published": "Thu, 24 Dec 2026 13:53:37 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Ruby's 384 MiB startup MMAP broke metrics on strict-overcommit Postgres VMs",
+    "summary": "Article URL: https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres Comments URL: https://news.ycombinator.com/item?id=51036029 Points: 1 # Comments: 0",
+    "url": "https://clickhouse.com/blog/lessons-from-strict-overcommit-on-postgres",
+    "published": "Thu, 24 Dec 2026 11:10:38 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Palo Alto to acquire 2-year-old Israeli AI cyber startup Terra for $550M",
+    "summary": "Article URL: https://www.calcalistech.com/ctechnews/article/cn64e4wv6 Comments URL: https://news.ycombinator.com/item?id=51033019 Points: 3 # Comments: 0",
+    "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6",
+    "published": "Thu, 24 Dec 2026 04:08:19 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Which business valuation method for pre-revenue startup?",
+    "summary": "Hi, I have a pre revenue startup but I am unable to calculate the right valuation for my startup. I have got an Angel investor who wants to invest in my business but I require the current company valuation for it. According to any valuation expert here on HN, which valuation method is the best in my case? Comments URL: https://news.ycombinator.com/item?id=51026369 Points: 1 # Comments: 0",
+    "url": "https://news.ycombinator.com/item?id=51026369",
+    "published": "Wed, 23 Dec 2026 17:50:04 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "VibeCheck – Pre-launch ship check for vibe-coded web apps",
+    "summary": "Article URL: https://vibecheck.apps.grok.bot Comments URL: https://news.ycombinator.com/item?id=51019224 Points: 6 # Comments: 0",
+    "url": "https://vibecheck.apps.grok.bot",
+    "published": "Wed, 23 Dec 2026 06:35:02 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Launch: Yeshunt.com – For Job Hunters (free)",
+    "summary": "Article URL: https://yeshunt.com/ Comments URL: https://news.ycombinator.com/item?id=51019181 Points: 1 # Comments: 1",
+    "url": "https://yeshunt.com/",
+    "published": "Wed, 23 Dec 2026 06:28:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Launch platform – Free listing – backlink",
+    "summary": "Article URL: https://shipdesk.dev Comments URL: https://news.ycombinator.com/item?id=51016299 Points: 1 # Comments: 0",
+    "url": "https://shipdesk.dev",
+    "published": "Wed, 23 Dec 2026 00:19:35 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Congress Passes Funding to Help Protect Against SNAP Theft",
+    "summary": "Article URL: https://www.propublica.org/article/congress-funding-snap-benefits-theft Comments URL: https://news.ycombinator.com/item?id=51016094 Points: 6 # Comments: 1",
+    "url": "https://www.propublica.org/article/congress-funding-snap-benefits-theft",
+    "published": "Wed, 23 Dec 2026 00:02:09 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: SkillRabbit – know what startup ideas to kill this Xmas",
+    "summary": "Hi HN, I'm Jenna. I co-founded Shipamax (YC W17). We sold the company Nov 22 and I left my job in July and have been trying out different business ideas since around Sept. As I’ve been ideating, I wanted a framework to help me cut through some of my own bias. It’s really easy to get carried away building - especially nowadays. I started building skills for myself as I went along and have now published them on an MCP server. SkillRabbit connects to Claude and currently has 17 skills, covering eve",
+    "url": "https://skillrabbit.ai/",
+    "published": "Tue, 22 Dec 2026 20:58:26 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "SpaceX catches Starship spacecraft safely at launch tower",
+    "summary": "Article URL: https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt Comments URL: https://news.ycombinator.com/item?id=51012204 Points: 10 # Comments: 3",
+    "url": "https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt",
+    "published": "Tue, 22 Dec 2026 19:49:23 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Krillion for Startup Ppl",
+    "summary": "Article URL: https://www.harmillion.io/ Comments URL: https://news.ycombinator.com/item?id=51009074 Points: 3 # Comments: 8",
+    "url": "https://www.harmillion.io/",
+    "published": "Tue, 22 Dec 2026 16:27:30 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Congress is no longer reaffirming the Space Launch System",
+    "summary": "Article URL: https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/ Comments URL: https://news.ycombinator.com/item?id=51008189 Points: 1 # Comments: 0",
+    "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+    "published": "Tue, 22 Dec 2026 15:33:24 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "I don't launch agents, I work with them",
+    "summary": "Article URL: https://blog.lemmons.net/posts/i-dont-launch-agents/ Comments URL: https://news.ycombinator.com/item?id=51006386 Points: 3 # Comments: 2",
+    "url": "https://blog.lemmons.net/posts/i-dont-launch-agents/",
+    "published": "Tue, 22 Dec 2026 13:31:40 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Show HN: Gtm_skills – A 6-agent workflow to launch your Product",
+    "summary": "Article URL: https://github.com/phaneendra2429/gtm_skills Comments URL: https://news.ycombinator.com/item?id=51006172 Points: 1 # Comments: 0",
+    "url": "https://github.com/phaneendra2429/gtm_skills",
+    "published": "Tue, 22 Dec 2026 13:14:58 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Amazon Teams Up with AI Personal Assistant Startup Instinct",
+    "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct Comments URL: https://news.ycombinator.com/item?id=50990999 Points: 2 # Comments: 0",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct",
+    "published": "Mon, 21 Dec 2026 14:23:21 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Startup.eu Names Legora's CEO European Founder of 2026",
+    "summary": "Article URL: https://www.startup.eu/blog/post/european-founder-of-2026 Comments URL: https://news.ycombinator.com/item?id=50988973 Points: 2 # Comments: 0",
+    "url": "https://www.startup.eu/blog/post/european-founder-of-2026",
+    "published": "Mon, 21 Dec 2026 11:14:31 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Quantum startup QuamCore raises $34M",
+    "summary": "Article URL: https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph Comments URL: https://news.ycombinator.com/item?id=50984336 Points: 3 # Comments: 0",
+    "url": "https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph",
+    "published": "Mon, 21 Dec 2026 02:11:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "Hacker News",
+    "title": "Ways to come up with startup ideas (Musk, Thiel, PG)",
+    "summary": "Article URL: https://twitter.com/brian_armstrong/status/2134411471450779679 Comments URL: https://news.ycombinator.com/item?id=50976491 Points: 1 # Comments: 1",
+    "url": "https://twitter.com/brian_armstrong/status/2134411471450779679",
+    "published": "Sun, 20 Dec 2026 13:06:51 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
   },
   {
     "source": "B站",
-    "title": "新一代碳基大模型正式发布",
+    "title": "国产大模型年终报告",
     "summary": "",
-    "url": "https://search.bilibili.com/all?keyword=新一代碳基大模型正式发布",
+    "url": "https://search.bilibili.com/all?keyword=国产大模型年终报告",
     "published": "2026-12-25",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "hotValue": 288496
+      "hotValue": 288579
     }
   },
   {
@@ -466,7 +582,7 @@
     "type": "community",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "replies": 263,
+      "replies": 279,
       "node": "情感问题"
     }
   },
@@ -480,7 +596,7 @@
     "type": "community",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "replies": 87,
+      "replies": 112,
       "node": "程序员"
     }
   },
@@ -494,26 +610,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 24489,
-      "forks": 689,
+      "stars": 24689,
+      "forks": 693,
       "language": null,
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "21ar/open-ui",
-    "summary": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-    "url": "https://github.com/21ar/open-ui",
-    "published": "2026-12-21T06:15:06Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-25",
-    "meta": {
-      "stars": 4427,
-      "forks": 453,
-      "language": "Python",
-      "createdDaysAgo": 4
+      "createdDaysAgo": 6
     }
   },
   {
@@ -526,10 +626,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 3423,
-      "forks": 556,
+      "stars": 4792,
+      "forks": 784,
       "language": "Go",
-      "createdDaysAgo": 0
+      "createdDaysAgo": 1
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "21ar/open-ui",
+    "summary": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "url": "https://github.com/21ar/open-ui",
+    "published": "2026-12-21T06:15:06Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-25",
+    "meta": {
+      "stars": 4608,
+      "forks": 476,
+      "language": "Python",
+      "createdDaysAgo": 4
     }
   },
   {
@@ -542,10 +658,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 2821,
-      "forks": 191,
+      "stars": 2915,
+      "forks": 204,
       "language": "Swift",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 6
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "fursonek/smooth",
+    "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "url": "https://github.com/fursonek/smooth",
+    "published": "2026-12-24T22:29:12Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-25",
+    "meta": {
+      "stars": 2606,
+      "forks": 230,
+      "language": "Rust",
+      "createdDaysAgo": 1
     }
   },
   {
@@ -558,8 +690,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 2319,
-      "forks": 5,
+      "stars": 2560,
+      "forks": 8,
       "language": null,
       "createdDaysAgo": 1
     }
@@ -574,8 +706,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 2171,
-      "forks": 369,
+      "stars": 2180,
+      "forks": 371,
       "language": "Python",
       "createdDaysAgo": 6
     }
@@ -590,26 +722,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 1802,
+      "stars": 1809,
       "forks": 472,
       "language": "TypeScript",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "vunokfertoas/codex-jailbreak",
-    "summary": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
-    "url": "https://github.com/vunokfertoas/codex-jailbreak",
-    "published": "2026-12-21T22:18:06Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-25",
-    "meta": {
-      "stars": 1569,
-      "forks": 19,
-      "language": "Python",
-      "createdDaysAgo": 3
+      "createdDaysAgo": 6
     }
   },
   {
@@ -622,10 +738,42 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 1558,
-      "forks": 211,
+      "stars": 1625,
+      "forks": 228,
       "language": "HTML",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 6
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "vunokfertoas/codex-jailbreak",
+    "summary": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+    "url": "https://github.com/vunokfertoas/codex-jailbreak",
+    "published": "2026-12-21T22:18:06Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-25",
+    "meta": {
+      "stars": 1577,
+      "forks": 20,
+      "language": "Python",
+      "createdDaysAgo": 4
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "adaptyteam/paywall-expert",
+    "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "published": "2026-12-24T01:17:11Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-25",
+    "meta": {
+      "stars": 1200,
+      "forks": 71,
+      "language": "Python",
+      "createdDaysAgo": 1
     }
   },
   {
@@ -638,8 +786,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 1180,
-      "forks": 233,
+      "stars": 1199,
+      "forks": 240,
       "language": "C",
       "createdDaysAgo": 4
     }
@@ -654,26 +802,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 1174,
+      "stars": 1177,
       "forks": 14,
       "language": "Python",
       "createdDaysAgo": 3
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "adaptyteam/paywall-expert",
-    "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-    "url": "https://github.com/adaptyteam/paywall-expert",
-    "published": "2026-12-24T01:17:11Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-25",
-    "meta": {
-      "stars": 1164,
-      "forks": 69,
-      "language": "Python",
-      "createdDaysAgo": 1
     }
   },
   {
@@ -686,10 +818,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 1131,
-      "forks": 169,
+      "stars": 1154,
+      "forks": 176,
       "language": "Rust",
-      "createdDaysAgo": 4
+      "createdDaysAgo": 5
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "BreadJS/elnino",
+    "summary": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
+    "url": "https://github.com/BreadJS/elnino",
+    "published": "2026-12-19T22:02:52Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-25",
+    "meta": {
+      "stars": 1068,
+      "forks": 164,
+      "language": "JavaScript",
+      "createdDaysAgo": 6
     }
   },
   {
@@ -702,41 +850,41 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 995,
-      "forks": 120,
+      "stars": 1004,
+      "forks": 121,
       "language": "Swift",
+      "createdDaysAgo": 6
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "thom-heinrich/piratecontextprotocol",
+    "summary": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "published": "2026-12-20T12:23:43Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-25",
+    "meta": {
+      "stars": 924,
+      "forks": 31,
+      "language": "Python",
       "createdDaysAgo": 5
     }
   },
   {
     "source": "GitHub新星",
-    "title": "BreadJS/elnino",
-    "summary": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
-    "url": "https://github.com/BreadJS/elnino",
-    "published": "2026-12-19T22:02:52Z",
+    "title": "Sujalx77/Rustyrar",
+    "summary": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+    "url": "https://github.com/Sujalx77/Rustyrar",
+    "published": "2026-12-20T07:32:49Z",
     "lang": "en",
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 913,
-      "forks": 144,
-      "language": "JavaScript",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "LEXUGE/robotic",
-    "summary": "Block known Anthropic source networks",
-    "url": "https://github.com/LEXUGE/robotic",
-    "published": "2026-12-20T11:23:33Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-25",
-    "meta": {
-      "stars": 887,
-      "forks": 297,
-      "language": null,
+      "stars": 923,
+      "forks": 65,
+      "language": "Rust",
       "createdDaysAgo": 5
     }
   },
@@ -750,7 +898,7 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 886,
+      "stars": 921,
       "forks": 61,
       "language": "JavaScript",
       "createdDaysAgo": 4
@@ -758,50 +906,18 @@
   },
   {
     "source": "GitHub新星",
-    "title": "Sujalx77/Rustyrar",
-    "summary": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
-    "url": "https://github.com/Sujalx77/Rustyrar",
-    "published": "2026-12-20T07:32:49Z",
+    "title": "Symbolia-Assurance/hybrid-cls-v2",
+    "summary": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+    "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+    "published": "2026-12-25T01:54:16Z",
     "lang": "en",
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 867,
-      "forks": 60,
-      "language": "Rust",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "thom-heinrich/piratecontextprotocol",
-    "summary": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "published": "2026-12-20T12:23:43Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-25",
-    "meta": {
-      "stars": 822,
-      "forks": 27,
+      "stars": 908,
+      "forks": 87,
       "language": "Python",
-      "createdDaysAgo": 4
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "erfanzar/inferrax",
-    "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-    "url": "https://github.com/erfanzar/inferrax",
-    "published": "2026-12-22T23:17:36Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-25",
-    "meta": {
-      "stars": 755,
-      "forks": 55,
-      "language": "Rust",
-      "createdDaysAgo": 2
+      "createdDaysAgo": 0
     }
   }
 ]
