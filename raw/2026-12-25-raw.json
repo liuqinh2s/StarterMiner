@@ -1,5 +1,55 @@
 [
   {
+    "source": "虎嗅",
+    "title": "收益率是银行存款的5倍，千亿资金抢购新能源资产",
+    "summary": "",
+    "url": "https://www.huxiu.com/article/4917033.html?f=rss",
+    "published": "Fri, 25 Dec 2026 18:47:42 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "虎嗅",
+    "title": "苏度科技估值超35亿美元：资本在赌机器人技能的复利",
+    "summary": "",
+    "url": "https://www.huxiu.com/article/4916986.html?f=rss",
+    "published": "Fri, 25 Dec 2026 17:09:55 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "虎嗅",
+    "title": "一边融资超30亿，一边裁员：元戎启行会成为下一个毫末吗？",
+    "summary": "",
+    "url": "https://www.huxiu.com/article/4916968.html?f=rss",
+    "published": "Fri, 25 Dec 2026 17:00:38 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "虎嗅",
+    "title": "国产硅光芯片178天闪电上市，中一签开盘赚超11万",
+    "summary": "技术是诞生在AI之前，还是为AI所生",
+    "url": "https://www.huxiu.com/article/4916964.html?f=rss",
+    "published": "Fri, 25 Dec 2026 16:24:46 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "创业邦",
+    "title": "建元信托接手威马汽车旗下苏州零部件公司",
+    "summary": "天眼查App显示，近日，威马新能源汽车零部件（苏州）有限公司发生工商变更，原股东苏州威马智慧出行科技有限公司退出，新增建元信托旗下上海威驭信管企业管理有限公司为全资股东。值得一提的是，此前，上海威驭信管企业管理有限公司已接手威马融资租赁（天津）有限公司、威马新能源汽车销售（深圳）有限公司、晖马合远新能源汽车销售（厦门）有限公司。 该公司成立于2019年12月，法定代表人为周晨，注册资本1亿人民币，经营范围包括汽车及零配件、汽车制造设备、汽车办公自动化设备及配件、计算机、软件及辅助设备的销售等。",
+    "url": "https://www.cyzone.cn/article/858484.html",
+    "published": "Fri, 25 Dec 2026 03:27:53 GMT",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
     "source": "创业邦",
     "title": "丝芭传媒起诉华人文化等五位股东",
     "summary": "天眼查App显示，近期，上海丝芭文化传媒集团有限公司相关新增一则开庭公告，原告为该公司，被告为该公司的五位股东方，分别是华人文化有限责任公司、招银成长陆号投资（深圳）合伙企业（有限合伙）、江苏招银现代产业股权投资基金一期（有限合伙）、深圳市招银共赢股权投资合伙企业（有限合伙）、苏州骏赐股权投资中心（有限合伙），涉及申请撤销仲裁裁决案件，该案将于2027年1月14日在上海金融法院开庭审理。 该公司成立于2010年5月，法定代表人为王靖，注册资本约8927.1万人民币，经营范围包括礼仪服务、会议及展览服务、企业形象策划等，由王靖、上海星澈创业投资合伙企业（有限合伙）、北京创新方舟科技有限公司等共同持股。",
@@ -61,30 +111,50 @@
   },
   {
     "source": "钛媒体",
-    "title": "AI 重构增长，老板请回答！20余位重磅嘉宾给出答案 | 2027节点增长大会",
-    "summary": "大会围绕“周期之问”“价值主张”“产业扎根”“未来趋势”“创业真相”五大篇章展开，层层递进，从穿越周期需要什么底层能力，到AI叠加全球化如何成就品牌高度，再到AI商业价值如何兑现、资本押注AI到底在投什么，直至年轻创业者如何落地、如何搭建体系，层层递进。",
-    "url": "https://www.tmtpost.com/8249428.html",
-    "published": "Fri, 25 Dec 2026 12:12:15 +0800",
+    "title": "负债60亿，“中国优衣库”破产了",
+    "summary": "下沉市场之王的大溃败",
+    "url": "https://www.tmtpost.com/8252775.html",
+    "published": "Fri, 25 Dec 2026 18:13:55 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-25"
   },
   {
     "source": "钛媒体",
-    "title": "具身大脑之争，中联重科把模型装进挖掘机",
-    "summary": "快思考与机器人本体、物理场景绑定，仍需要结合硬件与实际工况开展针对性研发，这也是装备厂商研发人形机器人的价值所在。",
-    "url": "https://www.tmtpost.com/8249409.html",
-    "published": "Fri, 25 Dec 2026 10:49:59 +0800",
+    "title": "活动招募｜从CES看出海品牌新竞争：台上拼创新，台下拼“AI 经营力”",
+    "summary": "2027 年 1 月 6 日至 9 日，钛媒体特邀中国生态合作伙伴 Shopify 将在拉斯维加斯为中国出海品牌提供专属一对一咨询。",
+    "url": "https://www.tmtpost.com/8252431.html",
+    "published": "Fri, 25 Dec 2026 17:55:27 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-25"
   },
   {
     "source": "钛媒体",
-    "title": "【钛晨报】REITs发行交易机制再优化：上交所强调评估定价审慎，推动“长钱长投”；央行与证监会就资本市场流动性保障及稳市机制进行深入讨论；吴永辉将离开字节跳动",
-    "summary": "阿里HappyShrimp 2.0即将上线，音乐生成从“抽卡”转向可编辑｜独家；宏胜多部门降薪，娃哈哈新的董事会已在筹备；Kimi 组建团队探索具身智能，舞肌前算法研究员加盟；英特尔CEO陈立武与儿子成立创投机构，募资规模据称突破8000万美元；金融法草案拟提请三审，进一步加强金融消费者、投资者保护；商务部：明年将会同相关部门优化“以旧换新”实施机制，更好发挥政策效能；上交所年报预约披露时间出炉，璞源材料拔得头筹",
-    "url": "https://www.tmtpost.com/8252494.html",
-    "published": "Fri, 25 Dec 2026 07:20:00 +0800",
+    "title": "英矽智能停用头部大模型背后，AI制药到了真实临界点",
+    "summary": "英矽智能停用头部大模型背后，AI制药到了真实临界点",
+    "url": "https://www.tmtpost.com/8252739.html",
+    "published": "Fri, 25 Dec 2026 17:51:15 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "钛媒体",
+    "title": "英集芯6.48亿控股亿芯源“追光”：外部股东原价退场，创始团队签下四年严苛对赌",
+    "summary": "二度出手芯片并购，加杠杆押注光通信新曲线。",
+    "url": "https://www.tmtpost.com/8253113.html",
+    "published": "Fri, 25 Dec 2026 17:21:34 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-25"
+  },
+  {
+    "source": "爱范儿",
+    "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+    "summary": "中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
+    "published": "Fri, 25 Dec 2026 06:03:30 +0000",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-25"
@@ -115,16 +185,6 @@
     "summary": "专为 AI 造的车，绝对不能是一台「速成车」。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
     "url": "https://www.ifanr.com/1704029?utm_source=rss&utm_medium=rss&utm_campaign",
     "published": "Wed, 23 Dec 2026 08:00:48 +0000",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-25"
-  },
-  {
-    "source": "爱范儿",
-    "title": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
-    "summary": "通用大模型的新载体。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "url": "https://www.ifanr.com/1703823?utm_source=rss&utm_medium=rss&utm_campaign",
-    "published": "Wed, 23 Dec 2026 01:31:55 +0000",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-25"
@@ -360,16 +420,6 @@
     "fetchedAt": "2026-12-25"
   },
   {
-    "source": "TechNode",
-    "title": "ByteDance launches Seedance 2.6 with improved video editing and extension",
-    "summary": "ByteDance on Wednesday unveiled Seedance 2.6 at its Volcano Engine FORCE conference in Shanghai, introducing flagship and Flash versions of its video generation model. The company plans to roll out the models this week, with API access to follow. Compared with Seedance 2.5, the update improves motion stability, adherence to prompts and consistency across shots, […]",
-    "url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/",
-    "published": "Wed, 16 Dec 2026 08:42:54 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-25"
-  },
-  {
     "source": "The Verge",
     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
@@ -380,16 +430,17 @@
     "fetchedAt": "2026-12-25"
   },
   {
-    "source": "B站",
-    "title": "国产大模型年终报告",
-    "summary": "",
-    "url": "https://search.bilibili.com/all?keyword=国产大模型年终报告",
+    "source": "微博",
+    "title": "#中方回应特朗普将限制芯片出口#",
+    "summary": "新",
+    "url": "https://s.weibo.com/weibo?q=%23中方回应特朗普将限制芯片出口%23",
     "published": "2026-12-25",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "hotValue": 288579
+      "hotValue": 952812,
+      "rank": 8
     }
   },
   {
@@ -415,36 +466,22 @@
     "type": "community",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "replies": 189,
+      "replies": 263,
       "node": "情感问题"
     }
   },
   {
     "source": "V2EX",
-    "title": "还是想不通中国企业为什么要开源大模型？",
-    "summary": "现在大模型的能力非常强，还随便破甲，为什么中国企业都还是在开源大模型(免费部署) 我自己想的原因： 1：打击美国 OA 公司，不让他们获得超额利润 2：让更多人知道并使用大模型，增加潜在用户 3：真的认为每个人应该拥有自己的 AI 1.打击美国，但是让加敌对的日本印度免费使用大模型值吗？ 2.免费让所有人使用，但没有顾忌有人使用大模型作恶，像潘多拉魔盒 3.DS 是这么说的，但是他又把 AI 比作核弹，让每个人都拥有核弹？ 求解",
-    "url": "https://www.v2ex.com/t/1267256",
-    "published": 1798090788,
+    "title": "明年可能真的是软件公司的生死之年了，锻炼身体吧各位。",
+    "summary": "今早公司开了一次会，我们公司本身就是一家小公司。 目前主做硬件集成 和软件开发，工厂智能制造，化工，能源行业都有涉及， 但是回款很难，今年做的几个项目都不好回款，目前老板说已经准备起诉了。 关键是现在大模型的能力非常强，之前的客户，现在稍微懂点业务的，都能用 workbuddy 自己搞出来小系统了 虽然不是很完美，但是强在人家懂业务，做出来的东西非常贴合自己的工厂使用习惯。 那作为研发公司，软件公司，你还能提供什么价值？ 业务 你没人家懂，技术又不值钱，人家也能用 AI 工具做出来了，而且都踏马迭代了。 2026 年都已经这样了。 2027 年我估计直接就完了。",
+    "url": "https://www.v2ex.com/t/1267570",
+    "published": 1798178462,
     "lang": "zh",
     "type": "community",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "replies": 117,
-      "node": "问与答"
-    }
-  },
-  {
-    "source": "V2EX",
-    "title": "[推广] TokenLite：GPT 0.05x、国模 $0.02/次、Claude 满血不降智，新用户回帖送 ¥10",
-    "summary": "各位 V 友好，推广一下我最近肉身出海做的 TokenLite，AI API 中转，¥1 = $1 额度。 特色 - GPT-PLUS 0.05x 超低优惠价，日常写代码够用 - Claude 满血号池不降智：kiro 企业 0.42x / 纯血 1.2x / CCMAX 纯血 1.5x（仅 Claude Code） - 国模聚合 $0.02/次，超低价随便跑 - 生图/生视频工作台：站内画布直接生成，图片 ¥0.05x/张起、视频 ¥0.03x/秒起 福利 新用户注册后在本帖留注册 ID，赠送 ¥10 余额。充值另有阶梯赠送：满 50 送 2%、满 100 送 3%",
-    "url": "https://www.v2ex.com/t/1267289",
-    "published": 1798095749,
-    "lang": "zh",
-    "type": "community",
-    "fetchedAt": "2026-12-25",
-    "meta": {
-      "replies": 41,
-      "node": "推广"
+      "replies": 87,
+      "node": "程序员"
     }
   },
   {
@@ -457,8 +494,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 24240,
-      "forks": 682,
+      "stars": 24489,
+      "forks": 689,
       "language": null,
       "createdDaysAgo": 5
     }
@@ -473,10 +510,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 4294,
-      "forks": 437,
+      "stars": 4427,
+      "forks": 453,
       "language": "Python",
-      "createdDaysAgo": 3
+      "createdDaysAgo": 4
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "yetone/alma",
+    "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "url": "https://github.com/yetone/alma",
+    "published": "2026-12-24T12:09:19Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-25",
+    "meta": {
+      "stars": 3423,
+      "forks": 556,
+      "language": "Go",
+      "createdDaysAgo": 0
     }
   },
   {
@@ -489,25 +542,9 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 2710,
-      "forks": 176,
+      "stars": 2821,
+      "forks": 191,
       "language": "Swift",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "khanhduytran0/3uFPSync",
-    "summary": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-    "url": "https://github.com/khanhduytran0/3uFPSync",
-    "published": "2026-12-19T10:07:18Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-25",
-    "meta": {
-      "stars": 2164,
-      "forks": 368,
-      "language": "Python",
       "createdDaysAgo": 5
     }
   },
@@ -521,26 +558,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 2125,
-      "forks": 4,
+      "stars": 2319,
+      "forks": 5,
       "language": null,
-      "createdDaysAgo": 0
+      "createdDaysAgo": 1
     }
   },
   {
     "source": "GitHub新星",
-    "title": "yetone/alma",
-    "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-    "url": "https://github.com/yetone/alma",
-    "published": "2026-12-24T12:09:19Z",
+    "title": "khanhduytran0/3uFPSync",
+    "summary": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "url": "https://github.com/khanhduytran0/3uFPSync",
+    "published": "2026-12-19T10:07:18Z",
     "lang": "en",
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 2101,
-      "forks": 359,
-      "language": "Go",
-      "createdDaysAgo": 0
+      "stars": 2171,
+      "forks": 369,
+      "language": "Python",
+      "createdDaysAgo": 6
     }
   },
   {
@@ -553,8 +590,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 1799,
-      "forks": 471,
+      "stars": 1802,
+      "forks": 472,
       "language": "TypeScript",
       "createdDaysAgo": 5
     }
@@ -569,7 +606,7 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 1559,
+      "stars": 1569,
       "forks": 19,
       "language": "Python",
       "createdDaysAgo": 3
@@ -585,26 +622,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 1541,
-      "forks": 208,
+      "stars": 1558,
+      "forks": 211,
       "language": "HTML",
       "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "khang99kl/ai-pentest",
-    "summary": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
-    "url": "https://github.com/khang99kl/ai-pentest",
-    "published": "2026-12-22T00:14:01Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-25",
-    "meta": {
-      "stars": 1173,
-      "forks": 14,
-      "language": "Python",
-      "createdDaysAgo": 3
     }
   },
   {
@@ -617,9 +638,25 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 1170,
-      "forks": 229,
+      "stars": 1180,
+      "forks": 233,
       "language": "C",
+      "createdDaysAgo": 4
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "khang99kl/ai-pentest",
+    "summary": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+    "url": "https://github.com/khang99kl/ai-pentest",
+    "published": "2026-12-22T00:14:01Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-25",
+    "meta": {
+      "stars": 1174,
+      "forks": 14,
+      "language": "Python",
       "createdDaysAgo": 3
     }
   },
@@ -633,8 +670,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 1122,
-      "forks": 68,
+      "stars": 1164,
+      "forks": 69,
       "language": "Python",
       "createdDaysAgo": 1
     }
@@ -649,26 +686,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 1102,
-      "forks": 163,
+      "stars": 1131,
+      "forks": 169,
       "language": "Rust",
       "createdDaysAgo": 4
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "xingrui7878-crypto/LokoSpace-AI-Desktop",
-    "summary": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
-    "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-    "published": "2026-12-22T09:24:35Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-25",
-    "meta": {
-      "stars": 1081,
-      "forks": 130,
-      "language": "TypeScript",
-      "createdDaysAgo": 2
     }
   },
   {
@@ -689,6 +710,22 @@
   },
   {
     "source": "GitHub新星",
+    "title": "BreadJS/elnino",
+    "summary": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
+    "url": "https://github.com/BreadJS/elnino",
+    "published": "2026-12-19T22:02:52Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-25",
+    "meta": {
+      "stars": 913,
+      "forks": 144,
+      "language": "JavaScript",
+      "createdDaysAgo": 5
+    }
+  },
+  {
+    "source": "GitHub新星",
     "title": "LEXUGE/robotic",
     "summary": "Block known Anthropic source networks",
     "url": "https://github.com/LEXUGE/robotic",
@@ -697,9 +734,25 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 882,
-      "forks": 296,
+      "stars": 887,
+      "forks": 297,
       "language": null,
+      "createdDaysAgo": 5
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "taehnkim/webxtract",
+    "summary": "99KB ML model for extracting fields from HTML",
+    "url": "https://github.com/taehnkim/webxtract",
+    "published": "2026-12-21T00:55:36Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-25",
+    "meta": {
+      "stars": 886,
+      "forks": 61,
+      "language": "JavaScript",
       "createdDaysAgo": 4
     }
   },
@@ -713,41 +766,9 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 834,
-      "forks": 57,
+      "stars": 867,
+      "forks": 60,
       "language": "Rust",
-      "createdDaysAgo": 4
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "taehnkim/webxtract",
-    "summary": "99KB ML model for extracting fields from HTML",
-    "url": "https://github.com/taehnkim/webxtract",
-    "published": "2026-12-21T00:55:36Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-25",
-    "meta": {
-      "stars": 825,
-      "forks": 62,
-      "language": "JavaScript",
-      "createdDaysAgo": 4
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "BreadJS/elnino",
-    "summary": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
-    "url": "https://github.com/BreadJS/elnino",
-    "published": "2026-12-19T22:02:52Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-25",
-    "meta": {
-      "stars": 812,
-      "forks": 131,
-      "language": "JavaScript",
       "createdDaysAgo": 5
     }
   },
@@ -761,10 +782,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-25",
     "meta": {
-      "stars": 791,
-      "forks": 23,
+      "stars": 822,
+      "forks": 27,
       "language": "Python",
       "createdDaysAgo": 4
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "erfanzar/inferrax",
+    "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+    "url": "https://github.com/erfanzar/inferrax",
+    "published": "2026-12-22T23:17:36Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-25",
+    "meta": {
+      "stars": 755,
+      "forks": 55,
+      "language": "Rust",
+      "createdDaysAgo": 2
     }
   }
 ]
