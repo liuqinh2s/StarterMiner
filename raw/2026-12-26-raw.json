@@ -1,75 +1,5 @@
 [
   {
-    "source": "虎嗅",
-    "title": "卷不过Seedance 们，第一批AI 视频独角兽都进厂拧螺丝了",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4917256.html?f=rss",
-    "published": "Sat, 26 Dec 2026 19:17:03 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-26"
-  },
-  {
-    "source": "虎嗅",
-    "title": "地方国资，加速布局商业航天",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4917243.html?f=rss",
-    "published": "Sat, 26 Dec 2026 17:22:57 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-26"
-  },
-  {
-    "source": "虎嗅",
-    "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4917239.html?f=rss",
-    "published": "Sat, 26 Dec 2026 17:07:30 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-26"
-  },
-  {
-    "source": "虎嗅",
-    "title": "RISC-V的2026年，从电源芯片到数据中心",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4917223.html?f=rss",
-    "published": "Sat, 26 Dec 2026 15:14:41 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-26"
-  },
-  {
-    "source": "虎嗅",
-    "title": "日本要用2.5万亿日元，追回自动驾驶失去的十年",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4917193.html?f=rss",
-    "published": "Sat, 26 Dec 2026 12:55:26 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-26"
-  },
-  {
-    "source": "虎嗅",
-    "title": "带着三个AI“搭子”，他在一块GPU上让大模型学会自我进化",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4917192.html?f=rss",
-    "published": "Sat, 26 Dec 2026 12:54:37 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-26"
-  },
-  {
-    "source": "虎嗅",
-    "title": "硅谷顶级孵化器YC 合伙人：YC 正在转型为一家“AI 原生软件公司”，现在创业要做“智能体想要的东西”",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4917181.html?f=rss",
-    "published": "Sat, 26 Dec 2026 12:09:07 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-26"
-  },
-  {
     "source": "创业邦",
     "title": "建元信托接手威马汽车旗下苏州零部件公司",
     "summary": "天眼查App显示，近日，威马新能源汽车零部件（苏州）有限公司发生工商变更，原股东苏州威马智慧出行科技有限公司退出，新增建元信托旗下上海威驭信管企业管理有限公司为全资股东。值得一提的是，此前，上海威驭信管企业管理有限公司已接手威马融资租赁（天津）有限公司、威马新能源汽车销售（深圳）有限公司、晖马合远新能源汽车销售（厦门）有限公司。 该公司成立于2019年12月，法定代表人为周晨，注册资本1亿人民币，经营范围包括汽车及零配件、汽车制造设备、汽车办公自动化设备及配件、计算机、软件及辅助设备的销售等。",
@@ -141,6 +71,26 @@
   },
   {
     "source": "钛媒体",
+    "title": "火箭运力？撑不起商业航天的万亿资本故事",
+    "summary": "OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高",
+    "url": "https://www.tmtpost.com/8253391.html",
+    "published": "Sat, 26 Dec 2026 21:08:18 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-26"
+  },
+  {
+    "source": "钛媒体",
+    "title": "从矿山到反应釜，高纯石英砂的第二条路线值得重看吗？",
+    "summary": "入场者在热的时候立产线，立起来的往往是估值；冷的时候立产线，立起来的更多是产能。",
+    "url": "https://www.tmtpost.com/8253947.html",
+    "published": "Sat, 26 Dec 2026 20:51:11 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-26"
+  },
+  {
+    "source": "钛媒体",
     "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
     "summary": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……",
     "url": "https://www.tmtpost.com/8253848.html",
@@ -196,6 +146,26 @@
     "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
     "published": "Thu, 24 Dec 2026 05:37:32 +0000",
     "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-26"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+    "published": "Sat, 26 Dec 2026 16:00:00 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-26"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+    "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+    "published": "Sat, 26 Dec 2026 15:00:00 +0000",
+    "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-26"
   },
@@ -441,8 +411,18 @@
   },
   {
     "source": "Hacker News",
+    "title": "Ask HN: Is the \"Lean Startup\" Approach Dead in 2026?",
+    "summary": "I was just wondering what the HN crowd thinks about this. The gist of the lean startup method is build a simple MVP, put it in front of customers, learn from their feedback, and improve it. Is this still the way to go after AI/LLMs? Comments URL: https://news.ycombinator.com/item?id=51062685 Points: 17 # Comments: 10",
+    "url": "https://news.ycombinator.com/item?id=51062685",
+    "published": "Sat, 26 Dec 2026 16:07:58 +0000",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2026-12-26"
+  },
+  {
+    "source": "Hacker News",
     "title": "Business Insider: I manage up to 8 AI agents all day at my startup",
-    "summary": "Article URL: https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12 Comments URL: https://news.ycombinator.com/item?id=51058737 Points: 2 # Comments: 4",
+    "summary": "Article URL: https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12 Comments URL: https://news.ycombinator.com/item?id=51058737 Points: 3 # Comments: 6",
     "url": "https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12",
     "published": "Sat, 26 Dec 2026 08:13:05 +0000",
     "lang": "en",
@@ -630,14 +610,20 @@
     "fetchedAt": "2026-12-26"
   },
   {
-    "source": "Hacker News",
-    "title": "Quantum startup QuamCore raises $34M",
-    "summary": "Article URL: https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph Comments URL: https://news.ycombinator.com/item?id=50984336 Points: 3 # Comments: 0",
-    "url": "https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph",
-    "published": "Mon, 21 Dec 2026 02:11:00 +0000",
+    "source": "GitHub新星",
+    "title": "fursonek/smooth",
+    "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "url": "https://github.com/fursonek/smooth",
+    "published": "2026-12-24T22:29:12Z",
     "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-26"
+    "type": "signal",
+    "fetchedAt": "2026-12-26",
+    "meta": {
+      "stars": 6144,
+      "forks": 611,
+      "language": "Rust",
+      "createdDaysAgo": 2
+    }
   },
   {
     "source": "GitHub新星",
@@ -649,10 +635,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-26",
     "meta": {
-      "stars": 5733,
-      "forks": 905,
+      "stars": 6129,
+      "forks": 971,
       "language": "Go",
-      "createdDaysAgo": 1
+      "createdDaysAgo": 2
     }
   },
   {
@@ -665,25 +651,57 @@
     "type": "signal",
     "fetchedAt": "2026-12-26",
     "meta": {
-      "stars": 4800,
-      "forks": 490,
+      "stars": 4973,
+      "forks": 500,
       "language": "Python",
       "createdDaysAgo": 5
     }
   },
   {
     "source": "GitHub新星",
-    "title": "fursonek/smooth",
-    "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-    "url": "https://github.com/fursonek/smooth",
-    "published": "2026-12-24T22:29:12Z",
+    "title": "anomalyco/bloodshot",
+    "summary": "A code-first film studio written in Blood",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "published": "2026-12-25T22:13:37Z",
     "lang": "en",
     "type": "signal",
     "fetchedAt": "2026-12-26",
     "meta": {
-      "stars": 4498,
-      "forks": 403,
-      "language": "Rust",
+      "stars": 2845,
+      "forks": 112,
+      "language": "C",
+      "createdDaysAgo": 1
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "summary": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+    "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "published": "2026-12-24T08:52:02Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-26",
+    "meta": {
+      "stars": 2044,
+      "forks": 4,
+      "language": null,
+      "createdDaysAgo": 2
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "context-dot-dev/blood-browser",
+    "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "published": "2026-12-25T22:36:33Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-26",
+    "meta": {
+      "stars": 2026,
+      "forks": 127,
+      "language": "JavaScript",
       "createdDaysAgo": 1
     }
   },
@@ -697,26 +715,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-26",
     "meta": {
-      "stars": 1586,
+      "stars": 1590,
       "forks": 23,
       "language": "Python",
-      "createdDaysAgo": 4
+      "createdDaysAgo": 5
     }
   },
   {
     "source": "GitHub新星",
-    "title": "anomalyco/bloodshot",
-    "summary": "A code-first film studio written in Blood",
-    "url": "https://github.com/anomalyco/bloodshot",
-    "published": "2026-12-25T22:13:37Z",
+    "title": "pingdotgg/t3os",
+    "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+    "url": "https://github.com/pingdotgg/t3os",
+    "published": "2026-12-21T09:14:37Z",
     "lang": "en",
     "type": "signal",
     "fetchedAt": "2026-12-26",
     "meta": {
-      "stars": 1393,
-      "forks": 45,
-      "language": "C",
-      "createdDaysAgo": 0
+      "stars": 1320,
+      "forks": 90,
+      "language": "Python",
+      "createdDaysAgo": 5
     }
   },
   {
@@ -729,10 +747,26 @@
     "type": "signal",
     "fetchedAt": "2026-12-26",
     "meta": {
-      "stars": 1213,
-      "forks": 242,
+      "stars": 1240,
+      "forks": 250,
       "language": "C",
       "createdDaysAgo": 5
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "qybaihe/skyphone",
+    "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+    "url": "https://github.com/qybaihe/skyphone",
+    "published": "2026-12-20T16:38:28Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2026-12-26",
+    "meta": {
+      "stars": 1227,
+      "forks": 184,
+      "language": "Rust",
+      "createdDaysAgo": 6
     }
   },
   {
@@ -745,8 +779,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-26",
     "meta": {
-      "stars": 1209,
-      "forks": 73,
+      "stars": 1217,
+      "forks": 74,
       "language": "Python",
       "createdDaysAgo": 2
     }
@@ -761,200 +795,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-26",
     "meta": {
-      "stars": 1193,
-      "forks": 15,
-      "language": "Python",
-      "createdDaysAgo": 4
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "qybaihe/skyphone",
-    "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
-    "url": "https://github.com/qybaihe/skyphone",
-    "published": "2026-12-20T16:38:28Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-26",
-    "meta": {
-      "stars": 1191,
-      "forks": 181,
-      "language": "Rust",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "context-dot-dev/blood-browser",
-    "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-    "url": "https://github.com/context-dot-dev/blood-browser",
-    "published": "2026-12-25T22:36:33Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-26",
-    "meta": {
-      "stars": 1082,
-      "forks": 59,
-      "language": "JavaScript",
-      "createdDaysAgo": 0
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "pingdotgg/t3os",
-    "summary": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-    "url": "https://github.com/pingdotgg/t3os",
-    "published": "2026-12-21T09:14:37Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-26",
-    "meta": {
-      "stars": 1054,
-      "forks": 64,
-      "language": "Python",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "thom-heinrich/piratecontextprotocol",
-    "summary": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-    "published": "2026-12-20T12:23:43Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-26",
-    "meta": {
-      "stars": 991,
-      "forks": 39,
-      "language": "Python",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "Symbolia-Assurance/hybrid-cls-v2",
-    "summary": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
-    "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-    "published": "2026-12-25T01:54:16Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-26",
-    "meta": {
-      "stars": 991,
-      "forks": 97,
-      "language": "Python",
-      "createdDaysAgo": 1
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "Sujalx77/Rustyrar",
-    "summary": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
-    "url": "https://github.com/Sujalx77/Rustyrar",
-    "published": "2026-12-20T07:32:49Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-26",
-    "meta": {
-      "stars": 955,
-      "forks": 67,
-      "language": "Rust",
-      "createdDaysAgo": 6
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "taehnkim/webxtract",
-    "summary": "99KB ML model for extracting fields from HTML",
-    "url": "https://github.com/taehnkim/webxtract",
-    "published": "2026-12-21T00:55:36Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-26",
-    "meta": {
-      "stars": 951,
-      "forks": 63,
-      "language": "JavaScript",
-      "createdDaysAgo": 5
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-    "summary": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
-    "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-    "published": "2026-12-24T08:52:02Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-26",
-    "meta": {
-      "stars": 921,
-      "forks": 1,
-      "language": null,
-      "createdDaysAgo": 2
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "LEXUGE/robotic",
-    "summary": "Block known Anthropic source networks",
-    "url": "https://github.com/LEXUGE/robotic",
-    "published": "2026-12-20T11:23:33Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-26",
-    "meta": {
-      "stars": 890,
-      "forks": 298,
-      "language": null,
-      "createdDaysAgo": 6
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "cihataykas/talktofit-3d-exercises",
-    "summary": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-    "url": "https://github.com/cihataykas/talktofit-3d-exercises",
-    "published": "2026-12-23T12:08:43Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-26",
-    "meta": {
-      "stars": 858,
-      "forks": 117,
-      "language": "Python",
-      "createdDaysAgo": 2
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "erfanzar/inferrax",
-    "summary": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-    "url": "https://github.com/erfanzar/inferrax",
-    "published": "2026-12-22T23:17:36Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-26",
-    "meta": {
-      "stars": 817,
-      "forks": 61,
-      "language": "Rust",
-      "createdDaysAgo": 3
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "binkljinokef/dsh-purge",
-    "summary": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
-    "url": "https://github.com/binkljinokef/dsh-purge",
-    "published": "2026-12-21T22:17:21Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-26",
-    "meta": {
-      "stars": 817,
-      "forks": 12,
+      "stars": 1194,
+      "forks": 16,
       "language": "Python",
       "createdDaysAgo": 4
     }
