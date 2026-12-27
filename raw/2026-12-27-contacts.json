@@ -157,7 +157,7 @@
         ],
         "socials": {
           "twitter": "tinytechfox",
-          "linkedin": "heisgroot"
+          "linkedin": "cipriantitire"
         },
         "careerPage": "https://buildhop.io/careers",
         "jobListings": []
@@ -513,12 +513,8 @@
       "fetchedAt": "2026-12-27",
       "website": {
         "website": "https://www.ideavalu.com",
-        "emails": [
-          "ideavalu@gmail.com"
-        ],
-        "socials": {
-          "twitter": "ideavalu79057"
-        },
+        "emails": [],
+        "socials": {},
         "careerPage": null,
         "jobListings": []
       },
@@ -1450,8 +1446,13 @@
       "fetchedAt": "2026-12-27",
       "website": {
         "website": "https://www.latitudemedia.com/news/span-to-launch-mini-ai-data-centers-for-distributed-at-home-compute/",
-        "emails": [],
-        "socials": {},
+        "emails": [
+          "info@latitudemedia.com"
+        ],
+        "socials": {
+          "twitter": "intent",
+          "linkedin": "latitude-media-inc"
+        },
         "careerPage": null,
         "jobListings": []
       },
