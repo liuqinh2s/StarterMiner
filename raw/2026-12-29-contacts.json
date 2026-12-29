@@ -155,7 +155,7 @@
         "emails": [],
         "socials": {
           "twitter": "tinytechfox",
-          "linkedin": "bacha-ilyes-zakaria"
+          "linkedin": "utkuacikgoz"
         },
         "careerPage": "https://buildhop.io/careers",
         "jobListings": []
@@ -1448,8 +1448,13 @@
       "fetchedAt": "2026-12-29",
       "website": {
         "website": "https://www.latitudemedia.com/news/span-to-launch-mini-ai-data-centers-for-distributed-at-home-compute/",
-        "emails": [],
-        "socials": {},
+        "emails": [
+          "info@latitudemedia.com"
+        ],
+        "socials": {
+          "twitter": "intent",
+          "linkedin": "latitude-media-inc"
+        },
         "careerPage": null,
         "jobListings": []
       },
