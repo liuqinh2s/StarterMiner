@@ -1,45 +1,5 @@
 [
   {
-    "source": "虎嗅",
-    "title": "广西高考状元造芯8年，降价换全球第一，下一仗是让芯片组团上车",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4918501.html?f=rss",
-    "published": "Wed, 30 Dec 2026 18:41:37 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-30"
-  },
-  {
-    "source": "虎嗅",
-    "title": "动真格？重大消息来袭",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4918500.html?f=rss",
-    "published": "Wed, 30 Dec 2026 18:35:11 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-30"
-  },
-  {
-    "source": "虎嗅",
-    "title": "一家存储芯片公司扭亏的代价",
-    "summary": "靠存储涨价赚到钱的模组，可能要靠降价回笼资金",
-    "url": "https://www.huxiu.com/article/4918435.html?f=rss",
-    "published": "Wed, 30 Dec 2026 17:02:00 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-30"
-  },
-  {
-    "source": "虎嗅",
-    "title": "1.25元/斤被拍卖，大部分白酒原酒估值逻辑生变",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4918438.html?f=rss",
-    "published": "Wed, 30 Dec 2026 16:30:03 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-30"
-  },
-  {
     "source": "创业邦",
     "title": "工程机械出口额增长逾两成，小型设备出海走量更快",
     "summary": "",
@@ -95,6 +55,46 @@
     "summary": "天眼查知识产权信息显示，近期，宁德时代新能源科技股份有限公司已成功注册“宁选商城”商标，国际分类为建筑修理。 该公司成立于2011年12月，法定代表人为曾毓群，注册资本约45.6亿人民币，经营范围包括锂电池及相关产品的技术服务、测试服务以及咨询服务等，由厦门瑞庭投资有限公司、香港中央结算有限公司、黄世霖等共同持股。",
     "url": "https://www.cyzone.cn/article/858927.html",
     "published": "Tue, 29 Dec 2026 07:01:49 GMT",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-30"
+  },
+  {
+    "source": "钛媒体",
+    "title": "硅谷NEX-T 2026峰会聚焦AI下一轮变革及投资机遇",
+    "summary": "NEX-T峰会由总部位于硅谷的NextFin.AI和钛媒体集团联合主办，汇聚了科技和风险投资领域的多位领军人物，包括谷歌创新实验室Google X的创始人、自动驾驶之父Sebastian Thrun；投资于埃隆·马斯克旗下特斯拉和SpaceX的知名风险投资人Steve Jurvetson；以及哥伦比亚大学法学教授、以研究科技监管和全球竞争而闻名的Anu Bradford。",
+    "url": "https://www.tmtpost.com/8258506.html",
+    "published": "Wed, 30 Dec 2026 22:18:18 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-30"
+  },
+  {
+    "source": "钛媒体",
+    "title": "11亿购入标的3.96亿置出，四创电子资产置换难解连亏困局",
+    "summary": "关联置换甩包袱，昔日11亿估值标的九年缩水超六成。",
+    "url": "https://www.tmtpost.com/8258437.html",
+    "published": "Wed, 30 Dec 2026 19:24:29 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-30"
+  },
+  {
+    "source": "钛媒体",
+    "title": "蚂蚁灵波融到60亿元，机器人大脑，能成为一门独立生意吗？",
+    "summary": "具身智能融资降温，蚂蚁灵波为何还能一口气融到60亿元？",
+    "url": "https://www.tmtpost.com/8257217.html",
+    "published": "Wed, 30 Dec 2026 18:28:31 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-30"
+  },
+  {
+    "source": "钛媒体",
+    "title": "全球芯片设计企业TOP10 ，风起云涌",
+    "summary": "以AI为杠杆，撬动IC设计TOP10的增长版图。",
+    "url": "https://www.tmtpost.com/8256864.html",
+    "published": "Wed, 30 Dec 2026 17:35:11 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2026-12-30"
@@ -360,26 +360,6 @@
     "fetchedAt": "2026-12-30"
   },
   {
-    "source": "极客公园",
-    "title": "DeepSeek 或将首次向普通用户收费；首款「纯血豆包车型」开卖，预售 25 万元起；Meta 推 Muse Network，家人同事智能体互通｜极客早知道",
-    "summary": "消息称 DeepSeek 将首次向普通用户收费，采用按量计费 12 月 21 日消息，DeepSeek 即将在网页和 App 端推出付费功能。不同于主流 AI 助手普遍采用的订阅制， DeepSeek 选择了按量计费 。 网页和 App 端默认免费 。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。收费标准参考 DeepSeek API 的价格。付费用户后续还可获得其他权益。 这将是 DeepSeek 成立以来， 首次向网页和 App 端的普通用户提供付费服务 。此前，DeepSeek 主要通过面向开发者的 API 调用收费。（消息来源：晚点 LatePost、IT 之家） Anthropic 发布 Claude 5.6 系列：自称追平 GPT-6.3 Astra，成本仅三分之一 12 月 22 日，人工智能公司 Anthropic 发布 新一代大模型 Claude Opus 5.6 和 Claude Sonnet 5.6， 重点提升编程、视觉理解和空间感知等能力，并推出可根据用户指令创建和修改 3D 模型的 Claude 3D Builds 功能。 Anthropi",
-    "url": "http://www.geekpark.net/news/375738",
-    "published": "Tue, 22 Dec 2026 08:25:12 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-30"
-  },
-  {
-    "source": "极客公园",
-    "title": "大疆之外，高秉强、李泽湘 10 年前投的这家「相机公司」，押注了「影像机器人」的另一种可能",
-    "summary": "这几天，看完网友们拿 GPT-6.3 Astra 做的各种测试，很容易冒出一个疑问。 大模型的火力，是不是真的要全面覆盖视频领域了？ 给几行文字，让 AI「生成」一段视频，大家多少有些见怪不怪了。倒是到了「后期」，大模型看起来已经有点无法无天了。 除了挑镜头、做剪辑，连一些你以为没拍到的信息，它都能猜个大概。 纸上的字没入镜，连笔尖都看不见，它能根据半截笔杆的运动轨迹，猜你写了什么。把视频静音，它还能看着口型，猜你说了什么。 可要是想知道，一场足球赛里，球队扳平比分那一刻，主教练在场边喊了句什么呢？ 再会读唇的 AI，也得先看到教练的脸。球进之前，就得有一台相机没跟着球走。 「实拍」这一步，暂时还在通用大模型的火力覆盖之外。为了这三秒钟的特写，今天往往还得有位摄影师在场边守着。 早在这一轮大模型浪潮到来之前，10 年前，四个从浙江大学走出来的年轻人就认定，随着机器视觉和计算能力的进步，现场那些关于「拍什么」「怎么拍」的实时决策，也可以逐步交给机器。 2016 年，他们创办了 OBSBOT 寻影，拿到了高秉强、李泽湘和甘洁的种子轮投资。十年间，一直有人愿意为这个方向下注。寻影至今完成了 ",
-    "url": "http://www.geekpark.net/news/375734",
-    "published": "Mon, 21 Dec 2026 21:48:34 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2026-12-30"
-  },
-  {
     "source": "爱范儿",
     "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
     "summary": "· 消息称英伟达重组 AI 芯片测试团队 · 追觅最高 6000 万美元贷款获批，仍待签约 · 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
@@ -406,6 +386,16 @@
     "url": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign",
     "published": "Mon, 28 Dec 2026 00:00:56 +0000",
     "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2026-12-30"
+  },
+  {
+    "source": "TechCrunch",
+    "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+    "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+    "published": "Wed, 30 Dec 2026 15:00:00 +0000",
+    "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-30"
   },
@@ -475,36 +465,6 @@
     "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
     "published": "Mon, 28 Dec 2026 20:33:01 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-30"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
-    "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-    "published": "Mon, 28 Dec 2026 16:00:00 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-30"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
-    "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-    "published": "Mon, 28 Dec 2026 15:00:00 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-30"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "Tired of doomscrolling? Try these apps instead",
-    "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-    "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-    "published": "Sun, 27 Dec 2026 22:00:00 +0000",
     "lang": "en",
     "type": "news",
     "fetchedAt": "2026-12-30"
@@ -690,26 +650,6 @@
     "fetchedAt": "2026-12-30"
   },
   {
-    "source": "The Verge",
-    "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
-    "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light […]",
-    "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
-    "published": "2026-12-29T11:04:50-05:00",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-30"
-  },
-  {
-    "source": "The Verge",
-    "title": "A new app tries to redefine your relationship with phone calls",
-    "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously […]",
-    "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-    "published": "2026-12-29T09:00:00-05:00",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2026-12-30"
-  },
-  {
     "source": "GitHub新星",
     "title": "fursonek/smooth",
     "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
@@ -719,10 +659,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-30",
     "meta": {
-      "stars": 12699,
-      "forks": 1394,
+      "stars": 13168,
+      "forks": 1435,
       "language": "Rust",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 6
     }
   },
   {
@@ -735,10 +675,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-30",
     "meta": {
-      "stars": 8190,
-      "forks": 1310,
+      "stars": 8263,
+      "forks": 1319,
       "language": "Go",
-      "createdDaysAgo": 5
+      "createdDaysAgo": 6
     }
   },
   {
@@ -751,10 +691,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-30",
     "meta": {
-      "stars": 7285,
-      "forks": 426,
+      "stars": 7698,
+      "forks": 465,
       "language": "C",
-      "createdDaysAgo": 4
+      "createdDaysAgo": 5
     }
   },
   {
@@ -767,10 +707,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-30",
     "meta": {
-      "stars": 5201,
-      "forks": 389,
+      "stars": 5507,
+      "forks": 432,
       "language": "JavaScript",
-      "createdDaysAgo": 4
+      "createdDaysAgo": 5
     }
   },
   {
@@ -783,9 +723,9 @@
     "type": "signal",
     "fetchedAt": "2026-12-30",
     "meta": {
-      "stars": 3062,
-      "forks": 353,
-      "language": "C",
+      "stars": 3615,
+      "forks": 402,
+      "language": "Rust",
       "createdDaysAgo": 2
     }
   },
@@ -799,8 +739,8 @@
     "type": "signal",
     "fetchedAt": "2026-12-30",
     "meta": {
-      "stars": 2867,
-      "forks": 184,
+      "stars": 3320,
+      "forks": 208,
       "language": "C++",
       "createdDaysAgo": 4
     }
@@ -815,42 +755,10 @@
     "type": "signal",
     "fetchedAt": "2026-12-30",
     "meta": {
-      "stars": 2191,
-      "forks": 201,
+      "stars": 2658,
+      "forks": 247,
       "language": "Kotlin",
       "createdDaysAgo": 2
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "andrew-babo/gflow4ai",
-    "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-    "url": "https://github.com/andrew-babo/gflow4ai",
-    "published": "2026-12-29T09:47:29Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-30",
-    "meta": {
-      "stars": 2126,
-      "forks": 56,
-      "language": "TypeScript",
-      "createdDaysAgo": 1
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "rysana-os/ftlc",
-    "summary": "FTLC is a C and C++ compiler",
-    "url": "https://github.com/rysana-os/ftlc",
-    "published": "2026-12-25T16:00:50Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2026-12-30",
-    "meta": {
-      "stars": 2103,
-      "forks": 133,
-      "language": "C++",
-      "createdDaysAgo": 4
     }
   }
 ]

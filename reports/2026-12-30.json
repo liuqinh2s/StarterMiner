@@ -468,7 +468,7 @@
           "emails": [],
           "socials": {
             "twitter": "tinytechfox",
-            "linkedin": "schmitzdan"
+            "linkedin": "amw"
           },
           "careerPage": "https://buildhop.io/careers",
           "jobListings": []
@@ -4124,8 +4124,13 @@
         "fetchedAt": "2026-12-30",
         "website": {
           "website": "https://www.latitudemedia.com/news/span-to-launch-mini-ai-data-centers-for-distributed-at-home-compute/",
-          "emails": [],
-          "socials": {},
+          "emails": [
+            "info@latitudemedia.com"
+          ],
+          "socials": {
+            "twitter": "intent",
+            "linkedin": "latitude-media-inc"
+          },
           "careerPage": null,
           "jobListings": []
         },
@@ -4815,8 +4820,10 @@
           "website": "https://link-ai.cc",
           "emails": [],
           "socials": {},
-          "careerPage": null,
-          "jobListings": []
+          "careerPage": "https://link-ai.cc/careers",
+          "jobListings": [
+            "LinkAI · 一手源头 AI 算力网关"
+          ]
         },
         "github": {},
         "hiring": [],
