@@ -155,7 +155,7 @@
         "emails": [],
         "socials": {
           "twitter": "tinytechfox",
-          "linkedin": "bacha-ilyes-zakaria"
+          "linkedin": "schmitzdan"
         },
         "careerPage": "https://buildhop.io/careers",
         "jobListings": []
@@ -1182,7 +1182,8 @@
         "website": "https://www.minimax.com",
         "emails": [],
         "socials": {
-          "twitter": "de"
+          "twitter": "de",
+          "linkedin": "41399013"
         },
         "careerPage": "https://www.minimax.com/career",
         "jobListings": [
@@ -1692,10 +1693,8 @@
         "website": "https://link-ai.cc",
         "emails": [],
         "socials": {},
-        "careerPage": "https://link-ai.cc/careers",
-        "jobListings": [
-          "LinkAI · 一手源头 AI 算力网关"
-        ]
+        "careerPage": null,
+        "jobListings": []
       },
       "github": {},
       "hiring": [],
