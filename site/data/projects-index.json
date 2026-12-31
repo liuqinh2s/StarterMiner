@@ -1,7 +1,8 @@
 {
-  "lastUpdate": "2026-12-30",
+  "lastUpdate": "2026-12-31",
   "totalProjects": 237,
   "files": [
+    "projects-2026-12-31.json",
     "projects-2026-12-30.json",
     "projects-2026-12-29.json",
     "projects-2026-12-28.json",
@@ -253,5 +254,5 @@
     "projects-2026-04-26.json",
     "projects-2026-04-25.json"
   ],
-  "generatedAt": "2026-12-30T23:28:42.174710"
+  "generatedAt": "2026-12-31T04:28:59.424245"
 }
