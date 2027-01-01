@@ -1,45 +1,5 @@
 [
   {
-    "source": "虎嗅",
-    "title": "汽车国补只补新能源，2027年车市怎么走",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4919053.html?f=rss",
-    "published": "Fri, 01 Jan 2027 11:53:00 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2027-01-01"
-  },
-  {
-    "source": "虎嗅",
-    "title": "蚂蚁又孵化出一个超级独角兽",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4919047.html?f=rss",
-    "published": "Fri, 01 Jan 2027 11:36:30 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2027-01-01"
-  },
-  {
-    "source": "虎嗅",
-    "title": "拟募资50亿元，国产显示芯片龙头集创北方再闯科创板",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4919030.html?f=rss",
-    "published": "Fri, 01 Jan 2027 10:23:26 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2027-01-01"
-  },
-  {
-    "source": "虎嗅",
-    "title": "2026全球AI4S融资Top10：生成假设便宜，验证假设昂贵",
-    "summary": "",
-    "url": "https://www.huxiu.com/article/4919014.html?f=rss",
-    "published": "Fri, 01 Jan 2027 09:01:13 +0800",
-    "lang": "zh",
-    "type": "news",
-    "fetchedAt": "2027-01-01"
-  },
-  {
     "source": "创业邦",
     "title": "疯狂英语李阳多条股权被冻结",
     "summary": "近日，疯狂英语创始人李阳先后发布向环卫工人下跪、向猪肉鞠躬的视频，引发广泛讨论，不少网友质疑其作秀博流量。 天眼查App显示，李阳存在多次股权冻结记录，其任职企业中，已注销企业占比超过45.45%。“疯狂英语”的公司主体广东李阳文化教育发展有限公司也已注销。 历史司法信息显示，2017年，该公司被安阳文峰区法院裁定执行11万元财产，后因无正当理由拒不履行执行和解协议，被列为失信被执行人。",
@@ -105,6 +65,26 @@
     "summary": "天眼查App显示，近日，深圳市超球面科技有限公司发生工商变更，新增华为旗下深圳哈勃科技投资合伙企业（有限合伙）、深圳市天使二号创业投资合伙企业（有限合伙）等为股东，同时，注册资本由约117.8万人民币增至约129.3万人民币。 该公司成立于2026年8月，法定代表人为刘威杨，经营范围包括人工智能应用软件开发、人工智能理论与算法软件开发、人工智能通用应用系统等，该公司由刘威杨、深圳市超球面二号向量科技合伙企业（有限合伙）及上述新增股东等共同持股。",
     "url": "https://www.cyzone.cn/article/859050.html",
     "published": "Wed, 30 Dec 2026 06:28:11 GMT",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2027-01-01"
+  },
+  {
+    "source": "钛媒体",
+    "title": "量子计算产业从“投技术路线”到“投工程能力”",
+    "summary": "是泡沫还是新定价模式？",
+    "url": "https://www.tmtpost.com/8238821.html",
+    "published": "Fri, 01 Jan 2027 18:16:06 +0800",
+    "lang": "zh",
+    "type": "news",
+    "fetchedAt": "2027-01-01"
+  },
+  {
+    "source": "钛媒体",
+    "title": "23.5亿元落子内蒙古，中国中煤织起煤、路、电、新能源一体化棋局。",
+    "summary": "从内蒙古出发，传统煤炭央企加快转型。",
+    "url": "https://www.tmtpost.com/8260036.html",
+    "published": "Fri, 01 Jan 2027 16:13:44 +0800",
     "lang": "zh",
     "type": "news",
     "fetchedAt": "2027-01-01"
@@ -670,17 +650,19 @@
     "fetchedAt": "2027-01-01"
   },
   {
-    "source": "微博",
-    "title": "#特斯拉第三代人形机器人亮相#",
-    "summary": "新",
-    "url": "https://s.weibo.com/weibo?q=%23特斯拉第三代人形机器人亮相%23",
-    "published": "2027-01-01",
-    "lang": "zh",
-    "type": "news",
+    "source": "GitHub新星",
+    "title": "everettjf/PocketNT",
+    "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+    "url": "https://github.com/everettjf/PocketNT",
+    "published": "2026-12-26T01:02:34Z",
+    "lang": "en",
+    "type": "signal",
     "fetchedAt": "2027-01-01",
     "meta": {
-      "hotValue": 408336,
-      "rank": 3
+      "stars": 4796,
+      "forks": 349,
+      "language": "C++",
+      "createdDaysAgo": 6
     }
   },
   {
@@ -693,26 +675,10 @@
     "type": "signal",
     "fetchedAt": "2027-01-01",
     "meta": {
-      "stars": 4524,
-      "forks": 487,
+      "stars": 4795,
+      "forks": 503,
       "language": "Rust",
       "createdDaysAgo": 4
-    }
-  },
-  {
-    "source": "GitHub新星",
-    "title": "everettjf/PocketNT",
-    "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-    "url": "https://github.com/everettjf/PocketNT",
-    "published": "2026-12-26T01:02:34Z",
-    "lang": "en",
-    "type": "signal",
-    "fetchedAt": "2027-01-01",
-    "meta": {
-      "stars": 4486,
-      "forks": 324,
-      "language": "C++",
-      "createdDaysAgo": 6
     }
   },
   {
@@ -725,8 +691,8 @@
     "type": "signal",
     "fetchedAt": "2027-01-01",
     "meta": {
-      "stars": 4093,
-      "forks": 234,
+      "stars": 4548,
+      "forks": 245,
       "language": "Python",
       "createdDaysAgo": 1
     }
@@ -741,10 +707,10 @@
     "type": "signal",
     "fetchedAt": "2027-01-01",
     "meta": {
-      "stars": 3339,
-      "forks": 309,
+      "stars": 3473,
+      "forks": 321,
       "language": "Kotlin",
-      "createdDaysAgo": 3
+      "createdDaysAgo": 4
     }
   }
 ]
