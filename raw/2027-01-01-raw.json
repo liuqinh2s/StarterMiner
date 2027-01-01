@@ -450,26 +450,6 @@
     "fetchedAt": "2027-01-01"
   },
   {
-    "source": "TechCrunch",
-    "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-    "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
-    "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-    "published": "Tue, 29 Dec 2026 16:00:00 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2027-01-01"
-  },
-  {
-    "source": "TechCrunch",
-    "title": "AI will get cheaper to use, and pricier to build, in 2027",
-    "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-    "published": "Tue, 29 Dec 2026 15:45:00 +0000",
-    "lang": "en",
-    "type": "news",
-    "fetchedAt": "2027-01-01"
-  },
-  {
     "source": "TechNode",
     "title": "Hisense brings RGB Mini LED technology to desktop monitors with $1,490 display",
     "summary": "Hisense has launched a 32-inch UX monitor in China for RMB 9,999 ($1,490), bringing RGB Mini LED backlighting technology from its flagship televisions to desktop displays. The company describes it as the world’s first RGB Mini LED monitor. The display uses independently controlled red, green, and blue Mini LEDs across 6,912 backlighting zones, delivering a […]",
@@ -641,6 +621,16 @@
   },
   {
     "source": "The Verge",
+    "title": "Google raises Pixel 11 prices by up to $350",
+    "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+    "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+    "published": "2027-01-01T13:03:32-05:00",
+    "lang": "en",
+    "type": "news",
+    "fetchedAt": "2027-01-01"
+  },
+  {
+    "source": "The Verge",
     "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
     "summary": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8. Dialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it's auditioning for a role in Grand […]",
     "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
@@ -650,19 +640,17 @@
     "fetchedAt": "2027-01-01"
   },
   {
-    "source": "GitHub新星",
-    "title": "everettjf/PocketNT",
-    "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-    "url": "https://github.com/everettjf/PocketNT",
-    "published": "2026-12-26T01:02:34Z",
-    "lang": "en",
-    "type": "signal",
+    "source": "V2EX",
+    "title": "昨天下班水杯没盖严，漏水导致 Macbook 进水了，今天找师傅到家维修花了 1850，靠谱吗？",
+    "summary": "昨天下班水杯没盖严，漏水导致 Macbook 进水了（电脑型号：Macbook Pro 2019，16 英寸），应该漏得不多，只是侧边的插孔接触到一点水，回家后发现电脑无法开机，赶忙去朝阳大悦城的官方店维修，当时已经 21 点多，工作人员说维修人员已经下班了。需要预约一下支持，于是预约了今天下午的，今天下午再去朝阳大悦城的官方店维修，维修人员说还不清楚具体问题，可能要换主板、数据也可能丢了，他们修的话可能要七千多，我当时就傻了，想到电脑里面那么多资料，必须要想办法修好，但是这个价格实在是接受不了。 随后我就离开了，开始在高德上搜『苹果电脑维修』，问了一些 Apple 授权店，但是没有人接",
+    "url": "https://www.v2ex.com/t/1269336",
+    "published": 1798814982,
+    "lang": "zh",
+    "type": "community",
     "fetchedAt": "2027-01-01",
     "meta": {
-      "stars": 4796,
-      "forks": 349,
-      "language": "C++",
-      "createdDaysAgo": 6
+      "replies": 16,
+      "node": "MacBook Pro"
     }
   },
   {
@@ -675,8 +663,8 @@
     "type": "signal",
     "fetchedAt": "2027-01-01",
     "meta": {
-      "stars": 4795,
-      "forks": 503,
+      "stars": 5310,
+      "forks": 546,
       "language": "Rust",
       "createdDaysAgo": 4
     }
@@ -691,10 +679,26 @@
     "type": "signal",
     "fetchedAt": "2027-01-01",
     "meta": {
-      "stars": 4548,
-      "forks": 245,
+      "stars": 5222,
+      "forks": 269,
       "language": "Python",
-      "createdDaysAgo": 1
+      "createdDaysAgo": 2
+    }
+  },
+  {
+    "source": "GitHub新星",
+    "title": "everettjf/PocketNT",
+    "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+    "url": "https://github.com/everettjf/PocketNT",
+    "published": "2026-12-26T01:02:34Z",
+    "lang": "en",
+    "type": "signal",
+    "fetchedAt": "2027-01-01",
+    "meta": {
+      "stars": 5205,
+      "forks": 387,
+      "language": "C++",
+      "createdDaysAgo": 6
     }
   },
   {
@@ -707,8 +711,8 @@
     "type": "signal",
     "fetchedAt": "2027-01-01",
     "meta": {
-      "stars": 3473,
-      "forks": 321,
+      "stars": 3627,
+      "forks": 333,
       "language": "Kotlin",
       "createdDaysAgo": 4
     }
